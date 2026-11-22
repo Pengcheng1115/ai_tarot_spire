@@ -1,0 +1,722 @@
+[
+  {
+    "id": "coin_01",
+    "name": "星币Ace·初铸之币",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "A",
+    "axis": "coinB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 6 点格挡。占卜 2。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 6
+      },
+      {
+        "op": "scry",
+        "n": 2
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡。占卜 3。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "scry",
+          "n": 3
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "黑金底色上悬浮的初铸星芒金币，四周散落微光砂砾",
+    "notes": "跨花色通用防御与牌顶筛选牌"
+  },
+  {
+    "id": "coin_02",
+    "name": "星币二·血铸刃",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "2",
+    "axis": "coinA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [
+      "contract:3"
+    ],
+    "text": "契约 3。造成 12 点伤害。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 12,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "契约 3。造成 16 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 16,
+          "target": "enemy"
+        }
+      ],
+      "keywords": [
+        "contract:3"
+      ]
+    },
+    "art_hint": "缠绕暗红契约纹路的两枚锐利星币，边缘带血色辉光",
+    "notes": "coinA 高效自损输出基础牌"
+  },
+  {
+    "id": "coin_03",
+    "name": "星币三·铸币飞掷",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "3",
+    "axis": "coinB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 6 点伤害。在手牌中生成 1 枚「星币」。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6,
+        "target": "enemy"
+      },
+      {
+        "op": "create",
+        "card_id": "coin_token",
+        "n": 1,
+        "to": "hand"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 6 点伤害。在手牌中生成 2 枚「星币」。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "target": "enemy"
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 2,
+          "to": "hand"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "呈三角阵飞旋的三枚黑金星币，尾迹拖出金色星尘",
+    "notes": "coinB 衍生星币牌，同时利于星币连打与净化"
+  },
+  {
+    "id": "coin_04",
+    "name": "星币四·固守金契",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "4",
+    "axis": "coinA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "contract:2"
+    ],
+    "text": "契约 2。获得 10 点格挡。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 10
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "契约 2。获得 13 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 13
+        }
+      ],
+      "keywords": [
+        "contract:2"
+      ]
+    },
+    "art_hint": "四枚星币构成方阵护盾，纹路间渗出赤红封蜡",
+    "notes": "coinA 自损换高额格挡"
+  },
+  {
+    "id": "coin_05",
+    "name": "星币五·拾星小兆",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "5",
+    "axis": "coinB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 0,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "消耗。占卜 2。在手牌中生成 1 枚「星币」。获得 8 点星尘。",
+    "effects": [
+      {
+        "op": "scry",
+        "n": 2
+      },
+      {
+        "op": "create",
+        "card_id": "coin_token",
+        "n": 1,
+        "to": "hand"
+      },
+      {
+        "op": "gain_gold",
+        "n": 8
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "消耗。占卜 3。在手牌中生成 2 枚「星币」。获得 12 点星尘。",
+      "effects": [
+        {
+          "op": "scry",
+          "n": 3
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 2,
+          "to": "hand"
+        },
+        {
+          "op": "gain_gold",
+          "n": 12
+        }
+      ],
+      "keywords": [
+        "exhaust"
+      ]
+    },
+    "art_hint": "落入铜盘中的五枚古星币，盘底映出微弱星图",
+    "notes": "0费一次性资源牌，带消耗避免无限刷星尘"
+  },
+  {
+    "id": "coin_06",
+    "name": "星币六·血偿追击",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "6",
+    "axis": "coinA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 7 点伤害。若本回合失去过生命，再造成 5 点伤害并抽 1 张牌。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 7,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "hp_lost_this_turn": true
+        },
+        "then": [
+          {
+            "op": "damage",
+            "value": 5,
+            "target": "enemy"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 9 点伤害。若本回合失去过生命，再造成 7 点伤害并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 9,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "hp_lost_this_turn": true
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 7,
+              "target": "enemy"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "倾斜的天平与六枚坠落的暗金星币，一端垂着红线",
+    "notes": "coinA 失血回报核心攻击牌"
+  },
+  {
+    "id": "coin_07",
+    "name": "星币七·重砝压顶",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "7",
+    "axis": "coinB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [],
+    "text": "造成 11 点伤害。施加 2 层易伤。在抽牌堆中生成 1 枚「星币」。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 11,
+        "target": "enemy"
+      },
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 2,
+        "target": "enemy"
+      },
+      {
+        "op": "create",
+        "card_id": "coin_token",
+        "n": 1,
+        "to": "draw"
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "造成 14 点伤害。施加 2 层易伤。在抽牌堆中生成 1 枚「星币」。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 14,
+          "target": "enemy"
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "draw"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "七枚厚重的黄铜星币叠成石碑状镇落",
+    "notes": "跨花色易伤输出牌，同时向牌库注入星币"
+  },
+  {
+    "id": "coin_08",
+    "name": "星币八·赎时典契",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "8",
+    "axis": "coinA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 0,
+    "keywords": [
+      "contract:3",
+      "exhaust"
+    ],
+    "text": "契约 3。消耗。获得 1 点能量，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "energy",
+        "n": 1
+      },
+      {
+        "op": "draw",
+        "n": 1
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "契约 3。消耗。获得 1 点能量，抽 2 张牌。",
+      "effects": [
+        {
+          "op": "energy",
+          "n": 1
+        },
+        {
+          "op": "draw",
+          "n": 2
+        }
+      ],
+      "keywords": [
+        "contract:3",
+        "exhaust"
+      ]
+    },
+    "art_hint": "刻满铭文的八枚星币围成沙漏，中间燃着红焰",
+    "notes": "coinA 爆发回费过牌，带消耗防无限"
+  },
+  {
+    "id": "coin_09",
+    "name": "星币九·众星齐掷",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "9",
+    "axis": "coinB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 6 点伤害。本回合每打出过 1 张牌，伤害 +2。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6,
+        "target": "enemy",
+        "plus_per": {
+          "source": "cards_played_this_turn",
+          "k": 2
+        }
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 8 点伤害。本回合每打出过 1 张牌，伤害 +3。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 8,
+          "target": "enemy",
+          "plus_per": {
+            "source": "cards_played_this_turn",
+            "k": 3
+          }
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "九枚连成弧线的星币如流星雨倾泻而下",
+    "notes": "配合0费星币衍生牌与跨花色多出牌体系"
+  },
+  {
+    "id": "coin_10",
+    "name": "星币十·苦修金律",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "10",
+    "axis": "coinA",
+    "rarity": "common",
+    "type": "power",
+    "cost": 1,
+    "keywords": [],
+    "text": "每回合开始时，失去 1 点生命，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "每回合开始时，失去 1 点生命，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "lose_hp",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "十枚星币嵌在荆棘金环上，环心渗出一滴红露",
+    "notes": "跨花色强力过牌能力，同时稳定触发每回合失血条件"
+  },
+  {
+    "id": "coin_page",
+    "name": "星币侍从·典当契书",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "page",
+    "axis": "coinA",
+    "rarity": "uncommon",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "contract:2"
+    ],
+    "text": "契约 2。选择并消耗 1 张手牌，获得 9 点格挡，抽 2 张牌。",
+    "effects": [
+      {
+        "op": "exhaust_hand",
+        "n": 1,
+        "choose": true
+      },
+      {
+        "op": "block",
+        "value": 9
+      },
+      {
+        "op": "draw",
+        "n": 2
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "契约 2。选择并消耗 1 张手牌，获得 12 点格挡，抽 2 张牌。",
+      "effects": [
+        {
+          "op": "exhaust_hand",
+          "n": 1,
+          "choose": true
+        },
+        {
+          "op": "block",
+          "value": 12
+        },
+        {
+          "op": "draw",
+          "n": 2
+        }
+      ],
+      "keywords": [
+        "contract:2"
+      ]
+    },
+    "art_hint": "戴礼帽的少年侍从手托黑金账册与封蜡金币",
+    "notes": "coinA 献祭手牌换防御与过牌，可清理状态或诅咒牌"
+  },
+  {
+    "id": "coin_knight",
+    "name": "星币骑士·吉兆巡礼",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "knight",
+    "axis": "coinB",
+    "rarity": "uncommon",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "占卜 3。抽 2 张牌。若本回合已净化过敌人，获得 1 点能量。",
+    "effects": [
+      {
+        "op": "scry",
+        "n": 3
+      },
+      {
+        "op": "draw",
+        "n": 2
+      },
+      {
+        "op": "if",
+        "cond": {
+          "purified_this_turn": true
+        },
+        "then": [
+          {
+            "op": "energy",
+            "n": 1
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "占卜 4。抽 3 张牌。若本回合已净化过敌人，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "scry",
+          "n": 4
+        },
+        {
+          "op": "draw",
+          "n": 3
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "披黑金重甲的骑士策马停驻，手中罗盘指向前方星阵",
+    "notes": "coinB 强力过牌与净化联动牌，跨花色可用"
+  },
+  {
+    "id": "coin_queen",
+    "name": "星币王后·血金王座",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "queen",
+    "axis": "coinA",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "每当你失去生命时，对所有敌人造成 5 点伤害。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "hp_lost",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 5,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "每当你失去生命时，对所有敌人造成 7 点伤害。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "hp_lost",
+          "effects": [
+            {
+              "op": "damage",
+              "value": 7,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "端坐黑金玫瑰王座的女王，指尖轻按一枚炽红星币",
+    "notes": "coinA 核心终端能力，将契约与敌方掉血转化为群体伤害"
+  },
+  {
+    "id": "coin_king",
+    "name": "星币国王·黄金律令",
+    "pool": "public",
+    "owner": null,
+    "suit": "coin",
+    "rank": "king",
+    "axis": "coinB",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "每回合开始时，占卜 3，并在手牌中生成 1 枚「星币」。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 3
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "每回合开始时，占卜 4，并在手牌中生成 2 枚「星币」。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "scry",
+              "n": 4
+            },
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 2,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "身披重金长袍的君王持星盘权杖，背后浮现运转的黄金星轨",
+    "notes": "coinB 核心终端能力，持续提供牌顶掌控与星币衍生"
+  }
+]

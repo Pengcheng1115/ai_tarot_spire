@@ -1,0 +1,270 @@
+[
+  {
+    "id": "rune_reverse_hourglass",
+    "name": "逆转沙漏",
+    "text": "弃掉所有手牌，抽等量的牌。",
+    "target": "none",
+    "effects": [],
+    "special": "reverse_hourglass",
+    "notes": "规范 DSL 中 discard 仅支持固定数量 n，无法表达“全部弃掉并抽等量牌”，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_star_prism",
+    "name": "碎星棱镜",
+    "text": "本回合你打出的下一张牌触发 2 次。",
+    "target": "none",
+    "effects": [],
+    "special": "double_next_card",
+    "notes": "规范 DSL 无“下一张牌重放”op，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_sealing_amber",
+    "name": "封魔琥珀",
+    "text": "使 1 名敌人本回合攻击意图变为 0。",
+    "target": "enemy",
+    "effects": [],
+    "special": "zero_enemy_attack_intent",
+    "notes": "规范 DSL 无“修改敌人攻击意图为 0”op，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_wax_sword",
+    "name": "宝剑火漆",
+    "text": "本回合所有手牌视为宝剑花色。",
+    "target": "none",
+    "effects": [],
+    "special": "hand_suit_sword",
+    "notes": "chain_set 仅设置连打花色而不会改变手牌花色用于净化与后续连打，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_wax_cup",
+    "name": "圣杯火漆",
+    "text": "本回合所有手牌视为圣杯花色。",
+    "target": "none",
+    "effects": [],
+    "special": "hand_suit_cup",
+    "notes": "chain_set 仅设置连打花色而不会改变手牌花色用于净化与后续连打，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_wax_wand",
+    "name": "权杖火漆",
+    "text": "本回合所有手牌视为权杖花色。",
+    "target": "none",
+    "effects": [],
+    "special": "hand_suit_wand",
+    "notes": "chain_set 仅设置连打花色而不会改变手牌花色用于净化与后续连打，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_wax_coin",
+    "name": "星币火漆",
+    "text": "本回合所有手牌视为星币花色。",
+    "target": "none",
+    "effects": [],
+    "special": "hand_suit_coin",
+    "notes": "chain_set 仅设置连打花色而不会改变手牌花色用于净化与后续连打，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_starlight_dew",
+    "name": "星辉露",
+    "text": "获得 2 点能量。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "energy",
+        "n": 2
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_spring_stone",
+    "name": "涌泉石",
+    "text": "抽 3 张牌。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "draw",
+        "n": 3
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_purify_incense",
+    "name": "净化香",
+    "text": "立即完成 1 名敌人的净化。",
+    "target": "enemy",
+    "effects": [
+      {
+        "op": "purify_progress",
+        "n": 99,
+        "target": "enemy"
+      }
+    ],
+    "special": null,
+    "notes": "以 n=99 填满目标敌人当前净化进度（上限仍受 Boss 每阶段仅可净化 1 次的规则约束）。"
+  },
+  {
+    "id": "rune_veil_peek",
+    "name": "窥帷",
+    "text": "揭开下一层所有 ？ 节点的内容。",
+    "target": "none",
+    "effects": [],
+    "special": "reveal_next_layer_veil",
+    "notes": "地图阶段使用；规范 DSL 仅覆盖战斗内结算，交由原型按 special 实现。"
+  },
+  {
+    "id": "rune_iron_meteor",
+    "name": "陨铁石",
+    "text": "获得 12 点格挡。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "block",
+        "value": 12
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_ember_firestone",
+    "name": "余烬火石",
+    "text": "对 1 名敌人造成 20 点伤害。",
+    "target": "enemy",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 20,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_meteor_shard",
+    "name": "流火碎晶",
+    "text": "对所有敌人造成 12 点伤害。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 12,
+        "hits": 1,
+        "target": "all"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_vita_nectar",
+    "name": "生命甘露",
+    "text": "回复 15 点生命。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "heal",
+        "n": 15
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_sharp_quartz",
+    "name": "锋芒晶石",
+    "text": "获得 3 层锋锐。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "sharpness",
+        "n": 3,
+        "target": "self"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_bastion_jade",
+    "name": "磐石翠玉",
+    "text": "获得 3 层坚毅。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "resolve",
+        "n": 3,
+        "target": "self"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_twilight_opal",
+    "name": "暮色欧泊",
+    "text": "使所有敌人获得 2 层易伤和 2 层虚弱。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 2,
+        "target": "all"
+      },
+      {
+        "op": "apply",
+        "status": "weak",
+        "n": 2,
+        "target": "all"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_coin_pouch",
+    "name": "鎏金星囊",
+    "text": "占卜 4。将 3 张星币加入手牌。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "scry",
+        "n": 4
+      },
+      {
+        "op": "create",
+        "card_id": "coin_token",
+        "n": 3,
+        "to": "hand"
+      }
+    ],
+    "special": null,
+    "notes": ""
+  },
+  {
+    "id": "rune_ash_crystal",
+    "name": "焚念灰晶",
+    "text": "选择消耗 1 张手牌。抽 2 张牌。",
+    "target": "none",
+    "effects": [
+      {
+        "op": "exhaust_hand",
+        "n": 1,
+        "choose": true
+      },
+      {
+        "op": "draw",
+        "n": 2
+      }
+    ],
+    "special": null,
+    "notes": ""
+  }
+]

@@ -1,0 +1,749 @@
+[
+  {
+    "id": "relic_silver_moon",
+    "name": "银月铭",
+    "rarity": "common",
+    "shape": "新月弯弧怀抱三颗镂空小星的半环状铜章",
+    "text": "每场战斗开始时，获得 8 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_ember",
+    "name": "余烬铭",
+    "rarity": "common",
+    "shape": "边缘呈炭火锯齿缺口的椭圆形铜章",
+    "text": "每场战斗结束时，回复 4 点生命。",
+    "effects": [],
+    "special": "heal_on_battle_end_4"
+  },
+  {
+    "id": "relic_sword_spine",
+    "name": "剑脊铭",
+    "rarity": "common",
+    "shape": "竖直剑脊中轴两侧生出对称羽翼的细长铜章",
+    "text": "每回合首次连打达到 3 张时，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "chain_reached:3",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_scales",
+    "name": "天平铭",
+    "rarity": "common",
+    "shape": "双盘低垂的对称天平轮廓铜章，横梁中央立起尖顶",
+    "text": "每净化 1 个敌人，获得 10 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "purify",
+        "effects": [
+          {
+            "op": "block",
+            "value": 10
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_wind_feather",
+    "name": "风羽铭",
+    "rarity": "common",
+    "shape": "斜掠折角并带三道尾端风痕的翎羽轮廓铜章",
+    "text": "每场战斗开始时，获得 1 层锋锐。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_stone_shield",
+    "name": "磐石铭",
+    "rarity": "common",
+    "shape": "上平下收的厚边八角塔盾形铜章",
+    "text": "每场战斗开始时，获得 1 层坚毅。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "resolve",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_whetstone_edge",
+    "name": "磨锋铭",
+    "rarity": "common",
+    "shape": "三角楔石与斜切刃面拼合的不规则多边形铜章",
+    "text": "每场战斗开始时，对所有敌人施加 1 层易伤。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_mist_bell",
+    "name": "雾铃铭",
+    "rarity": "common",
+    "shape": "顶部双耳垂环、下沿刻有波浪缺口的悬钟形铜章",
+    "text": "每场战斗开始时，对所有敌人施加 1 层虚弱。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "weak",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_coin_pouch",
+    "name": "星囊铭",
+    "rarity": "common",
+    "shape": "束口鼓腹且顶部系着十字星结的钱袋轮廓铜章",
+    "text": "每场战斗开始时，占卜 2，并将 1 张「星币」加入手牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 2
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_tide_conch",
+    "name": "潮螺铭",
+    "rarity": "common",
+    "shape": "螺尖向右微卷的螺旋海螺剖面铜章",
+    "text": "每场战斗开始时，对所有敌人施加 2 层潮汐。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 2,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_verdict_seal",
+    "name": "裁印铭",
+    "rarity": "common",
+    "shape": "正六边形外框内嵌十字星准线的镂空铜章",
+    "text": "每回合首次打出宝剑牌时，对所有敌人施加 1 层印记。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "suit_played:sword",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 1,
+            "target": "all"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_torch_crown",
+    "name": "炽冠铭",
+    "rarity": "common",
+    "shape": "三簇火舌向上攒聚的锯齿王冠轮廓铜章",
+    "text": "每打出 1 张能力牌，获得 4 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "power_played",
+        "effects": [
+          {
+            "op": "block",
+            "value": 4
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_blood_thorn",
+    "name": "血棘铭",
+    "rarity": "common",
+    "shape": "双股荆棘交缠成环并向外刺出尖芒的圆环铜章",
+    "text": "每回合首次失去生命时，获得 5 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "hp_lost",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_ash_seal",
+    "name": "灰烬铭",
+    "rarity": "common",
+    "shape": "一角崩裂斜缺的方形石碑轮廓铜章",
+    "text": "每消耗 1 张牌，获得 3 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "exhausted",
+        "effects": [
+          {
+            "op": "block",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_quill_scroll",
+    "name": "折笺铭",
+    "rarity": "common",
+    "shape": "左下角卷折成三角折痕的长方书卷形铜章",
+    "text": "每弃置 1 张牌，对随机 1 个敌人造成 3 点伤害。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "discarded",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 3,
+            "hits": 1,
+            "target": "random"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_star_reaper",
+    "name": "拾星铭",
+    "rarity": "common",
+    "shape": "带弯钩短柄与四角星尖的镰月形铜章",
+    "text": "每击杀 1 个敌人，获得 5 点星尘。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "enemy_killed",
+        "effects": [
+          {
+            "op": "gain_gold",
+            "n": 5
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_veil_seal",
+    "name": "帷幕铭",
+    "rarity": "uncommon",
+    "shape": "垂坠石榴流苏的拱形帷幕铜章",
+    "text": "？ 节点不会翻出伏击战。",
+    "effects": [],
+    "special": "no_ambush_in_mystery_node"
+  },
+  {
+    "id": "relic_divination_compass",
+    "name": "占卜罗盘",
+    "rarity": "uncommon",
+    "shape": "八角星芒指针嵌于缺口圆盘的罗盘铜章",
+    "text": "地图上提前显示每个 ？ 节点翻出的是正位还是逆位。",
+    "effects": [],
+    "special": "reveal_mystery_node_orientation"
+  },
+  {
+    "id": "relic_twin_seal",
+    "name": "双子铭",
+    "rarity": "uncommon",
+    "shape": "背向相依的双生星面半圆对合铜章",
+    "text": "连打从第 2 张起直接按第 3 张的加成计算。",
+    "effects": [],
+    "special": "chain_starts_at_tier_3"
+  },
+  {
+    "id": "relic_hourglass_seal",
+    "name": "沙漏铭",
+    "rarity": "uncommon",
+    "shape": "腰身束紧、上下流沙对称的细框沙漏铜章",
+    "text": "每 3 回合，回合开始时额外抽 2 张牌。",
+    "effects": [],
+    "special": "every_3_turns_draw_2"
+  },
+  {
+    "id": "relic_wax_seal",
+    "name": "火漆铭",
+    "rarity": "uncommon",
+    "shape": "不规则滴蜡溢边压印星徽的火漆铜章",
+    "text": "占星符石槽位 +1。",
+    "effects": [],
+    "special": "rune_slots_plus_1"
+  },
+  {
+    "id": "relic_bridge_star",
+    "name": "桥星铭",
+    "rarity": "uncommon",
+    "shape": "悬垂四片薄锋铜铎的三角镂空风铃章",
+    "text": "每回合首次换花色时，连打计数不归零，直接延续到新花色。",
+    "effects": [],
+    "special": "first_suit_switch_keeps_chain"
+  },
+  {
+    "id": "relic_chant_candle",
+    "name": "咏烛铭",
+    "rarity": "uncommon",
+    "shape": "烛泪螺旋垂落于圆托盘上的高脚烛台章",
+    "text": "每回合首次打出能力牌时，获得 1 点能量。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "power_played",
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_empty_cup",
+    "name": "空杯铭",
+    "rarity": "uncommon",
+    "shape": "螺旋鹦鹉螺剖面嵌水波刻纹的扇形铜章",
+    "text": "回合结束时，若手牌不超过 1 张，获得 6 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_end",
+        "cond": {
+          "hand_lte": 1
+        },
+        "effects": [
+          {
+            "op": "block",
+            "value": 6
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_verdict_bell",
+    "name": "断罪铃铭",
+    "rarity": "uncommon",
+    "shape": "顶部带十字铃纽的六角铜铎章",
+    "text": "每回合首次连打达到 3 张时，对所有敌人施加 1 层易伤。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "chain_reached:3",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 1,
+            "target": "all"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_obsidian_thorn",
+    "name": "黑曜刺铭",
+    "rarity": "uncommon",
+    "shape": "外缘生出八道倒刺的菱形黑曜铜章",
+    "text": "每失去 1 次生命，对随机 1 个敌人造成 5 点伤害（每回合限 3 次）。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "hp_lost",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 5,
+            "hits": 1,
+            "target": "random"
+          }
+        ],
+        "limit_per_turn": 3
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_stardust_pouch",
+    "name": "星屑囊铭",
+    "rarity": "uncommon",
+    "shape": "束口布囊缀以五角星扣的浮雕铜章",
+    "text": "每净化 1 个敌人，将 2 张「星币」加入手牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "purify",
+        "effects": [
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 2,
+            "to": "hand"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_bead_string",
+    "name": "连珠铭",
+    "rarity": "uncommon",
+    "shape": "细颈广腹、瓶口封有双耳绳结的药瓶铜章",
+    "text": "每回合打出第 3 张牌后，首次打出攻击牌时获得 1 层锋锐。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "attack_played",
+        "cond": {
+          "cards_played_this_turn_gte": 3
+        },
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_full_chalice",
+    "name": "满盈圣杯",
+    "rarity": "rare",
+    "shape": "杯沿溢出三道水波纹的宽口高足圣杯章",
+    "text": "所有敌人的净化需求 -1（最少为 1）。",
+    "effects": [],
+    "special": "purify_need_minus_1"
+  },
+  {
+    "id": "relic_star_ring",
+    "name": "星环",
+    "rarity": "rare",
+    "shape": "双轨交错绕转并嵌有十颗星钉的镂空环章",
+    "text": "每打出 10 张牌，对所有敌人造成 10 点伤害。",
+    "effects": [],
+    "special": "every_10_cards_damage_all_10"
+  },
+  {
+    "id": "relic_astrolabe_four",
+    "name": "四象仪铭",
+    "rarity": "rare",
+    "shape": "四道交叉黄道环抱中心星点的浑天仪铜章",
+    "text": "每场战斗开始时，获得 1 点能量，抽 2 张牌，并占卜 3。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 2
+          },
+          {
+            "op": "scry",
+            "n": 3
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_starforge_anvil",
+    "name": "锻星砧铭",
+    "rarity": "rare",
+    "shape": "锤痕交错的倒梯形星铁锻砧铜章",
+    "text": "每场战斗开始时，获得 1 层锋锐。每净化 1 个敌人，获得 1 层坚毅。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "purify",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "resolve",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_empty_mirror",
+    "name": "虚怀镜铭",
+    "rarity": "rare",
+    "shape": "中心留空、外圈刻满逆顺箭矢的无底圆镜章",
+    "text": "每回合首次在打出牌后手牌不超过 1 张时，抽 2 张牌并获得 1 点能量。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "card_played",
+        "cond": {
+          "hand_lte": 1
+        },
+        "effects": [
+          {
+            "op": "draw",
+            "n": 2
+          },
+          {
+            "op": "energy",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_solar_corona",
+    "name": "赤金日冕铭",
+    "rarity": "rare",
+    "shape": "十二道尖锐日光芒外扩的太阳日冕铜章",
+    "text": "每场战斗开始时，对所有敌人造成 8 点伤害，并使所有敌人净化进度 +1。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 8,
+            "hits": 1,
+            "target": "all"
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_empress_mirror",
+    "name": "皇后之镜",
+    "rarity": "shop",
+    "shape": "带玫瑰枝蔓细柄的卵圆形手持铜镜轮廓",
+    "text": "商店所有商品 8 折。",
+    "effects": [],
+    "special": "shop_discount_20"
+  },
+  {
+    "id": "relic_four_winds_compass",
+    "name": "四象风仪",
+    "rarity": "shop",
+    "shape": "四端伸出箭簇指针、中心圆形镂空的十字星盘铜章",
+    "text": "每回合首次净化敌人时，获得 1 点能量并抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "purify",
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_chain_pendulum",
+    "name": "连星灵摆",
+    "rarity": "shop",
+    "shape": "顶端带悬环、下端收为六棱锥尖的长菱形灵摆铜章",
+    "text": "每回合首次连打达到 4 张时，获得 1 点能量，并对所有敌人造成 6 点伤害。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "chain_reached:4",
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "damage",
+            "value": 6,
+            "hits": 1,
+            "target": "all"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  {
+    "id": "relic_world_axis",
+    "name": "世界之轴",
+    "rarity": "boss",
+    "shape": "纵贯双环星轨的垂直长矛轴心铜章",
+    "text": "每回合能量 +1，但每回合少抽 1 张牌。",
+    "effects": [],
+    "special": "boss_energy_plus_1_draw_minus_1"
+  },
+  {
+    "id": "relic_reversed_crown",
+    "name": "逆位之冠",
+    "rarity": "boss",
+    "shape": "尖刺朝下倒扣的三叉逆位王冠铜章",
+    "text": "每回合能量 +1，但所有敌人的净化需求 +1。",
+    "effects": [],
+    "special": "boss_energy_plus_1_purify_plus_1"
+  },
+  {
+    "id": "relic_fool_boots",
+    "name": "愚者之履",
+    "rarity": "boss",
+    "shape": "鞋跟生出小羽翼的尖头旅人短靴铜章",
+    "text": "每回合能量 +1，但篝火不能休息。",
+    "effects": [],
+    "special": "boss_energy_plus_1_no_campfire_rest"
+  }
+]

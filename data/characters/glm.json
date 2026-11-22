@@ -1,0 +1,869 @@
+{
+  "id": "glm",
+  "name": "智谱 GLM",
+  "arcana": "XI 正义",
+  "suit": "sword",
+  "axis": "swordB",
+  "look": "黑色长发、黑白学院裙、书本、Z 标识（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "因果记账",
+    "text": "每回合前 2 次打出宝剑牌时，对所有敌人施加 1 层印记。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "suit_played:sword",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 1,
+            "target": "all"
+          }
+        ],
+        "limit_per_turn": 2
+      }
+    ],
+    "special": null
+  },
+  "companion_passive": {
+    "name": "开庭质证",
+    "text": "每场战斗开始时，对所有敌人施加 1 层易伤。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "改为：每场战斗开始时，对所有敌人施加 2 层易伤和 2 层印记。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 2,
+            "target": "all"
+          },
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "all"
+          }
+        ]
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "因果卷宗：宝剑连打不断叠印记（主命被动每张宝剑牌 +1 层），再用裁决一次清算。",
+    "乙": "封卷待审：蓄势剑牌留在手里成长，本回合先切花色净化，拿到净化收益后再出手裁决。"
+  },
+  "cards": [
+    {
+      "id": "glm_c01",
+      "name": "举证",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 4 点格挡。施加 1 层印记。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 4
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 6 点格挡。施加 2 层印记。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 6
+          },
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "摊开的黑白学院法典上浮现银色天平星象",
+      "notes": "主命起始牌 1：提供基础防线与首回合印记铺垫。"
+    },
+    {
+      "id": "glm_c02",
+      "name": "量刑",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 5 点伤害。裁决目标。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "verdict",
+          "per_stack": 3,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 7 点伤害。裁决目标。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "verdict",
+            "per_stack": 3,
+            "target": "enemy"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "刻有精密刻度与 Z 徽记的细长戒尺凌空劈下",
+      "notes": "主命起始牌 2：开局即可配合举证与主命被动触发裁决。"
+    },
+    {
+      "id": "glm_c03",
+      "name": "归档",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [],
+      "text": "施加 2 层印记。抽 1 张牌。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "施加 3 层印记。抽 1 张牌。",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "按编号整齐排入黑金书匣的羊皮卷宗",
+      "notes": "流派甲普通牌 1：0 费过牌并垫连打计数。"
+    },
+    {
+      "id": "glm_c04",
+      "name": "批注",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 6 点伤害；若目标印记至少 3 层，改为 10 点。",
+      "effects": [
+        {
+          "op": "if",
+          "cond": {
+            "target_has": {
+              "status": "mark",
+              "n": 3
+            }
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 10,
+              "hits": 1,
+              "target": "enemy"
+            }
+          ],
+          "else": [
+            {
+              "op": "damage",
+              "value": 6,
+              "hits": 1,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 8 点伤害；若目标印记至少 3 层，改为 12 点。",
+        "effects": [
+          {
+            "op": "if",
+            "cond": {
+              "target_has": {
+                "status": "mark",
+                "n": 3
+              }
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 12,
+                "hits": 1,
+                "target": "enemy"
+              }
+            ],
+            "else": [
+              {
+                "op": "damage",
+                "value": 8,
+                "hits": 1,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "朱红钢笔尖在书页边缘划出锋利折线",
+      "notes": "流派甲普通牌 2：不消耗印记的条件直伤。审校：两个 damage op 合并为条件单段；升级 8+6→8/12。"
+    },
+    {
+      "id": "glm_c05",
+      "name": "群审",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。对所有敌人施加 2 层印记。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 2,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 7 点格挡。对所有敌人施加 3 层印记。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 3,
+            "target": "all"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "三道对称展开的剑形书签悬停在牌桌上方",
+      "notes": "流派甲普通牌 3：群体铺垫印记与格挡。"
+    },
+    {
+      "id": "glm_c06",
+      "name": "追诉",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 4 点伤害。目标每有 1 层印记，伤害 +2。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 4,
+          "hits": 1,
+          "target": "enemy",
+          "plus_per": {
+            "source": "marks_on_target",
+            "k": 2
+          }
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 6 点伤害。目标每有 1 层印记，伤害 +2。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 6,
+            "hits": 1,
+            "target": "enemy",
+            "plus_per": {
+              "source": "marks_on_target",
+              "k": 2
+            }
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "一柄细剑沿着星芒锁链贯穿过往的罪证页",
+      "notes": "流派甲罕见牌 1：高印记时的持续输出手段，保留印记等待终审。审校：升级的缩放 k 2→3 在主命被动下增长过快，改为基数 +3。"
+    },
+    {
+      "id": "glm_c07",
+      "name": "判例汇编",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合开始时，对所有敌人施加 2 层印记。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 2,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每回合开始时，对所有敌人施加 2 层印记。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "apply",
+                "status": "mark",
+                "n": 2,
+                "target": "all"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "烫金线装的厚重典籍在黑白书架间自动翻页",
+      "notes": "流派甲罕见牌 2：长线战斗稳定叠印记引擎。"
+    },
+    {
+      "id": "glm_c08",
+      "name": "终审判决",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordB",
+      "rarity": "rare",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [],
+      "text": "对所有敌人造成 8 点伤害。对所有敌人施加 2 层印记，然后裁决所有敌人（每层 4 点）。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 8,
+          "hits": 1,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 2,
+          "target": "all"
+        },
+        {
+          "op": "verdict",
+          "per_stack": 4,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "对所有敌人造成 11 点伤害。对所有敌人施加 2 层印记，然后裁决所有敌人（每层 4 点）。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 11,
+            "hits": 1,
+            "target": "all"
+          },
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "all"
+          },
+          {
+            "op": "verdict",
+            "per_stack": 4,
+            "target": "all"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "黑发少女手持平衡双剑与光辉法典立于星环中央（人物星魂）",
+      "notes": "流派甲稀有终点：高倍率群体裁决。审校：主命被动叠层后每敌可达 40+ 群伤，基础伤害 10→8、附加印记 3→2。"
+    },
+    {
+      "id": "glm_c09",
+      "name": "封存案卷",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。获得 5 点格挡。若本回合已净化过敌人，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "蓄势。获得 7 点格挡。若本回合已净化过敌人，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "系上黑白丝带与火漆印的机密书盒",
+      "notes": "流派乙普通牌 1：鼓励先切别的花色净化，再打出已蓄势的防牌。审校：蓄势本身是收益，参照公共蓄势牌（1 费 5 格挡）把格挡 6→5（升级 8→7）。"
+    },
+    {
+      "id": "glm_c10",
+      "name": "悬衡一击",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。造成 5 点伤害。施加 1 层印记。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "蓄势。造成 7 点伤害。施加 2 层印记。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "悬停在天平砝码旁的纯白短剑",
+      "notes": "流派乙普通牌 2：切花色净化时留在手中养大。审校：蓄势 + 印记，伤害 6→5（升级 8→7）。"
+    },
+    {
+      "id": "glm_c11",
+      "name": "跨卷索引",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "exhaust"
+      ],
+      "text": "获得 5 点格挡。目标净化进度 +1。抽 1 张牌。消耗。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "purify_progress",
+          "n": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 8 点格挡。目标净化进度 +1。抽 1 张牌。消耗。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": [
+          "exhaust"
+        ]
+      },
+      "art_hint": "四色书签同时夹入同一卷法典的交叉目录页",
+      "notes": "流派乙普通牌 3：不断宝剑连打也能推进跨花色净化。审校：宝剑牌直接推进任意净化会让玩家不必切花色，加「消耗」限制为每场 1 次。"
+    },
+    {
+      "id": "glm_c12",
+      "name": "因果勘误",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "uncommon",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "施加 2 层易伤和 2 层虚弱。若本回合已净化过敌人，额外施加 3 层印记。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "apply",
+          "status": "weak",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 3,
+              "target": "enemy"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "施加 3 层易伤和 3 层虚弱。若本回合已净化过敌人，额外施加 3 层印记。",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "apply",
+            "status": "weak",
+            "n": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "apply",
+                "status": "mark",
+                "n": 3,
+                "target": "enemy"
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "红笔批改过的错题页在星光下重新对齐",
+      "notes": "流派乙罕见牌 1：净化后的强力减益与印记补强。审校：升级降为 0 费的 2 易伤 2 虚弱过强，改为保持 1 费、各 +1 层。"
+    },
+    {
+      "id": "glm_c13",
+      "name": "正义的天平",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每当你净化 1 个敌人，获得 6 点格挡并对所有敌人施加 2 层印记。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "block",
+              "value": 6
+            },
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 2,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每当你净化 1 个敌人，获得 9 点格挡并对所有敌人施加 3 层印记。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "block",
+                "value": 9
+              },
+              {
+                "op": "apply",
+                "status": "mark",
+                "n": 3,
+                "target": "all"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "左右托盘分别盛放青铜星盘与银剑的古典天平",
+      "notes": "流派乙罕见牌 2：把净化直接转化为防守与印记。"
+    },
+    {
+      "id": "glm_c14",
+      "name": "法典终校",
+      "pool": "character",
+      "owner": "glm",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "rare",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。造成 14 点伤害，裁决目标。若本回合已净化过敌人，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 14,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "verdict",
+          "per_stack": 3,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "蓄势。造成 18 点伤害，裁决目标。若本回合已净化过敌人，获得 1 点能量。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 18,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "verdict",
+            "per_stack": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "少女合上带有 Z 字封扣的黑白典籍，万千刻度化作长剑落下（人物星魂）",
+      "notes": "流派乙稀有终点：蓄势养大后在净化回合一击终结。审校：升级同时加伤害和裁决倍率，只保留伤害提升（14→18）。"
+    }
+  ]
+}

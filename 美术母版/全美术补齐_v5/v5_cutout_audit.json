@@ -1,0 +1,526 @@
+{
+  "only_chars": false,
+  "char_cutouts_total": 8,
+  "white_bg_cutouts_total": 15,
+  "shop_bg": {
+    "id": "shop_bg",
+    "size": [
+      1280,
+      720
+    ],
+    "mode": "RGB",
+    "bytes": 175848,
+    "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arenas\\shop_bg.webp"
+  },
+  "failures": [],
+  "contact_sheet": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v5\\2026-11-22_v5左侧愚者星魂与HUD美术总览.png",
+  "char_cutout_records": [
+    {
+      "id": "chatgpt",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 94560,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 36.18,
+      "semitrans_glow_pct": 4.81,
+      "transparent_bg_pct": 59.01,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\chatgpt.webp"
+    },
+    {
+      "id": "claude",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 91434,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 35.54,
+      "semitrans_glow_pct": 3.93,
+      "transparent_bg_pct": 60.53,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\claude.webp"
+    },
+    {
+      "id": "deepseek",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 52748,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 26.54,
+      "semitrans_glow_pct": 2.0,
+      "transparent_bg_pct": 71.46,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\deepseek.webp"
+    },
+    {
+      "id": "gemini",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 94350,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 37.5,
+      "semitrans_glow_pct": 4.78,
+      "transparent_bg_pct": 57.72,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\gemini.webp"
+    },
+    {
+      "id": "glm",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 70050,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 30.31,
+      "semitrans_glow_pct": 2.6,
+      "transparent_bg_pct": 67.08,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\glm.webp"
+    },
+    {
+      "id": "grok",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 77738,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 35.2,
+      "semitrans_glow_pct": 2.93,
+      "transparent_bg_pct": 61.87,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\grok.webp"
+    },
+    {
+      "id": "kimi",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 68574,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 31.38,
+      "semitrans_glow_pct": 2.45,
+      "transparent_bg_pct": 66.17,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\kimi.webp"
+    },
+    {
+      "id": "qwen",
+      "size": [
+        448,
+        600
+      ],
+      "mode": "RGBA",
+      "bytes": 68158,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "outer_border_max_alpha": 0,
+      "opaque_pct": 31.87,
+      "semitrans_glow_pct": 2.48,
+      "transparent_bg_pct": 65.66,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\chars_cutout\\qwen.webp"
+    }
+  ],
+  "white_bg_cutout_records": [
+    {
+      "id": "fool_idle",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 50460,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2251,
+      "occupancy_pct": 22.51,
+      "specks_removed": 1,
+      "holes_pixels": 1601,
+      "edge_mean_luma": 15.95,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\player\\fool_idle.webp"
+    },
+    {
+      "id": "status_vulnerable",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24150,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4952,
+      "occupancy_pct": 49.52,
+      "specks_removed": 0,
+      "holes_pixels": 16,
+      "edge_mean_luma": 15.95,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_vulnerable.webp"
+    },
+    {
+      "id": "status_weak",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21238,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4953,
+      "occupancy_pct": 49.53,
+      "specks_removed": 0,
+      "holes_pixels": 120,
+      "edge_mean_luma": 15.95,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_weak.webp"
+    },
+    {
+      "id": "status_frail",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 26410,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5951,
+      "occupancy_pct": 59.51,
+      "specks_removed": 0,
+      "holes_pixels": 19,
+      "edge_mean_luma": 15.3,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_frail.webp"
+    },
+    {
+      "id": "status_sharpness",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 20386,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3094,
+      "occupancy_pct": 30.94,
+      "specks_removed": 0,
+      "holes_pixels": 4965,
+      "edge_mean_luma": 14.14,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_sharpness.webp"
+    },
+    {
+      "id": "status_resolve",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21724,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5083,
+      "occupancy_pct": 50.83,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 15.34,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_resolve.webp"
+    },
+    {
+      "id": "status_mark",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27914,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.504,
+      "occupancy_pct": 50.4,
+      "specks_removed": 0,
+      "holes_pixels": 18054,
+      "edge_mean_luma": 15.24,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_mark.webp"
+    },
+    {
+      "id": "status_tide",
+      "subgroup": "status",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25212,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4715,
+      "occupancy_pct": 47.15,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 17.96,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\status_tide.webp"
+    },
+    {
+      "id": "hud_hp_heart",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27530,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5074,
+      "occupancy_pct": 50.74,
+      "specks_removed": 0,
+      "holes_pixels": 8174,
+      "edge_mean_luma": 14.87,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_hp_heart.webp"
+    },
+    {
+      "id": "hud_stardust",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27500,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.549,
+      "occupancy_pct": 54.9,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 14.63,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_stardust.webp"
+    },
+    {
+      "id": "hud_shield",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22396,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4379,
+      "occupancy_pct": 43.79,
+      "specks_removed": 0,
+      "holes_pixels": 2595,
+      "edge_mean_luma": 13.79,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_shield.webp"
+    },
+    {
+      "id": "hud_deck_back",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 20868,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5849,
+      "occupancy_pct": 58.49,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 18.79,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_deck_back.webp"
+    },
+    {
+      "id": "hud_energy_core",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22560,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4361,
+      "occupancy_pct": 43.61,
+      "specks_removed": 0,
+      "holes_pixels": 388,
+      "edge_mean_luma": 13.8,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_energy_core.webp"
+    },
+    {
+      "id": "hud_fool_token",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 15446,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2947,
+      "occupancy_pct": 29.47,
+      "specks_removed": 0,
+      "holes_pixels": 1303,
+      "edge_mean_luma": 15.69,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_fool_token.webp"
+    },
+    {
+      "id": "hud_empty_companion_seal",
+      "subgroup": "hud",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24332,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6082,
+      "occupancy_pct": 60.82,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 14.08,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_empty_companion_seal.webp"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "updated_at": "2026-11-22T04:09:38.028128+00:00",
+  "best_selected": "cand2",
+  "deployed_to_production": true,
+  "production_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\player\\fool_idle.webp",
+  "backup_webp": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\fool_idle_v5_backup.webp",
+  "contact_sheet": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\2026-11-22_愚者方案A_新旧与1_4剪影并排对比.png",
+  "failures": [],
+  "records": {
+    "v5_backup": {
+      "id": "v5_backup",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 50460,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2251,
+      "occupancy_pct": 22.51,
+      "edge_mean_luma": 15.95,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\fool_idle_v5_backup.webp"
+    },
+    "cand1": {
+      "id": "fool_v6_cand1",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 56904,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2966,
+      "occupancy_pct": 29.66,
+      "edge_mean_luma": 15.71,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\cutout_webp\\fool_v6_cand1.webp",
+      "specks_removed": 0,
+      "holes_pixels": 11430,
+      "cand_id": "cand1",
+      "title": "Cand 1 · 前跨步举玫瑰+高持星仪悬灯杖"
+    },
+    "cand2": {
+      "id": "fool_v6_cand2",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 67614,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3802,
+      "occupancy_pct": 38.02,
+      "edge_mean_luma": 15.91,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\cutout_webp\\fool_v6_cand2.webp",
+      "specks_removed": 0,
+      "holes_pixels": 6185,
+      "cand_id": "cand2",
+      "title": "Cand 2 · 微俯蓄势单目微光+三角广角风衣"
+    },
+    "cand3": {
+      "id": "fool_v6_cand3",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 65866,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3707,
+      "occupancy_pct": 37.07,
+      "edge_mean_luma": 17.22,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\cutout_webp\\fool_v6_cand3.webp",
+      "specks_removed": 0,
+      "holes_pixels": 6496,
+      "cand_id": "cand3",
+      "title": "Cand 3 · 3/4凛冽回眸+包肩展开+斜持长杖"
+    },
+    "fool_idle_prod": {
+      "id": "fool_idle_prod",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 67614,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3802,
+      "occupancy_pct": 38.02,
+      "edge_mean_luma": 15.91,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\player\\fool_idle.webp"
+    }
+  }
+}

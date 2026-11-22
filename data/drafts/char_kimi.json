@@ -1,0 +1,907 @@
+{
+  "id": "kimi",
+  "name": "Kimi",
+  "arcana": "XVIII 月亮",
+  "suit": "cup",
+  "axis": "cupA",
+  "look": "白色长发、深蓝礼裙、月夜与 K 标识（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "满月潮汐",
+    "text": "每场战斗开始时，对所有敌人施加 1 层潮汐；你的「潮汐」改为满 5 层引爆（原为 7 层），且每层伤害由 3 点提升至 4 点。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "special": "kimi_moon_tide"
+  },
+  "companion_passive": {
+    "name": "月下倒影",
+    "text": "每场战斗开始时，占卜 2 并获得 6 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 2
+          },
+          {
+            "op": "block",
+            "value": 6
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "每场战斗开始时，改为占卜 3 并获得 10 点格挡；此外，每回合首次打出圣杯牌时占卜 1。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 3
+          },
+          {
+            "op": "block",
+            "value": 10
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "suit_played:cup",
+        "limit_per_turn": 1,
+        "effects": [
+          {
+            "op": "scry",
+            "n": 1
+          }
+        ]
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "深海满月（圣杯 A 潮汐）：快速叠加并扩散潮汐，利用提前满月引爆与层数增伤压制敌人。",
+    "乙": "静水潜流（混搭权杖 B 蓄势）：在手中静默蓄积攻防牌并配合占卜与净化推进，切换花色完成净化后一举爆发。"
+  },
+  "cards": [
+    {
+      "id": "kimi_c01",
+      "name": "月影涟漪",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 6 点伤害。施加 1 层潮汐。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 8 点伤害。施加 2 层潮汐。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 8,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "深蓝月夜下水面泛起的银白波纹，边缘隐约浮现 K 形徽记",
+      "notes": "主命起始牌 1：补足起始牌组圣杯攻击牌并起手叠加潮汐"
+    },
+    {
+      "id": "kimi_c02",
+      "name": "深蓝帷幕",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。对所有敌人施加 1 层潮汐。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 1,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 7 点格挡。对所有敌人施加 2 层潮汐。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 2,
+            "target": "all"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "如水波般垂落的深蓝星纱礼裙下摆，映着静谧弯月",
+      "notes": "主命起始牌 2：基础防御兼群体铺潮汐"
+    },
+    {
+      "id": "kimi_c03",
+      "name": "暗流涌动",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 5 点伤害。目标每有 1 层潮汐，额外造成 2 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy",
+          "plus_per": {
+            "source": "tide_on_target",
+            "k": 2
+          }
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 6 点伤害。目标每有 1 层潮汐，额外造成 3 点伤害。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 6,
+            "hits": 1,
+            "target": "enemy",
+            "plus_per": {
+              "source": "tide_on_target",
+              "k": 3
+            }
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "平静海面之下悄然汇聚的银蓝漩涡与水刃",
+      "notes": "流派甲普通牌：潮汐层数直接变现的单体输出"
+    },
+    {
+      "id": "kimi_c04",
+      "name": "弦月微澜",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [],
+      "text": "施加 2 层潮汐。若连打计数至少为 2，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 2
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "施加 3 层潮汐。若连打计数至少为 2，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "chain_gte": 2
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "悬于银杯上方的细长新月与一滴坠落的水珠",
+      "notes": "流派甲普通牌：0 费垫连打、叠潮汐并过牌"
+    },
+    {
+      "id": "kimi_c05",
+      "name": "沉眠潮声",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 6 点格挡。施加 2 层潮汐；若目标已有至少 3 层潮汐，再施加 1 层虚弱。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 6
+        },
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "target_has": {
+              "status": "tide",
+              "n": 3
+            }
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "weak",
+              "n": 1,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 8 点格挡。施加 3 层潮汐；若目标已有至少 3 层潮汐，再施加 2 层虚弱。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          },
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 3,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "target_has": {
+                "status": "tide",
+                "n": 3
+              }
+            },
+            "then": [
+              {
+                "op": "apply",
+                "status": "weak",
+                "n": 2,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "月光照映的深水螺壳，表面缠绕着幽蓝幻雾",
+      "notes": "流派甲普通牌：攻防一体并附带虚弱控制"
+    },
+    {
+      "id": "kimi_c06",
+      "name": "银白朔望",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [],
+      "text": "对所有敌人造成 8 点伤害，并施加 3 层潮汐。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 8,
+          "hits": 1,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 3,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "对所有敌人造成 11 点伤害，并施加 4 层潮汐。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 11,
+            "hits": 1,
+            "target": "all"
+          },
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 4,
+            "target": "all"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "双月重叠倒映在广阔夜海之上，银色浪潮向四面席卷",
+      "notes": "流派甲罕见牌：群体压血与快速群体满月"
+    },
+    {
+      "id": "kimi_c07",
+      "name": "月盈汐律",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合开始时，对所有敌人施加 1 层潮汐。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "apply",
+              "status": "tide",
+              "n": 1,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每回合开始时，对所有敌人施加 1 层潮汐。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "apply",
+                "status": "tide",
+                "n": 1,
+                "target": "all"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "随月相旋转的深蓝潮汐星盘，中央嵌着银色 K 印",
+      "notes": "流派甲罕见能力：每回合稳定抬高全场潮汐水位"
+    },
+    {
+      "id": "kimi_c08",
+      "name": "苍蓝月蚀",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupA",
+      "rarity": "rare",
+      "type": "skill",
+      "cost": 2,
+      "keywords": [
+        "exhaust"
+      ],
+      "text": "获得 12 点格挡。对所有敌人施加 4 层潮汐与 2 层易伤。消耗。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 12
+        },
+        {
+          "op": "apply",
+          "status": "tide",
+          "n": 4,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 2,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 12 点格挡。对所有敌人施加 4 层潮汐与 2 层易伤。消耗。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 12
+          },
+          {
+            "op": "apply",
+            "status": "tide",
+            "n": 4,
+            "target": "all"
+          },
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 2,
+            "target": "all"
+          }
+        ],
+        "keywords": [
+          "exhaust"
+        ]
+      },
+      "art_hint": "白色长发少女立于深蓝月蚀剪影前，指尖轻落处海潮瞬间满溢",
+      "notes": "流派甲稀有终点牌：一卡引爆全场潮汐并铺设易伤窗口"
+    },
+    {
+      "id": "kimi_c09",
+      "name": "静湖潜锋",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。造成 6 点伤害。若本回合已净化过敌人，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "蓄势。造成 9 点伤害。若本回合已净化过敌人，获得 1 点能量。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 9,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "倒映孤月的静谧深湖，水底潜藏着一抹寒光",
+      "notes": "流派乙普通牌：切花色净化期间留手蓄势，净化当回合低费补刀回能"
+    },
+    {
+      "id": "kimi_c10",
+      "name": "镜月守望",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。获得 5 点格挡。占卜 1。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "scry",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "蓄势。获得 8 点格挡。占卜 2。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          },
+          {
+            "op": "scry",
+            "n": 2
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "镜面般的水盆映出重叠的月亮与星象倒影",
+      "notes": "流派乙普通牌：蓄积护盾并用占卜筛选下回合所需的净化花色"
+    },
+    {
+      "id": "kimi_c11",
+      "name": "渡津之水",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "retain"
+      ],
+      "text": "保留。获得 5 点格挡。使目标净化进度 +1，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "purify_progress",
+          "n": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "保留。获得 5 点格挡。使目标净化进度 +1，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": [
+          "retain"
+        ]
+      },
+      "art_hint": "月色渡口漂浮的银色圣杯，杯中清泉指引迷途航向",
+      "notes": "流派乙普通牌：保留在手以在关键回合补足任意花色敌人的最后 1 点净化"
+    },
+    {
+      "id": "kimi_c12",
+      "name": "无声汐斩",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。造成 12 点伤害。若本回合已净化过敌人，获得 6 点格挡并施加 2 层潮汐。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 12,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "block",
+              "value": 6
+            },
+            {
+              "op": "apply",
+              "status": "tide",
+              "n": 2,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "蓄势。造成 16 点伤害。若本回合已净化过敌人，获得 9 点格挡并施加 3 层潮汐。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 16,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "block",
+                "value": 9
+              },
+              {
+                "op": "apply",
+                "status": "tide",
+                "n": 3,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "夜潮骤起化作弧形水刃，静默斩落幻象",
+      "notes": "流派乙罕见牌：长期蓄势后的主力终结攻击，并反哺潮汐"
+    },
+    {
+      "id": "kimi_c13",
+      "name": "晦月澄明",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每当你净化 1 个敌人时，获得 8 点格挡，对所有敌人施加 2 层潮汐，并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "block",
+              "value": 8
+            },
+            {
+              "op": "apply",
+              "status": "tide",
+              "n": 2,
+              "target": "all"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每当你净化 1 个敌人时，获得 8 点格挡，对所有敌人施加 2 层潮汐，并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "block",
+                "value": 8
+              },
+              {
+                "op": "apply",
+                "status": "tide",
+                "n": 2,
+                "target": "all"
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "拨开薄雾的满月悬于暗蓝夜空，K 形星纹闪烁微光",
+      "notes": "流派乙罕见能力：将切花色净化的收益转化为护盾、潮汐与过牌"
+    },
+    {
+      "id": "kimi_c14",
+      "name": "渊海归寂",
+      "pool": "character",
+      "owner": "kimi",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "wandB",
+      "rarity": "rare",
+      "type": "skill",
+      "cost": 2,
+      "keywords": [
+        "charge"
+      ],
+      "text": "蓄势。获得 14 点格挡。使目标净化进度 +2；若本回合已净化过敌人，抽 2 张牌并将连打花色设为圣杯。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 14
+        },
+        {
+          "op": "purify_progress",
+          "n": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 2
+            },
+            {
+              "op": "chain_set",
+              "suit": "cup"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "蓄势。获得 14 点格挡。使目标净化进度 +2；若本回合已净化过敌人，抽 2 张牌并将连打花色设为圣杯。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 14
+          },
+          {
+            "op": "purify_progress",
+            "n": 2,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 2
+              },
+              {
+                "op": "chain_set",
+                "suit": "cup"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "charge"
+        ]
+      },
+      "art_hint": "身着深蓝礼裙的白发少女沉入无声星海，万象水波归于澄明",
+      "notes": "流派乙稀有终点牌：蓄势成型的强效净化核心，并能续接圣杯连打"
+    }
+  ]
+}

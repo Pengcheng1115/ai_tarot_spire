@@ -1,0 +1,2037 @@
+{
+  "cutout_total_audited": 73,
+  "cutout_target": 73,
+  "fullbleed_processed_this_run": 38,
+  "failures": [],
+  "sheets": [
+    "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v4\\2026-11-22_地图与战场美术总览.png",
+    "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v4\\2026-11-22_40遗物铭章总览.png",
+    "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v4\\2026-11-22_20占星符石总览.png",
+    "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v4\\2026-11-22_32事件插画总览.png"
+  ],
+  "cutout_records": [
+    {
+      "id": "node_fight",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 28878,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5612,
+      "occupancy_pct": 56.12,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 7.88,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_fight.webp"
+    },
+    {
+      "id": "node_elite",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24784,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5493,
+      "occupancy_pct": 54.93,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 12.17,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_elite.webp"
+    },
+    {
+      "id": "node_boss_1",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24638,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5264,
+      "occupancy_pct": 52.64,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 8.43,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_boss_1.webp"
+    },
+    {
+      "id": "node_boss_2",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27942,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5857,
+      "occupancy_pct": 58.57,
+      "specks_removed": 0,
+      "holes_pixels": 498,
+      "edge_mean_luma": 7.7,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_boss_2.webp"
+    },
+    {
+      "id": "node_boss_3",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 30658,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5032,
+      "occupancy_pct": 50.32,
+      "specks_removed": 0,
+      "holes_pixels": 29904,
+      "edge_mean_luma": 7.56,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_boss_3.webp"
+    },
+    {
+      "id": "node_mystery",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24954,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5332,
+      "occupancy_pct": 53.32,
+      "specks_removed": 0,
+      "holes_pixels": 65729,
+      "edge_mean_luma": 12.84,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_mystery.webp"
+    },
+    {
+      "id": "node_campfire",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22162,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5302,
+      "occupancy_pct": 53.02,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.64,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_campfire.webp"
+    },
+    {
+      "id": "node_shop",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 23596,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5669,
+      "occupancy_pct": 56.69,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.19,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_shop.webp"
+    },
+    {
+      "id": "node_sun",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 28456,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5569,
+      "occupancy_pct": 55.69,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.77,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_sun.webp"
+    },
+    {
+      "id": "node_temperance",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 28320,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5774,
+      "occupancy_pct": 57.74,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 7.67,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_temperance.webp"
+    },
+    {
+      "id": "node_judgment",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25524,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5376,
+      "occupancy_pct": 53.76,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 14.33,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_judgment.webp"
+    },
+    {
+      "id": "node_hanged",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 30200,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4841,
+      "occupancy_pct": 48.41,
+      "specks_removed": 0,
+      "holes_pixels": 145192,
+      "edge_mean_luma": 11.76,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_hanged.webp"
+    },
+    {
+      "id": "node_altar",
+      "subgroup": "map_node",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21300,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5082,
+      "occupancy_pct": 50.82,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.83,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\node_altar.webp"
+    },
+    {
+      "id": "relic_silver_moon",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 26392,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4991,
+      "occupancy_pct": 49.91,
+      "specks_removed": 0,
+      "holes_pixels": 118537,
+      "edge_mean_luma": 9.84,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_silver_moon.webp"
+    },
+    {
+      "id": "relic_ember",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22052,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4629,
+      "occupancy_pct": 46.29,
+      "specks_removed": 0,
+      "holes_pixels": 9,
+      "edge_mean_luma": 8.35,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_ember.webp"
+    },
+    {
+      "id": "relic_sword_spine",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21492,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3434,
+      "occupancy_pct": 34.34,
+      "specks_removed": 0,
+      "holes_pixels": 337,
+      "edge_mean_luma": 12.98,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_sword_spine.webp"
+    },
+    {
+      "id": "relic_scales",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21426,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2423,
+      "occupancy_pct": 24.23,
+      "specks_removed": 0,
+      "holes_pixels": 46378,
+      "edge_mean_luma": 13.12,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_scales.webp"
+    },
+    {
+      "id": "relic_wind_feather",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21760,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3251,
+      "occupancy_pct": 32.51,
+      "specks_removed": 0,
+      "holes_pixels": 989,
+      "edge_mean_luma": 12.92,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_wind_feather.webp"
+    },
+    {
+      "id": "relic_stone_shield",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21652,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5367,
+      "occupancy_pct": 53.67,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 8.99,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_stone_shield.webp"
+    },
+    {
+      "id": "relic_whetstone_edge",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22082,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5235,
+      "occupancy_pct": 52.35,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.35,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_whetstone_edge.webp"
+    },
+    {
+      "id": "relic_mist_bell",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21706,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4638,
+      "occupancy_pct": 46.38,
+      "specks_removed": 0,
+      "holes_pixels": 3666,
+      "edge_mean_luma": 10.04,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_mist_bell.webp"
+    },
+    {
+      "id": "relic_coin_pouch",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 19938,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4269,
+      "occupancy_pct": 42.69,
+      "specks_removed": 0,
+      "holes_pixels": 2356,
+      "edge_mean_luma": 12.58,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_coin_pouch.webp"
+    },
+    {
+      "id": "relic_tide_conch",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22900,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4927,
+      "occupancy_pct": 49.27,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.74,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_tide_conch.webp"
+    },
+    {
+      "id": "relic_verdict_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24802,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4721,
+      "occupancy_pct": 47.21,
+      "specks_removed": 0,
+      "holes_pixels": 62248,
+      "edge_mean_luma": 8.8,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_verdict_seal.webp"
+    },
+    {
+      "id": "relic_torch_crown",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18924,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4036,
+      "occupancy_pct": 40.36,
+      "specks_removed": 0,
+      "holes_pixels": 705,
+      "edge_mean_luma": 11.74,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_torch_crown.webp"
+    },
+    {
+      "id": "relic_blood_thorn",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 19756,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.289,
+      "occupancy_pct": 28.9,
+      "specks_removed": 0,
+      "holes_pixels": 243110,
+      "edge_mean_luma": 8.34,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_blood_thorn.webp"
+    },
+    {
+      "id": "relic_ash_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 26622,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.7055,
+      "occupancy_pct": 70.55,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.58,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_ash_seal.webp"
+    },
+    {
+      "id": "relic_quill_scroll",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 20992,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5369,
+      "occupancy_pct": 53.69,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 14.33,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_quill_scroll.webp"
+    },
+    {
+      "id": "relic_star_reaper",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 13704,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2013,
+      "occupancy_pct": 20.13,
+      "specks_removed": 0,
+      "holes_pixels": 47,
+      "edge_mean_luma": 9.04,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_star_reaper.webp"
+    },
+    {
+      "id": "relic_veil_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22696,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4592,
+      "occupancy_pct": 45.92,
+      "specks_removed": 0,
+      "holes_pixels": 60,
+      "edge_mean_luma": 11.57,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_veil_seal.webp"
+    },
+    {
+      "id": "relic_divination_compass",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27880,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5565,
+      "occupancy_pct": 55.65,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.73,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_divination_compass.webp"
+    },
+    {
+      "id": "relic_twin_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21994,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3937,
+      "occupancy_pct": 39.37,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.88,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_twin_seal.webp"
+    },
+    {
+      "id": "relic_hourglass_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 20186,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3619,
+      "occupancy_pct": 36.19,
+      "specks_removed": 0,
+      "holes_pixels": 47648,
+      "edge_mean_luma": 10.53,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_hourglass_seal.webp"
+    },
+    {
+      "id": "relic_wax_seal",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24516,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5739,
+      "occupancy_pct": 57.39,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.97,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_wax_seal.webp"
+    },
+    {
+      "id": "relic_bridge_star",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18934,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2512,
+      "occupancy_pct": 25.12,
+      "specks_removed": 0,
+      "holes_pixels": 6878,
+      "edge_mean_luma": 10.25,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_bridge_star.webp"
+    },
+    {
+      "id": "relic_chant_candle",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 9198,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.1263,
+      "occupancy_pct": 12.63,
+      "specks_removed": 0,
+      "holes_pixels": 39,
+      "edge_mean_luma": 16.64,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_chant_candle.webp"
+    },
+    {
+      "id": "relic_empty_cup",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25824,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5209,
+      "occupancy_pct": 52.09,
+      "specks_removed": 0,
+      "holes_pixels": 127,
+      "edge_mean_luma": 8.04,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_empty_cup.webp"
+    },
+    {
+      "id": "relic_verdict_bell",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18472,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4128,
+      "occupancy_pct": 41.28,
+      "specks_removed": 0,
+      "holes_pixels": 508,
+      "edge_mean_luma": 10.99,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_verdict_bell.webp"
+    },
+    {
+      "id": "relic_obsidian_thorn",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21454,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3501,
+      "occupancy_pct": 35.01,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.77,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_obsidian_thorn.webp"
+    },
+    {
+      "id": "relic_stardust_pouch",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 19428,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4611,
+      "occupancy_pct": 46.11,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.45,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_stardust_pouch.webp"
+    },
+    {
+      "id": "relic_bead_string",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18878,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3266,
+      "occupancy_pct": 32.66,
+      "specks_removed": 0,
+      "holes_pixels": 5902,
+      "edge_mean_luma": 13.29,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_bead_string.webp"
+    },
+    {
+      "id": "relic_full_chalice",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 26062,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5361,
+      "occupancy_pct": 53.61,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.42,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_full_chalice.webp"
+    },
+    {
+      "id": "relic_star_ring",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25606,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5051,
+      "occupancy_pct": 50.51,
+      "specks_removed": 0,
+      "holes_pixels": 154528,
+      "edge_mean_luma": 6.55,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_star_ring.webp"
+    },
+    {
+      "id": "relic_astrolabe_four",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 28608,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4498,
+      "occupancy_pct": 44.98,
+      "specks_removed": 0,
+      "holes_pixels": 59267,
+      "edge_mean_luma": 13.18,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_astrolabe_four.webp"
+    },
+    {
+      "id": "relic_starforge_anvil",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 15806,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3457,
+      "occupancy_pct": 34.57,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.21,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_starforge_anvil.webp"
+    },
+    {
+      "id": "relic_empty_mirror",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 23072,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3805,
+      "occupancy_pct": 38.05,
+      "specks_removed": 0,
+      "holes_pixels": 177256,
+      "edge_mean_luma": 11.02,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_empty_mirror.webp"
+    },
+    {
+      "id": "relic_solar_corona",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22914,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3833,
+      "occupancy_pct": 38.33,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.08,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_solar_corona.webp"
+    },
+    {
+      "id": "relic_empress_mirror",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 12014,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.1902,
+      "occupancy_pct": 19.02,
+      "specks_removed": 0,
+      "holes_pixels": 2030,
+      "edge_mean_luma": 9.65,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_empress_mirror.webp"
+    },
+    {
+      "id": "relic_four_winds_compass",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22570,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2934,
+      "occupancy_pct": 29.34,
+      "specks_removed": 0,
+      "holes_pixels": 10211,
+      "edge_mean_luma": 11.6,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_four_winds_compass.webp"
+    },
+    {
+      "id": "relic_chain_pendulum",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 13498,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.1752,
+      "occupancy_pct": 17.52,
+      "specks_removed": 0,
+      "holes_pixels": 28883,
+      "edge_mean_luma": 12.17,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_chain_pendulum.webp"
+    },
+    {
+      "id": "relic_world_axis",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 17388,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.271,
+      "occupancy_pct": 27.1,
+      "specks_removed": 0,
+      "holes_pixels": 40219,
+      "edge_mean_luma": 9.88,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_world_axis.webp"
+    },
+    {
+      "id": "relic_reversed_crown",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 21950,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3988,
+      "occupancy_pct": 39.88,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.48,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_reversed_crown.webp"
+    },
+    {
+      "id": "relic_fool_boots",
+      "subgroup": "relic",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18644,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3259,
+      "occupancy_pct": 32.59,
+      "specks_removed": 0,
+      "holes_pixels": 210,
+      "edge_mean_luma": 9.71,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\relics\\relic_fool_boots.webp"
+    },
+    {
+      "id": "rune_reverse_hourglass",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24420,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6484,
+      "occupancy_pct": 64.84,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.15,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_reverse_hourglass.webp"
+    },
+    {
+      "id": "rune_star_prism",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22524,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5002,
+      "occupancy_pct": 50.02,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.15,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_star_prism.webp"
+    },
+    {
+      "id": "rune_sealing_amber",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 27982,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.7216,
+      "occupancy_pct": 72.16,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.42,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_sealing_amber.webp"
+    },
+    {
+      "id": "rune_wax_sword",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22956,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6475,
+      "occupancy_pct": 64.75,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 13.5,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_wax_sword.webp"
+    },
+    {
+      "id": "rune_wax_cup",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24928,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5742,
+      "occupancy_pct": 57.42,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.37,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_wax_cup.webp"
+    },
+    {
+      "id": "rune_wax_wand",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 23842,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6481,
+      "occupancy_pct": 64.81,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.9,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_wax_wand.webp"
+    },
+    {
+      "id": "rune_wax_coin",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 24192,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5622,
+      "occupancy_pct": 56.22,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.03,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_wax_coin.webp"
+    },
+    {
+      "id": "rune_starlight_dew",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 20590,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4247,
+      "occupancy_pct": 42.47,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.34,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_starlight_dew.webp"
+    },
+    {
+      "id": "rune_spring_stone",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 23252,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5087,
+      "occupancy_pct": 50.87,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 6.7,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_spring_stone.webp"
+    },
+    {
+      "id": "rune_purify_incense",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 16900,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4332,
+      "occupancy_pct": 43.32,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.42,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_purify_incense.webp"
+    },
+    {
+      "id": "rune_veil_peek",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 15866,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3715,
+      "occupancy_pct": 37.15,
+      "specks_removed": 0,
+      "holes_pixels": 106,
+      "edge_mean_luma": 11.37,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_veil_peek.webp"
+    },
+    {
+      "id": "rune_iron_meteor",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22730,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6302,
+      "occupancy_pct": 63.02,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.83,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_iron_meteor.webp"
+    },
+    {
+      "id": "rune_ember_firestone",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22242,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6327,
+      "occupancy_pct": 63.27,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.04,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_ember_firestone.webp"
+    },
+    {
+      "id": "rune_meteor_shard",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 22298,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5368,
+      "occupancy_pct": 53.68,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 7.74,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_meteor_shard.webp"
+    },
+    {
+      "id": "rune_vita_nectar",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18142,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4214,
+      "occupancy_pct": 42.14,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.05,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_vita_nectar.webp"
+    },
+    {
+      "id": "rune_sharp_quartz",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 17252,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3519,
+      "occupancy_pct": 35.19,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 9.59,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_sharp_quartz.webp"
+    },
+    {
+      "id": "rune_bastion_jade",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25072,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.7636,
+      "occupancy_pct": 76.36,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.73,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_bastion_jade.webp"
+    },
+    {
+      "id": "rune_twilight_opal",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 13980,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3551,
+      "occupancy_pct": 35.51,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 10.15,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_twilight_opal.webp"
+    },
+    {
+      "id": "rune_coin_string",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 16916,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4737,
+      "occupancy_pct": 47.37,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 11.11,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_coin_string.webp"
+    },
+    {
+      "id": "rune_ash_crystal",
+      "subgroup": "rune",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 18768,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5132,
+      "occupancy_pct": 51.32,
+      "specks_removed": 0,
+      "holes_pixels": 0,
+      "edge_mean_luma": 12.49,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\runes\\rune_ash_crystal.webp"
+    }
+  ],
+  "fullbleed_records": [
+    {
+      "id": "act1_arena",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 156008,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arenas\\act1_arena.webp"
+    },
+    {
+      "id": "act2_arena",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 194530,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arenas\\act2_arena.webp"
+    },
+    {
+      "id": "act3_arena",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 201740,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arenas\\act3_arena.webp"
+    },
+    {
+      "id": "star_chart_bg",
+      "size": [
+        1280,
+        720
+      ],
+      "bytes": 115966,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\star_chart_bg.webp"
+    },
+    {
+      "id": "fate_card_back",
+      "size": [
+        360,
+        480
+      ],
+      "bytes": 84388,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\fate_card_back.webp"
+    },
+    {
+      "id": "fate_card_front",
+      "size": [
+        360,
+        480
+      ],
+      "bytes": 74492,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\map\\fate_card_front.webp"
+    },
+    {
+      "id": "evt_seeker",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 109702,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_seeker.webp"
+    },
+    {
+      "id": "evt_starlight_basin",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 140772,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_starlight_basin.webp"
+    },
+    {
+      "id": "evt_wandering_scribe",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 121866,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_wandering_scribe.webp"
+    },
+    {
+      "id": "evt_brass_astrologer",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 114130,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_brass_astrologer.webp"
+    },
+    {
+      "id": "evt_reversed_altar",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 85568,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_reversed_altar.webp"
+    },
+    {
+      "id": "evt_hollow_treasury",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 119948,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_hollow_treasury.webp"
+    },
+    {
+      "id": "evt_inverted_hourglass",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 96686,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_inverted_hourglass.webp"
+    },
+    {
+      "id": "evt_cameo_gemini",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 73624,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_cameo_gemini.webp"
+    },
+    {
+      "id": "evt_cameo_deepseek",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 78758,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_cameo_deepseek.webp"
+    },
+    {
+      "id": "evt_cameo_claude",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 88422,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_cameo_claude.webp"
+    },
+    {
+      "id": "evt_cameo_grok",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 80894,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_cameo_grok.webp"
+    },
+    {
+      "id": "evt_cameo_qwen",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 68402,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_cameo_qwen.webp"
+    },
+    {
+      "id": "evt_act1_unclosed_ledger",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 113294,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act1_unclosed_ledger.webp"
+    },
+    {
+      "id": "evt_act1_withered_spring",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 131992,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act1_withered_spring.webp"
+    },
+    {
+      "id": "evt_act1_dusty_tarot_stall",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 97312,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act1_dusty_tarot_stall.webp"
+    },
+    {
+      "id": "evt_act1_scavenger_bell",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 113184,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act1_scavenger_bell.webp"
+    },
+    {
+      "id": "evt_act2_leaning_spire",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 101686,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act2_leaning_spire.webp"
+    },
+    {
+      "id": "evt_act2_suspended_brazier",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 106734,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act2_suspended_brazier.webp"
+    },
+    {
+      "id": "evt_act2_cracked_scaffold",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 105450,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act2_cracked_scaffold.webp"
+    },
+    {
+      "id": "evt_act2_sealed_ember",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 96834,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act2_sealed_ember.webp"
+    },
+    {
+      "id": "evt_act3_unfinished_circle",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 106142,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act3_unfinished_circle.webp"
+    },
+    {
+      "id": "evt_act3_echo_corridor",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 109036,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act3_echo_corridor.webp"
+    },
+    {
+      "id": "evt_act3_zero_milestone",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 117454,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act3_zero_milestone.webp"
+    },
+    {
+      "id": "evt_act3_looping_hourglass",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 126356,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_act3_looping_hourglass.webp"
+    },
+    {
+      "id": "evt_main_gemini",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 84622,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_gemini.webp"
+    },
+    {
+      "id": "evt_main_glm",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 66416,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_glm.webp"
+    },
+    {
+      "id": "evt_main_kimi",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 65946,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_kimi.webp"
+    },
+    {
+      "id": "evt_main_deepseek",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 72948,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_deepseek.webp"
+    },
+    {
+      "id": "evt_main_chatgpt",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 87316,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_chatgpt.webp"
+    },
+    {
+      "id": "evt_main_claude",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 99696,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_claude.webp"
+    },
+    {
+      "id": "evt_main_grok",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 90848,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_grok.webp"
+    },
+    {
+      "id": "evt_main_qwen",
+      "size": [
+        640,
+        480
+      ],
+      "bytes": 104434,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_qwen.webp"
+    }
+  ]
+}

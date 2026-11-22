@@ -1,0 +1,782 @@
+[
+  {
+    "id": "sword_01",
+    "name": "宝剑王牌·破晓初锋",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "A",
+    "axis": "swordA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 0,
+    "keywords": [],
+    "text": "造成 2 点伤害 2 次。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 2,
+        "hits": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "造成 3 点伤害 2 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 3,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "穿破云层的单柄银白长剑，剑尖悬着金色星冠",
+    "notes": "0 费多段起手牌，兼顾连打起手与锋锐放大"
+  },
+  {
+    "id": "sword_02",
+    "name": "宝剑二·双刃守势",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "2",
+    "axis": "swordB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 6 点格挡。施加 2 层印记。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 6
+      },
+      {
+        "op": "apply",
+        "status": "mark",
+        "n": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡。施加 3 层印记。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 3,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "静立暗夜中的蒙眼剑影，双剑在胸前交叉成十字",
+    "notes": ""
+  },
+  {
+    "id": "sword_03",
+    "name": "宝剑三·裂风",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "3",
+    "axis": "swordA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 4 点伤害 2 次。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 4,
+        "hits": 2,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 5 点伤害 2 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "风中交错的两柄星芒短剑与第三道破空残影",
+    "notes": "规范与规则书示例卡"
+  },
+  {
+    "id": "sword_04",
+    "name": "宝剑四·静息之鞘",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "4",
+    "axis": "swordA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 5 点格挡。抽 1 张牌。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 5
+      },
+      {
+        "op": "draw",
+        "n": 1
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡。抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "安放在黑金石台上的长剑与三柄悬壁短剑，微光如烛",
+    "notes": "跨花色通用防御与过牌，也助于宝剑连打不断手"
+  },
+  {
+    "id": "sword_05",
+    "name": "宝剑五·夺胜",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "5",
+    "axis": "swordB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 8 点伤害。若目标拥有印记，再施加 2 层印记。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 8,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "target_has": {
+            "status": "mark",
+            "n": 1
+          }
+        },
+        "then": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "enemy"
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 10 点伤害。若目标拥有印记，再施加 3 层印记。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 10,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "target_has": {
+              "status": "mark",
+              "n": 1
+            }
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 3,
+              "target": "enemy"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "插在碎石阵中的五柄倾斜利剑，风卷起残留星屑",
+    "notes": "呼应规则书 1 费 8 伤宝剑五示例，附带印记追叠"
+  },
+  {
+    "id": "sword_06",
+    "name": "宝剑六·渡风",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "6",
+    "axis": "swordA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "获得 2 层锋锐。抽 1 张牌。消耗。",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "sharpness",
+        "n": 2,
+        "target": "self"
+      },
+      {
+        "op": "draw",
+        "n": 1
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 3 层锋锐。抽 1 张牌。消耗。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "sharpness",
+          "n": 3,
+          "target": "self"
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "keywords": [
+        "exhaust"
+      ]
+    },
+    "art_hint": "轻舟破雾前行，六柄长剑如帆桅列阵于舟首",
+    "notes": "跨花色通用的攻击增幅与过牌卡"
+  },
+  {
+    "id": "sword_07",
+    "name": "宝剑七·隐锋",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "7",
+    "axis": "swordB",
+    "rarity": "common",
+    "type": "power",
+    "cost": 1,
+    "keywords": [],
+    "text": "每打出一张宝剑牌，对所有敌人施加 1 层印记。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "suit_played:sword",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 1,
+            "target": "all"
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "每打出一张宝剑牌，对所有敌人施加 1 层印记。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "suit_played:sword",
+          "effects": [
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 1,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "夜幕帐前悄然聚拢的七柄暗金色细剑",
+    "notes": ""
+  },
+  {
+    "id": "sword_08",
+    "name": "宝剑八·破缚之舞",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "8",
+    "axis": "swordA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [],
+    "text": "对所有敌人造成 3 点伤害 3 次，并施加 1 层虚弱。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3,
+        "hits": 3,
+        "target": "all"
+      },
+      {
+        "op": "apply",
+        "status": "weak",
+        "n": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "对所有敌人造成 4 点伤害 3 次，并施加 2 层虚弱。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 4,
+          "hits": 3,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "weak",
+          "n": 2,
+          "target": "all"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "环立四周的八柄铁剑齐齐崩断缠绳，化作旋风",
+    "notes": "群体多段攻击兼减伤，跨花色同样实用"
+  },
+  {
+    "id": "sword_09",
+    "name": "宝剑九·梦魇低语",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "9",
+    "axis": "swordB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "对所有敌人施加 2 层印记与 1 层易伤。",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "mark",
+        "n": 2,
+        "target": "all"
+      },
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "对所有敌人施加 3 层印记与 2 层易伤。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 3,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 2,
+          "target": "all"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "漆黑星穹下悬于枕畔的九柄冷冽长剑",
+    "notes": "跨花色群体易伤工具牌，兼顾印记铺垫"
+  },
+  {
+    "id": "sword_10",
+    "name": "宝剑十·十剑终裁",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "10",
+    "axis": "swordB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [],
+    "text": "造成 10 点伤害，然后裁决目标。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 10,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "verdict",
+        "per_stack": 3,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "造成 14 点伤害，然后裁决目标。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 14,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "verdict",
+          "per_stack": 3,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "黎明微光中垂直贯入地面的十柄星金重剑",
+    "notes": "普通罕见度中的核心裁决终结牌"
+  },
+  {
+    "id": "sword_page",
+    "name": "宝剑侍从·风讯追击",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "page",
+    "axis": "swordA",
+    "rarity": "uncommon",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 3 点伤害 2 次。若当前连打至少为 2，再造成 3 点伤害并抽 1 张牌。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3,
+        "hits": 2,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "chain_gte": 2
+        },
+        "then": [
+          {
+            "op": "damage",
+            "value": 3,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 4 点伤害 2 次。若当前连打至少为 2，再造成 4 点伤害并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 4,
+          "hits": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 2
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 4,
+              "hits": 1,
+              "target": "enemy"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "立于风崖高处的轻装剑士，举剑遥指飞鸟掠过的天际",
+    "notes": ""
+  },
+  {
+    "id": "sword_knight",
+    "name": "宝剑骑士·疾驰审断",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "knight",
+    "axis": "swordB",
+    "rarity": "uncommon",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 6 点格挡，施加 3 层印记。若当前连打至少为 2，裁决目标。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 6
+      },
+      {
+        "op": "apply",
+        "status": "mark",
+        "n": 3,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "chain_gte": 2
+        },
+        "then": [
+          {
+            "op": "verdict",
+            "per_stack": 3,
+            "target": "enemy"
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡，施加 4 层印记。若当前连打至少为 2，裁决目标。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "apply",
+          "status": "mark",
+          "n": 4,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 2
+          },
+          "then": [
+            {
+              "op": "verdict",
+              "per_stack": 3,
+              "target": "enemy"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "披风猎猎的银甲骑手横剑冲锋，身后拖曳星芒疾风",
+    "notes": ""
+  },
+  {
+    "id": "sword_queen",
+    "name": "宝剑王后·空明之锋",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "queen",
+    "axis": "swordA",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "每回合前 2 次打出宝剑牌时，获得 1 层锋锐；每回合首次连打达到 3 时，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "suit_played:sword",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          }
+        ],
+        "limit_per_turn": 2
+      },
+      {
+        "op": "hook",
+        "trigger": "chain_reached:3",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "每回合前 2 次打出宝剑牌时，获得 1 层锋锐；每回合首次连打达到 3 时，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "suit_played:sword",
+          "effects": [
+            {
+              "op": "apply",
+              "status": "sharpness",
+              "n": 1,
+              "target": "self"
+            }
+          ],
+          "limit_per_turn": 2
+        },
+        {
+          "op": "hook",
+          "trigger": "chain_reached:3",
+          "effects": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "端坐云端王座的执剑女王，垂眸静听风声，左手虚举如刃",
+    "notes": ""
+  },
+  {
+    "id": "sword_king",
+    "name": "宝剑国王·万钧法度",
+    "pool": "public",
+    "owner": null,
+    "suit": "sword",
+    "rank": "king",
+    "axis": "swordB",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "每回合开始时，对所有敌人施加 2 层印记。每当你打出攻击牌且目标印记不少于 6 层时，裁决目标。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "mark",
+            "n": 2,
+            "target": "all"
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "attack_played",
+        "cond": {
+          "target_has": {
+            "status": "mark",
+            "n": 6
+          }
+        },
+        "effects": [
+          {
+            "op": "verdict",
+            "per_stack": 3,
+            "target": "enemy"
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "每回合开始时，对所有敌人施加 2 层印记。每当你打出攻击牌且目标印记不少于 6 层时，裁决目标。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "apply",
+              "status": "mark",
+              "n": 2,
+              "target": "all"
+            }
+          ]
+        },
+        {
+          "op": "hook",
+          "trigger": "attack_played",
+          "cond": {
+            "target_has": {
+              "status": "mark",
+              "n": 6
+            }
+          },
+          "effects": [
+            {
+              "op": "verdict",
+              "per_stack": 3,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "黑金王座上端正持剑的王者，剑身映出星辰刻度与天平纹饰",
+    "notes": "attack_played 钩子针对当前攻击目标；若打出群体攻击牌，原型需明确按主目标或逐一判定"
+  }
+]

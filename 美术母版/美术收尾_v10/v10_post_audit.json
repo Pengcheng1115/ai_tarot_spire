@@ -1,0 +1,360 @@
+{
+  "updated_at": "2026-11-22T15:24:59.753968+00:00",
+  "failures": [],
+  "records": {
+    "glm_c08": {
+      "id": "glm_c08",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 67642,
+      "mean_rgb": [
+        74.4,
+        85.6,
+        119.3
+      ],
+      "p95": 229.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\cards\\glm_c08.webp"
+    },
+    "kimi_c08": {
+      "id": "kimi_c08",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 68972,
+      "mean_rgb": [
+        83.8,
+        99.3,
+        137.7
+      ],
+      "p95": 241.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\cards\\kimi_c08.webp"
+    },
+    "kimi_c14": {
+      "id": "kimi_c14",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 58716,
+      "mean_rgb": [
+        85.4,
+        92.3,
+        123.6
+      ],
+      "p95": 230.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\cards\\kimi_c14.webp"
+    },
+    "act2_elite_emperor": {
+      "id": "act2_elite_emperor",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 62618,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3386,
+      "occupancy_pct": 33.86,
+      "specks_removed": 0,
+      "holes_pixels": 4384,
+      "edge_mean_luma": 16.05,
+      "white_edge_ratio": 0.0003,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act2_elite_emperor.webp"
+    },
+    "act2_sword_four": {
+      "id": "act2_sword_four",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 83622,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.5073,
+      "occupancy_pct": 50.73,
+      "specks_removed": 0,
+      "holes_pixels": 436,
+      "edge_mean_luma": 15.7,
+      "white_edge_ratio": 0.0004,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act2_sword_four.webp"
+    },
+    "act2_cup_six": {
+      "id": "act2_cup_six",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 62330,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2791,
+      "occupancy_pct": 27.91,
+      "specks_removed": 3,
+      "holes_pixels": 14762,
+      "edge_mean_luma": 34.45,
+      "white_edge_ratio": 0.0066,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act2_cup_six.webp"
+    },
+    "act1_sword_ace": {
+      "id": "act1_sword_ace",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 78176,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4197,
+      "occupancy_pct": 41.97,
+      "specks_removed": 1,
+      "holes_pixels": 14367,
+      "edge_mean_luma": 28.22,
+      "white_edge_ratio": 0.0008,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act1_sword_ace.webp"
+    },
+    "act1_cup_two": {
+      "id": "act1_cup_two",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 67370,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2766,
+      "occupancy_pct": 27.66,
+      "specks_removed": 1,
+      "holes_pixels": 10364,
+      "edge_mean_luma": 18.37,
+      "white_edge_ratio": 0.0002,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act1_cup_two.webp"
+    },
+    "act1_wand_two": {
+      "id": "act1_wand_two",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 68330,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4301,
+      "occupancy_pct": 43.01,
+      "specks_removed": 0,
+      "holes_pixels": 4405,
+      "edge_mean_luma": 16.06,
+      "white_edge_ratio": 0.0004,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act1_wand_two.webp"
+    },
+    "act1_coin_three": {
+      "id": "act1_coin_three",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 81790,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4883,
+      "occupancy_pct": 48.83,
+      "specks_removed": 0,
+      "holes_pixels": 13237,
+      "edge_mean_luma": 14.99,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act1_coin_three.webp"
+    },
+    "act2_wand_six": {
+      "id": "act2_wand_six",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 69062,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2985,
+      "occupancy_pct": 29.85,
+      "specks_removed": 0,
+      "holes_pixels": 2487,
+      "edge_mean_luma": 20.36,
+      "white_edge_ratio": 0.0004,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act2_wand_six.webp"
+    },
+    "act2_coin_seven": {
+      "id": "act2_coin_seven",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 72054,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2931,
+      "occupancy_pct": 29.31,
+      "specks_removed": 0,
+      "holes_pixels": 6513,
+      "edge_mean_luma": 18.39,
+      "white_edge_ratio": 0.0021,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act2_coin_seven.webp"
+    },
+    "act3_sword_eight": {
+      "id": "act3_sword_eight",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 85800,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3242,
+      "occupancy_pct": 32.42,
+      "specks_removed": 3,
+      "holes_pixels": 38397,
+      "edge_mean_luma": 17.42,
+      "white_edge_ratio": 0.0001,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act3_sword_eight.webp"
+    },
+    "act3_cup_eight": {
+      "id": "act3_cup_eight",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 85720,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4372,
+      "occupancy_pct": 43.72,
+      "specks_removed": 5,
+      "holes_pixels": 5269,
+      "edge_mean_luma": 21.45,
+      "white_edge_ratio": 0.0008,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act3_cup_eight.webp"
+    },
+    "act3_wand_eight": {
+      "id": "act3_wand_eight",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 81776,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3911,
+      "occupancy_pct": 39.11,
+      "specks_removed": 0,
+      "holes_pixels": 6639,
+      "edge_mean_luma": 15.66,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act3_wand_eight.webp"
+    },
+    "act3_coin_nine": {
+      "id": "act3_coin_nine",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 77362,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.361,
+      "occupancy_pct": 36.1,
+      "specks_removed": 0,
+      "holes_pixels": 19372,
+      "edge_mean_luma": 16.06,
+      "white_edge_ratio": 0.0002,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\enemies\\act3_coin_nine.webp"
+    },
+    "star_chart_bg": {
+      "id": "star_chart_bg",
+      "size": [
+        1280,
+        720
+      ],
+      "mode": "RGB",
+      "bytes": 366422,
+      "mean_rgb": [
+        43.2,
+        60.8,
+        57.9
+      ],
+      "p95": 125.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\webp\\map\\star_chart_bg.webp"
+    }
+  },
+  "sheets": {
+    "monsters_24": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\2026-11-22_24种普通怪独立立绘总览.png",
+    "fixes_4": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\美术收尾_v10\\2026-11-22_4张去字重画前后对比.png"
+  }
+}

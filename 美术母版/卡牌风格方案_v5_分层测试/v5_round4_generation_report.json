@@ -1,0 +1,386 @@
+{
+  "generated_at": "2026-11-21T03:13:30.107890+00:00",
+  "project_id": "gen-lang-client-0965932809",
+  "location": "global",
+  "gen_model": "gemini-nano-banana-2.1",
+  "qa_model": "gemini-3-flash-preview",
+  "concurrency": 1,
+  "retry_wait_429_sec": 30,
+  "max_attempts": 3,
+  "cards_requested": 9,
+  "cards_succeeded": 9,
+  "cards_failed": 0,
+  "total_gen_calls": 10,
+  "total_qa_calls": 9,
+  "total_429_events": 1,
+  "results": [
+    {
+      "card_id": "sword_01",
+      "name": "宝剑王牌·破晓初锋",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_01.png",
+      "bytes": 1646936,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 34.89,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords01.png"
+          ],
+          "bytes": 1646936,
+          "prompt_tokens": 3647,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 568,
+          "total_tokens": 5335,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork perfectly captures the Ace of Swords motif with a hand from clouds gripping a crowned, upright sword in a bold woodcut style.",
+            "passed": true,
+            "qa_prompt_tokens": 1343,
+            "qa_output_tokens": 128
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_02",
+      "name": "宝剑二·双刃守势",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_02.png",
+      "bytes": 1873187,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 37.09,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords02.png"
+          ],
+          "bytes": 1873187,
+          "prompt_tokens": 3650,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1455,
+          "total_tokens": 6225,
+          "qa": {
+            "exposed_sword_count": 2,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork perfectly captures the Two of Swords composition with a blindfolded figure and crossed swords in a bold, dark woodcut style.",
+            "passed": true,
+            "qa_prompt_tokens": 1342,
+            "qa_output_tokens": 127
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_05",
+      "name": "宝剑五·夺胜",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_05.png",
+      "bytes": 1802226,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 37.73,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1802226,
+          "prompt_tokens": 2547,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 730,
+          "total_tokens": 4397,
+          "qa": {
+            "exposed_sword_count": 2,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The image perfectly matches the Five of Swords composition with a smirking victor and two defeated figures walking away.",
+            "passed": true,
+            "qa_prompt_tokens": 1357,
+            "qa_output_tokens": 123
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_07",
+      "name": "宝剑七·隐锋",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_07.png",
+      "bytes": 1865939,
+      "attempts": 2,
+      "retries_429": 1,
+      "failed_attempts": 1,
+      "rejected_attempts": 0,
+      "errors": [
+        "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}"
+      ],
+      "elapsed_s": 78.0,
+      "attempt_logs": [
+        {
+          "attempt": 2,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1865939,
+          "prompt_tokens": 2577,
+          "candidates_tokens": 1174,
+          "thoughts_tokens": 877,
+          "total_tokens": 4628,
+          "qa": {
+            "exposed_sword_count": 0,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": true,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The figure is depicted as a sneaky thief escaping a camp with a single large, tied burlap bundle, completely concealing its contents.",
+            "passed": true,
+            "qa_prompt_tokens": 1348,
+            "qa_output_tokens": 126
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_10",
+      "name": "宝剑十·终裁",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_10.png",
+      "bytes": 1758980,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 43.7,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1758980,
+          "prompt_tokens": 2560,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 731,
+          "total_tokens": 4411,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The image perfectly follows the prompt with a single broken sword in the ground, a collapsed figure, and a stylized woodcut dawn scene with no gore.",
+            "passed": true,
+            "qa_prompt_tokens": 1358,
+            "qa_output_tokens": 131
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_page",
+      "name": "宝剑侍从·风讯追击",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_page.png",
+      "bytes": 1922146,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 147.53,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords11.png"
+          ],
+          "bytes": 1922146,
+          "prompt_tokens": 3621,
+          "candidates_tokens": 1262,
+          "thoughts_tokens": 1942,
+          "total_tokens": 6825,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork perfectly captures the alert youth on a windy hillside holding a single sword with both hands in a clean woodcut style.",
+            "passed": true,
+            "qa_prompt_tokens": 1350,
+            "qa_output_tokens": 126
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_knight",
+      "name": "宝剑骑士·疾驰审断",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_knight.png",
+      "bytes": 2010418,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 31.47,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords12.png"
+          ],
+          "bytes": 2010418,
+          "prompt_tokens": 3619,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1037,
+          "total_tokens": 5776,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork perfectly captures a charging knight in a bold, woodcut engraving style with one exposed sword held forward.",
+            "passed": true,
+            "qa_prompt_tokens": 1348,
+            "qa_output_tokens": 123
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_queen",
+      "name": "宝剑王后·空明之锋",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_queen.png",
+      "bytes": 1850324,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 36.91,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords13.png"
+          ],
+          "bytes": 1850324,
+          "prompt_tokens": 3625,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 2671,
+          "total_tokens": 7416,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork perfectly executes the Queen of Swords motif in a classic dark woodcut style with clean compositions and accurate symbolism.",
+            "passed": true,
+            "qa_prompt_tokens": 1351,
+            "qa_output_tokens": 124
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "sword_king",
+      "name": "宝剑国王·万钧法度",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_sword_king.png",
+      "bytes": 1904598,
+      "attempts": 1,
+      "retries_429": 0,
+      "failed_attempts": 0,
+      "rejected_attempts": 0,
+      "errors": [],
+      "elapsed_s": 33.45,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Swords14.png"
+          ],
+          "bytes": 1904598,
+          "prompt_tokens": 3622,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1129,
+          "total_tokens": 5871,
+          "qa": {
+            "exposed_sword_count": 1,
+            "has_floating_or_array": false,
+            "scene_and_emotion_ok": true,
+            "cloth_bundle_visible": false,
+            "no_blood_gore": true,
+            "style_matches_bold_woodcut": true,
+            "has_oil_paint_or_swirl_sky": false,
+            "notes": "The artwork depicts an authoritative King seated on a stone throne holding a single austere sovereign sword upright, matching the bold woodcut style.",
+            "passed": true,
+            "qa_prompt_tokens": 1341,
+            "qa_output_tokens": 127
+          }
+        }
+      ]
+    }
+  ]
+}

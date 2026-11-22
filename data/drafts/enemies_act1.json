@@ -1,0 +1,637 @@
+{
+  "enemies": [
+    {
+      "id": "act1_sword_ace",
+      "name": "逆位宝剑Ace",
+      "act": 1,
+      "tier": "normal",
+      "suit": "sword",
+      "hp": [14, 18],
+      "purify_need": 2,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "盲目突刺",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 6, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "妄断连斩",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 4, "hits": 2, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "失衡回锋",
+          "intent": "buff",
+          "effects": [
+            {"op": "apply", "status": "sharpness", "n": 2, "target": "self"},
+            {"op": "apply", "status": "vulnerable", "n": 1, "target": "self"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "决断草率、锋芒失准，急于挥剑却也暴露破绽。",
+      "purify_reward": "sword_01"
+    },
+    {
+      "id": "act1_sword_three",
+      "name": "逆位宝剑三",
+      "act": 1,
+      "tier": "normal",
+      "suit": "sword",
+      "hp": [28, 34],
+      "purify_need": 2,
+      "pattern": "weighted",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "刺心一击",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 8, "target": "player"}
+          ],
+          "weight": 2
+        },
+        {
+          "id": "m2",
+          "name": "揭开旧伤",
+          "intent": "debuff",
+          "effects": [
+            {"op": "apply", "status": "vulnerable", "n": 2, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "三剑齐落",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 3, "hits": 3, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "怨怼未散、旧痛反复撕裂，抓准伤口连续刺入。",
+      "purify_reward": "sword_03"
+    },
+    {
+      "id": "act1_cup_two",
+      "name": "逆位圣杯二",
+      "act": 1,
+      "tier": "normal",
+      "suit": "cup",
+      "hp": [26, 32],
+      "purify_need": 2,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "断弦",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 7, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "疏离之壁",
+          "intent": "block",
+          "effects": [
+            {"op": "block", "value": 7},
+            {"op": "apply", "status": "weak", "n": 1, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "裂杯溅刺",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 10, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "契约失和、彼此猜忌疏离，既筑起心防又削弱攻势。",
+      "purify_reward": "cup_02"
+    },
+    {
+      "id": "act1_cup_three",
+      "name": "逆位圣杯三",
+      "act": 1,
+      "tier": "normal",
+      "suit": "cup",
+      "hp": [34, 40],
+      "purify_need": 2,
+      "pattern": "weighted",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "迷醉敬酒",
+          "intent": "add_card",
+          "effects": [
+            {"op": "add_card", "card_id": "status_mist", "n": 2, "to": "discard"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "碎杯余波",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 8, "target": "player"}
+          ],
+          "weight": 2
+        },
+        {
+          "id": "m3",
+          "name": "虚妄狂欢",
+          "intent": "debuff",
+          "effects": [
+            {"op": "apply", "status": "weak", "n": 1, "target": "player"},
+            {"op": "apply", "status": "frail", "n": 1, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "沉溺虚幻欢宴、神智迷蒙，用迷雾与倦怠消磨对手。",
+      "purify_reward": "cup_03"
+    },
+    {
+      "id": "act1_wand_ace",
+      "name": "逆位权杖Ace",
+      "act": 1,
+      "tier": "normal",
+      "suit": "wand",
+      "hp": [16, 20],
+      "purify_need": 2,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "火星四溅",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 5, "target": "player"},
+            {"op": "add_card", "card_id": "status_scorch", "n": 1, "to": "discard"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "余烬蓄热",
+          "intent": "buff",
+          "effects": [
+            {"op": "apply", "status": "sharpness", "n": 2, "target": "self"},
+            {"op": "block", "value": 5}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "焦灼冲撞",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 9, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "火种闷烧、躁动受阻，迸溅灼痕拖慢你的节奏。",
+      "purify_reward": "wand_01"
+    },
+    {
+      "id": "act1_wand_two",
+      "name": "逆位权杖二",
+      "act": 1,
+      "tier": "normal",
+      "suit": "wand",
+      "hp": [30, 36],
+      "purify_need": 2,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "画地为牢",
+          "intent": "block",
+          "effects": [
+            {"op": "block", "value": 10},
+            {"op": "apply", "status": "resolve", "n": 1, "target": "self"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "迟疑火矢",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 8, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "燃尽前路",
+          "intent": "add_card",
+          "effects": [
+            {"op": "add_card", "card_id": "status_scorch", "n": 2, "to": "discard"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "畏缩不前、固守旧地，用高壁与余火封死去路。",
+      "purify_reward": "wand_02"
+    },
+    {
+      "id": "act1_coin_two",
+      "name": "逆位星币二",
+      "act": 1,
+      "tier": "normal",
+      "suit": "coin",
+      "hp": [24, 28],
+      "purify_need": 2,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "左支右绌",
+          "intent": "block",
+          "effects": [
+            {"op": "block", "value": 8}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "重秤倾轧",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 10, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "铜锈蚀账",
+          "intent": "add_card",
+          "effects": [
+            {"op": "add_card", "card_id": "status_rust", "n": 1, "to": "discard"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "收支失衡、东拼西凑，在摇摆中塞入无用负担。",
+      "purify_reward": "coin_02"
+    },
+    {
+      "id": "act1_coin_three",
+      "name": "逆位星币三",
+      "act": 1,
+      "tier": "normal",
+      "suit": "coin",
+      "hp": [38, 44],
+      "purify_need": 2,
+      "pattern": "weighted",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "粗石砌壁",
+          "intent": "block",
+          "effects": [
+            {"op": "block", "value": 11},
+            {"op": "apply", "status": "resolve", "n": 1, "target": "self"}
+          ],
+          "weight": 2
+        },
+        {
+          "id": "m2",
+          "name": "钝锤敲击",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 9, "target": "player"}
+          ],
+          "weight": 2
+        },
+        {
+          "id": "m3",
+          "name": "拙劣压制",
+          "intent": "debuff",
+          "effects": [
+            {"op": "apply", "status": "frail", "n": 2, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {"id": null, "text": ""},
+      "reversed_meaning": "敷衍堆砌、工艺僵钝，靠厚重石壁与压制拖长战局。",
+      "purify_reward": "coin_03"
+    },
+    {
+      "id": "act1_elite_chariot",
+      "name": "逆位战车·脱缰",
+      "act": 1,
+      "tier": "elite",
+      "suit": "cup",
+      "hp": [82, 88],
+      "purify_need": 3,
+      "pattern": "weighted",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "失控乱撞",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 4, "hits": 3, "target": "player"}
+          ],
+          "weight": 2
+        },
+        {
+          "id": "m2",
+          "name": "甩尾扫击",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 6, "hits": 2, "target": "player"},
+            {"op": "apply", "status": "frail", "n": 1, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "狂奔加速",
+          "intent": "buff",
+          "effects": [
+            {"op": "apply", "status": "sharpness", "n": 2, "target": "self"},
+            {"op": "block", "value": 8}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {
+        "id": "chariot_unbridled",
+        "text": "每次使用「失控乱撞」时，攻击段数在 2～4 次之间随机决定；每经过 2 个敌人回合，自身额外获得 1 层锋锐，越到后期攻势越猛。"
+      },
+      "reversed_meaning": "失去缰绳与方向，盲目乱撞且速度失控升级。",
+      "purify_reward": "legend_chariot"
+    },
+    {
+      "id": "act1_elite_emperor",
+      "name": "逆位皇帝·独断",
+      "act": 1,
+      "tier": "elite",
+      "suit": "wand",
+      "hp": [86, 92],
+      "purify_need": 3,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "颁布禁令",
+          "intent": "debuff",
+          "effects": [
+            {"op": "forbid_suit", "suit": "random"},
+            {"op": "block", "value": 10}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "独断重压",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 14, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "铁壁敕令",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 9, "target": "player"},
+            {"op": "apply", "status": "weak", "n": 1, "target": "player"},
+            {"op": "forbid_suit", "suit": "random"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {
+        "id": "emperor_forbid_suit",
+        "text": "执行「forbid_suit」时，在玩家下个回合禁止打出 1 种随机花色的牌（优先从宝剑、圣杯、星币中抽取，避免锁死自身净化所需的权杖花色）。"
+      },
+      "reversed_meaning": "专制僵化、不容置喙，以硬性禁令打断你的连续出牌。",
+      "purify_reward": "legend_emperor"
+    },
+    {
+      "id": "act1_elite_knight",
+      "name": "逆位骑士",
+      "act": 1,
+      "tier": "elite",
+      "suit": "none",
+      "hp": [74, 80],
+      "purify_need": 3,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "偏锋突进",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 11, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "无礼冲撞",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 6, "hits": 2, "target": "player"},
+            {"op": "apply", "status": "vulnerable", "n": 1, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "躁动整备",
+          "intent": "buff",
+          "effects": [
+            {"op": "block", "value": 10},
+            {"op": "apply", "status": "sharpness", "n": 2, "target": "self"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {
+        "id": "random_suit_knight",
+        "text": "战斗开始时随机确定为宝剑、圣杯、权杖或星币之一作为本场元素与净化花色；净化后击杀额外奖励对应花色的正位骑士牌（sword_knight / cup_knight / wand_knight / coin_knight）。"
+      },
+      "reversed_meaning": "鲁莽冲锋却迷失效忠方向，凭一股偏执横冲直撞。",
+      "purify_reward": null
+    },
+    {
+      "id": "act1_boss_death",
+      "name": "XIII 逆位死神",
+      "act": 1,
+      "tier": "boss",
+      "suit": "cup",
+      "hp": [80, 80],
+      "purify_need": 4,
+      "pattern": "sequence",
+      "moves": [
+        {
+          "id": "m1",
+          "name": "拒死镰影",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 11, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m2",
+          "name": "遗骸回流",
+          "intent": "add_card",
+          "effects": [
+            {"op": "add_card", "card_id": "status_mist", "n": 2, "to": "discard"},
+            {"op": "block", "value": 10}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m3",
+          "name": "枯骨收割",
+          "intent": "attack",
+          "effects": [
+            {"op": "damage", "value": 7, "hits": 2, "target": "player"}
+          ],
+          "weight": 1
+        },
+        {
+          "id": "m4",
+          "name": "逆生仪式",
+          "intent": "buff",
+          "effects": [
+            {"op": "apply", "status": "sharpness", "n": 2, "target": "self"},
+            {"op": "apply", "status": "weak", "n": 1, "target": "player"}
+          ],
+          "weight": 1
+        }
+      ],
+      "special": {
+        "id": "death_refuse_end",
+        "text": "初始生命 80。生命归零时，若尚未被净化且当回合致命一击的溢出伤害不足 8 点（且未耗尽最多 2 次复活），则立即以当前阶段最大生命的一半复活（80 → 40 → 20，合计约 140），清除自身减益并回到逆位状态；在已净化状态下击杀，或单回合打出至少 8 点溢出伤害将其终结，方可真正结束战斗。"
+      },
+      "reversed_meaning": "抗拒结束与蜕变，倒下后仍以残躯强行站起。",
+      "purify_reward": "legend_death"
+    }
+  ],
+  "encounters": [
+    {
+      "id": "enc_act1_early_cup2",
+      "name": "断弦独奏",
+      "act": 1,
+      "tier": "normal",
+      "pool": "early",
+      "enemies": ["act1_cup_two"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_early_coin2",
+      "name": "失衡天平",
+      "act": 1,
+      "tier": "normal",
+      "pool": "early",
+      "enemies": ["act1_coin_two"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_early_aces",
+      "name": "风火初试",
+      "act": 1,
+      "tier": "normal",
+      "pool": "early",
+      "enemies": ["act1_sword_ace", "act1_wand_ace"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_mid_trio",
+      "name": "三色躁动",
+      "act": 1,
+      "tier": "normal",
+      "pool": "standard",
+      "enemies": ["act1_sword_ace", "act1_wand_ace", "act1_coin_two"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_mid_sorrow",
+      "name": "迷醉与痛楚",
+      "act": 1,
+      "tier": "normal",
+      "pool": "standard",
+      "enemies": ["act1_sword_three", "act1_cup_three"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_mid_wall",
+      "name": "顽石余烬",
+      "act": 1,
+      "tier": "normal",
+      "pool": "standard",
+      "enemies": ["act1_coin_three", "act1_wand_two"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_elite_chariot",
+      "name": "失控战车",
+      "act": 1,
+      "tier": "elite",
+      "pool": "elite",
+      "enemies": ["act1_elite_chariot"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_elite_emperor",
+      "name": "独断御座",
+      "act": 1,
+      "tier": "elite",
+      "pool": "elite",
+      "enemies": ["act1_elite_emperor"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_elite_knight",
+      "name": "盲目铁骑",
+      "act": 1,
+      "tier": "elite",
+      "pool": "elite",
+      "enemies": ["act1_elite_knight"],
+      "weight": 1
+    },
+    {
+      "id": "enc_act1_boss_death",
+      "name": "未终的终章",
+      "act": 1,
+      "tier": "boss",
+      "pool": "boss",
+      "enemies": ["act1_boss_death"],
+      "weight": 1
+    }
+  ]
+}

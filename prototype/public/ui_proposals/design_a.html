@@ -1,0 +1,4982 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>方案 A · 黑曜星仪占卜密室 — 塔罗尖塔 · 愚者之旅</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23080b0b'/%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23d6b267' stroke-width='1.5'/%3E%3Cpath d='M16 5l2.2 8.8L27 16l-8.8 2.2L16 27l-2.2-8.8L5 16l8.8-2.2z' fill='%23d6b267'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg-outer: #080b0b;
+      --bg-mid: #0c1211;
+      --bg-center: #121c1a;
+      --surface-obsidian: rgba(11, 16, 15, 0.86);
+      --surface-elevated: rgba(16, 23, 22, 0.94);
+      --brass: #d6b267;
+      --brass-bright: #f2d590;
+      --brass-dim: #8a7346;
+      --brass-line: rgba(214, 178, 103, 0.28);
+      --brass-line-strong: rgba(214, 178, 103, 0.56);
+      --ink-primary: #f2ebe0;
+      --ink-secondary: #c8bfae;
+      --ink-muted: #9e9684;
+      --sword: #7cd4ef;
+      --cup: #63d8cb;
+      --wand: #efa05e;
+      --coin: #b8cc6e;
+      --none: #ecd084;
+      --suit-sword: #7cd4ef;
+      --suit-cup: #63d8cb;
+      --suit-wand: #efa05e;
+      --suit-coin: #b8cc6e;
+      --suit-none: #ecd084;
+      --crimson: #b85042;
+      --crimson-bright: #ef9c8c;
+      --wax: #6d231d;
+      --wax-bright: #98362d;
+      --font-ui: "Inter", "Geist", -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC", "Hiragino Sans GB", "Microsoft YaHei UI", "Noto Sans SC", sans-serif;
+      --font-serif: "Source Han Serif SC", "Noto Serif SC", "STZhongsong", Georgia, serif;
+      --font-roman: "Georgia", "Times New Roman", "Noto Serif SC", serif;
+      scrollbar-width: thin;
+      scrollbar-color: #3d3423 #090c0c;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 68% 62% at 52% 46%, var(--bg-center) 0%, var(--bg-mid) 48%, var(--bg-outer) 100%) fixed;
+      color: var(--ink-primary);
+      font-family: var(--font-ui);
+      font-size: 14px;
+      line-height: 1.55;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+
+    ::selection {
+      background-color: color-mix(in oklab, var(--brass) 34%, transparent);
+      color: var(--brass-bright);
+    }
+
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #090c0c; }
+    ::-webkit-scrollbar-thumb {
+      background: #3d3423;
+      border-radius: 999px;
+      border: 2px solid #090c0c;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: #584a31; }
+
+    :focus-visible {
+      outline: 2px solid var(--brass-bright);
+      outline-offset: 2px;
+    }
+
+    .num { font-variant-numeric: tabular-nums; }
+    .serif { font-family: var(--font-serif); font-style: normal; }
+
+    /* ---------- 背景同心黄铜星仪与 0～XXI 刻度盘 ---------- */
+    .astrolabe-backdrop {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .astrolabe-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .astro-slow-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: astroRotate 140s linear infinite;
+      }
+      .astro-counter-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: astroRotateReverse 190s linear infinite;
+      }
+    }
+
+    @keyframes astroRotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes astroRotateReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+
+    /* ---------- 整体壳层与预览栏 ---------- */
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .preview-bar {
+      height: 40px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 18px;
+      background: rgba(7, 10, 10, 0.92);
+      border-bottom: 1px solid rgba(214, 178, 103, 0.2);
+      backdrop-filter: blur(8px);
+      z-index: 50;
+    }
+
+    body.is-clean .preview-bar {
+      display: none;
+    }
+
+    .preview-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .preview-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding-right: 10px;
+      margin-right: 4px;
+      border-right: 1px solid var(--brass-line);
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      white-space: nowrap;
+    }
+
+    .pv-btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background: rgba(18, 26, 24, 0.72);
+      border: 1px solid rgba(214, 178, 103, 0.24);
+      border-radius: 999px;
+      padding: 3px 11px;
+      height: 26px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: background 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .pv-btn:hover {
+      color: var(--ink-primary);
+      border-color: var(--brass);
+      background: rgba(31, 43, 40, 0.9);
+    }
+
+    .pv-btn.is-active {
+      color: #120f08;
+      background: linear-gradient(180deg, #f3d792 0%, #c89f4e 100%);
+      border-color: #fae5b0;
+      font-weight: 700;
+    }
+
+    .pv-btn.anim-btn {
+      border-color: rgba(99, 216, 203, 0.26);
+    }
+    .pv-btn.anim-btn:hover {
+      border-color: var(--cup);
+      color: #c8faf4;
+    }
+    .pv-btn.anim-btn.is-active {
+      background: linear-gradient(180deg, #86e6db 0%, #44b1a4 100%);
+      border-color: #b7faf2;
+      color: #071413;
+    }
+
+    /* ---------- 视图切换 ---------- */
+    .view-panel {
+      flex: 1;
+      min-height: 0;
+      display: none;
+      position: relative;
+    }
+
+    .view-panel.is-active {
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ---------- 顶栏：细黄铜星轨 ---------- */
+    .top-rail {
+      height: 46px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 0 22px;
+      background: linear-gradient(90deg, rgba(16, 23, 21, 0.88) 0%, rgba(10, 14, 14, 0.72) 50%, rgba(16, 23, 21, 0.88) 100%);
+      border-bottom: 1px solid rgba(214, 178, 103, 0.22);
+      position: relative;
+      z-index: 30;
+    }
+
+    .top-rail::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -1px;
+      transform: translateX(-50%);
+      width: 56%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(242, 213, 144, 0.55), transparent);
+      pointer-events: none;
+    }
+
+    .relics-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .rail-tag {
+      font-size: 11px;
+      color: var(--brass-dim);
+      letter-spacing: 0.04em;
+      padding-right: 4px;
+      white-space: nowrap;
+    }
+
+    .relic-pill {
+      position: relative;
+      font-family: inherit;
+      font-size: 12.5px;
+      color: var(--ink-primary);
+      background: linear-gradient(180deg, rgba(25, 33, 31, 0.92) 0%, rgba(13, 18, 17, 0.94) 100%);
+      border: 1px solid var(--brass-line-strong);
+      border-radius: 999px;
+      padding: 3px 12px 3px 5px;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: help;
+      transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+    }
+
+    .relic-pill:hover,
+    .relic-pill:focus-visible {
+      border-color: var(--brass-bright);
+      background: linear-gradient(180deg, rgba(38, 48, 43, 0.96) 0%, rgba(19, 25, 23, 0.96) 100%);
+      transform: translateY(-1px);
+    }
+
+    .relic-seal {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(242, 213, 144, 0.55);
+      background: radial-gradient(circle at 35% 30%, #3a311e 0%, #15120c 100%);
+      color: var(--brass-bright);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .relic-pill.is-rare .relic-seal {
+      border-color: rgba(99, 216, 203, 0.65);
+      color: #97f0e6;
+      background: radial-gradient(circle at 35% 30%, #1a3836 0%, #0d1616 100%);
+    }
+
+    .top-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .run-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(12, 17, 16, 0.78);
+      border: 1px solid rgba(214, 178, 103, 0.24);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+
+    .run-status .hl {
+      color: var(--brass-bright);
+      font-weight: 600;
+    }
+
+    .top-btn {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-primary);
+      background: rgba(18, 25, 24, 0.88);
+      border: 1px solid var(--brass-line);
+      border-radius: 7px;
+      padding: 4px 11px;
+      height: 30px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 150ms ease, background 150ms ease, color 150ms ease;
+    }
+
+    .top-btn:hover {
+      border-color: var(--brass-bright);
+      background: rgba(29, 40, 38, 0.94);
+      color: var(--brass-bright);
+    }
+
+    .top-btn[aria-expanded="true"] {
+      border-color: var(--brass-bright);
+      background: rgba(45, 38, 22, 0.92);
+      color: var(--brass-bright);
+    }
+
+    /* ---------- 开放式中央牌桌三区（无生硬网格分隔线） ---------- */
+    .combat-stage {
+      flex: 1;
+      min-height: 0;
+      display: grid;
+      grid-template-columns: 282px 1fr 224px;
+      gap: 14px;
+      padding: 10px 22px 0;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* ---------- 左侧：开放式黄铜星仪神龛 ---------- */
+    .shrine-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-height: 0;
+      padding-top: 4px;
+      padding-bottom: 6px;
+    }
+
+    .main-destiny-arch {
+      position: relative;
+      padding: 13px 13px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(99, 216, 203, 0.38);
+      background:
+        radial-gradient(circle at 24% 28%, rgba(99, 216, 203, 0.14) 0%, transparent 62%),
+        linear-gradient(165deg, rgba(16, 26, 25, 0.88) 0%, rgba(9, 13, 13, 0.82) 100%);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42), inset 0 0 0 1px rgba(214, 178, 103, 0.14);
+      display: flex;
+      gap: 11px;
+      align-items: center;
+    }
+
+    .arch-crest-svg {
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 16px;
+      pointer-events: none;
+    }
+
+    .arch-portrait-frame {
+      position: relative;
+      width: 86px;
+      height: 116px;
+      flex-shrink: 0;
+      padding: 3px;
+      border-radius: 48px 48px 10px 10px;
+      border: 1.5px solid rgba(214, 178, 103, 0.68);
+      background: #0d1615;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.48);
+      overflow: hidden;
+    }
+
+    .arch-portrait-frame::after {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border-radius: 44px 44px 7px 7px;
+      border: 1px solid rgba(99, 216, 203, 0.34);
+      pointer-events: none;
+    }
+
+    .arch-portrait-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center 8%;
+      border-radius: 44px 44px 7px 7px;
+    }
+
+    .destiny-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .destiny-kicker {
+      font-size: 11px;
+      color: var(--cup);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .destiny-name {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      line-height: 1.2;
+    }
+
+    .destiny-suit-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      width: fit-content;
+      padding: 1px 8px;
+      border-radius: 999px;
+      background: rgba(13, 28, 27, 0.9);
+      border: 1px solid rgba(99, 216, 203, 0.45);
+      color: var(--cup);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .destiny-passive {
+      margin-top: 2px;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: var(--ink-secondary);
+    }
+
+    .destiny-passive b {
+      color: var(--brass-bright);
+      font-weight: 600;
+    }
+
+    /* 两枚圆形伴星徽章 */
+    .companions-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .comp-medallion {
+      position: relative;
+      font-family: inherit;
+      color: inherit;
+      text-align: center;
+      padding: 10px 8px 9px;
+      border-radius: 14px;
+      border: 1px solid color-mix(in oklab, var(--comp-c, var(--brass)) 38%, rgba(214, 178, 103, 0.2));
+      background: linear-gradient(170deg, rgba(16, 24, 22, 0.84) 0%, rgba(9, 13, 13, 0.82) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      cursor: help;
+      transition: border-color 150ms ease, transform 150ms ease, background 150ms ease;
+    }
+
+    .comp-medallion.suit-sword { --comp-c: var(--sword); }
+    .comp-medallion.suit-wand { --comp-c: var(--wand); }
+
+    .comp-medallion:hover,
+    .comp-medallion:focus-visible {
+      border-color: var(--comp-c);
+      transform: translateY(-2px);
+      background: linear-gradient(170deg, rgba(22, 34, 31, 0.94) 0%, rgba(12, 18, 17, 0.92) 100%);
+    }
+
+    .comp-ring {
+      position: relative;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      padding: 3px;
+      border: 1.5px solid color-mix(in oklab, var(--comp-c) 72%, var(--brass));
+      background: #0b1010;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    }
+
+    .comp-ring::before {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      border: 1px dashed rgba(214, 178, 103, 0.34);
+      pointer-events: none;
+    }
+
+    .comp-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 12%;
+    }
+
+    .comp-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.2;
+    }
+
+    .comp-sub {
+      font-size: 11px;
+      color: var(--comp-c);
+      background: rgba(10, 14, 14, 0.85);
+      border: 1px solid color-mix(in oklab, var(--comp-c) 40%, transparent);
+      border-radius: 999px;
+      padding: 1px 7px;
+      line-height: 1.45;
+      white-space: nowrap;
+    }
+
+    /* 0 · 愚者 弧形黄铜血条与状态胶囊 */
+    .fool-hud {
+      margin-top: auto;
+      position: relative;
+      padding: 11px 13px 10px;
+      border-radius: 16px 16px 12px 12px;
+      border: 1px solid var(--brass-line-strong);
+      background: linear-gradient(180deg, rgba(19, 27, 25, 0.9) 0%, rgba(10, 14, 14, 0.92) 100%);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.44);
+    }
+
+    .fool-hud-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .fool-title {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .shield-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid rgba(124, 212, 239, 0.56);
+      background: rgba(20, 40, 48, 0.9);
+      color: #b7ebfc;
+      transition: transform 220ms ease, opacity 220ms ease, border-color 220ms ease;
+    }
+
+    .shield-badge.is-zero {
+      opacity: 0.52;
+      border-color: rgba(124, 212, 239, 0.24);
+      color: var(--ink-muted);
+    }
+
+    .fool-hp-track {
+      position: relative;
+      height: 20px;
+      border-radius: 999px;
+      border: 1.5px solid rgba(214, 178, 103, 0.62);
+      background: linear-gradient(180deg, #1b0f10 0%, #2a1516 100%);
+      overflow: hidden;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.68);
+    }
+
+    .fool-hp-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #7d2f27 0%, #b44b3d 56%, #ce6a52 100%);
+      transition: width 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .fool-hp-text {
+      position: relative;
+      z-index: 2;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff3e6;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+    }
+
+    .fool-status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 7px;
+      min-height: 20px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      border: 1px solid rgba(99, 216, 203, 0.36);
+      background: rgba(13, 27, 26, 0.88);
+      color: #9ceee4;
+    }
+
+    .status-pill.is-gold {
+      border-color: rgba(242, 213, 144, 0.56);
+      background: rgba(36, 28, 14, 0.9);
+      color: var(--brass-bright);
+    }
+
+    /* 护盾吸收波纹 */
+    .shield-ripple {
+      position: absolute;
+      inset: -4px;
+      border-radius: 18px;
+      border: 2px solid #8be3fb;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .shield-absorb-float {
+      position: absolute;
+      right: 12px;
+      top: -18px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: rgba(18, 42, 52, 0.96);
+      border: 1px solid #96e7ff;
+      color: #d6f6ff;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+      opacity: 0;
+      z-index: 30;
+    }
+
+    /* ---------- 中央主舞台：双逆位塔罗敌人 ---------- */
+    .center-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 0;
+    }
+
+    .stage-banner-slot {
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      flex-shrink: 0;
+    }
+
+    .phase-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--brass-line-strong);
+      background: rgba(12, 18, 17, 0.86);
+      color: var(--ink-secondary);
+      font-size: 12.5px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.36);
+      transition: border-color 180ms ease, color 180ms ease, background 180ms ease;
+    }
+
+    .phase-pill.is-enemy-turn {
+      border-color: rgba(239, 156, 140, 0.72);
+      background: rgba(44, 17, 17, 0.92);
+      color: #ffd5cd;
+      font-weight: 700;
+    }
+
+    .phase-pill.is-targeting {
+      border-color: var(--brass-bright);
+      background: rgba(36, 29, 15, 0.94);
+      color: var(--brass-bright);
+      font-weight: 600;
+    }
+
+    .enemies-arena {
+      flex: 1;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 54px;
+      padding-bottom: 10px;
+      position: relative;
+    }
+
+    .enemy-entity {
+      position: relative;
+      width: 244px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 180ms ease;
+      --en-suit: var(--cup);
+    }
+
+    .enemy-entity.suit-wand { --en-suit: var(--wand); }
+    .enemy-entity.suit-cup { --en-suit: var(--cup); }
+
+    /* 顶部悬浮意图徽章 */
+    .intent-crest {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 13px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(31, 22, 19, 0.94) 0%, rgba(16, 12, 11, 0.94) 100%);
+      border: 1px solid rgba(214, 178, 103, 0.44);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+      font-size: 12.5px;
+      color: var(--ink-primary);
+      white-space: nowrap;
+    }
+
+    .intent-crest.is-purified {
+      border-color: rgba(99, 216, 203, 0.65);
+      background: linear-gradient(180deg, rgba(18, 36, 34, 0.94) 0%, rgba(10, 20, 19, 0.94) 100%);
+    }
+
+    .intent-icon {
+      color: var(--crimson-bright);
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .intent-crest.is-purified .intent-icon {
+      color: var(--cup);
+    }
+
+    .intent-val {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffafa0;
+      line-height: 1;
+    }
+
+    .intent-crest.is-purified .intent-val {
+      color: #a9f4eb;
+    }
+
+    .intent-sub {
+      font-size: 11px;
+      color: #e8b8a8;
+      padding-left: 4px;
+      border-left: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .intent-crest.is-purified .intent-sub {
+      color: #b7f5ed;
+      border-left-color: rgba(99, 216, 203, 0.32);
+    }
+
+    /* 敌人名称与正逆位状态条 */
+    .enemy-meta-row {
+      width: 248px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .enemy-title-wrap {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .enemy-name {
+      font-family: var(--font-serif);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .enemy-tier-elem {
+      font-size: 11px;
+      color: var(--en-suit);
+      opacity: 0.92;
+    }
+
+    .ori-badge {
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      border: 1px solid rgba(210, 114, 96, 0.56);
+      background: rgba(44, 19, 17, 0.9);
+      color: #f3b2a4;
+      white-space: nowrap;
+      transition: all 240ms ease;
+    }
+
+    .enemy-entity.is-purified .ori-badge {
+      border-color: rgba(242, 213, 144, 0.72);
+      background: rgba(24, 42, 37, 0.95);
+      color: var(--brass-bright);
+    }
+
+    /* 4:3 逆位塔罗卡画框与 3D 翻转容器 */
+    .enemy-card-stage {
+      position: relative;
+      width: 224px;
+      height: 168px; /* 严格 4:3 */
+      perspective: 1100px;
+    }
+
+    .enemy-card-flipper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transform: rotateY(0deg);
+      transition: transform 680ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .enemy-entity.is-purified .enemy-card-flipper {
+      transform: rotateY(180deg);
+    }
+
+    .enemy-face {
+      position: absolute;
+      inset: 0;
+      border-radius: 12px;
+      padding: 6px;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+      background: linear-gradient(180deg, #1b1512 0%, #0d0b0a 100%);
+      border: 1.5px solid #6b5335;
+      box-shadow:
+        0 14px 30px rgba(0, 0, 0, 0.62),
+        inset 0 0 0 1px rgba(214, 178, 103, 0.24);
+    }
+
+    .enemy-entity.is-elite .enemy-face.face-reversed {
+      border-color: #9e653a;
+      box-shadow:
+        0 16px 34px rgba(0, 0, 0, 0.68),
+        inset 0 0 0 1px rgba(239, 160, 94, 0.36);
+    }
+
+    .enemy-face.face-upright {
+      transform: rotateY(180deg);
+      border-color: var(--brass-bright);
+      background: linear-gradient(180deg, #1a241f 0%, #0d1210 100%);
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.58),
+        inset 0 0 0 1px rgba(242, 213, 144, 0.52);
+    }
+
+    .enemy-art-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 7px;
+      overflow: hidden;
+      border: 1px solid rgba(214, 178, 103, 0.26);
+      background: #080a0a;
+    }
+
+    .enemy-art-img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    /* 逆位实体：真实 rotate(180deg) */
+    .face-reversed .enemy-art-img {
+      transform: rotate(180deg);
+      filter: contrast(1.04) saturate(0.92);
+    }
+
+    .face-upright .enemy-art-img {
+      transform: rotate(0deg);
+      filter: contrast(1.04) brightness(1.05);
+    }
+
+    .enemy-rev-veil {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at center, transparent 54%, rgba(16, 8, 9, 0.56) 100%),
+        linear-gradient(180deg, rgba(140, 44, 38, 0.14) 0%, transparent 32%, transparent 72%, rgba(0, 0, 0, 0.42) 100%);
+    }
+
+    .enemy-upright-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 20%, rgba(242, 213, 144, 0.18) 0%, transparent 62%),
+        linear-gradient(180deg, transparent 65%, rgba(99, 216, 203, 0.16) 100%);
+    }
+
+    /* 瞄准目标高亮 */
+    .enemy-entity.is-targeted .enemy-face {
+      border-color: var(--brass-bright);
+      box-shadow:
+        0 0 0 2px rgba(242, 213, 144, 0.65),
+        0 16px 32px rgba(0, 0, 0, 0.68);
+    }
+
+    /* 攻击特效：双斜向 SVG 斩痕、冲击波、浮字 */
+    .enemy-fx-layer {
+      position: absolute;
+      inset: -24px;
+      pointer-events: none;
+      z-index: 25;
+      overflow: visible;
+    }
+
+    .slash-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .slash-path {
+      fill: none;
+      stroke-linecap: round;
+      stroke-dasharray: 280;
+      stroke-dashoffset: 280;
+      opacity: 0;
+    }
+
+    .dmg-popup {
+      position: absolute;
+      left: 50%;
+      top: 24%;
+      transform: translate(-50%, 0);
+      font-family: var(--font-serif);
+      font-size: 26px;
+      font-weight: 800;
+      color: #ffd57e;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.95), 0 0 12px rgba(184, 80, 66, 0.85);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .purify-shockwave {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 240px;
+      height: 240px;
+      transform: translate(-50%, -50%) scale(0.3);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* 敌人血条与护盾 */
+    .enemy-hp-bar {
+      position: relative;
+      width: 224px;
+      height: 18px;
+      border-radius: 999px;
+      background: #1c1010;
+      border: 1px solid #6b3830;
+      overflow: visible;
+      box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65);
+    }
+
+    .enemy-hp-track {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: inherit;
+      overflow: hidden;
+    }
+
+    .enemy-hp-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      background: linear-gradient(90deg, #8b362b 0%, #c45441 100%);
+      transition: width 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .enemy-hp-text {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #fff2e8;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+    }
+
+    .enemy-block-pill {
+      position: absolute;
+      left: -10px;
+      top: -5px;
+      height: 26px;
+      padding: 0 8px 0 6px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #273748 0%, #17212c 100%);
+      border: 1px solid #82a7cf;
+      color: #e2effc;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.55);
+      z-index: 4;
+    }
+
+    /* 弧形净化星轨 */
+    .purify-arc-wrap {
+      position: relative;
+      width: 236px;
+      height: 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .purify-arc-svg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 236px;
+      height: 36px;
+      pointer-events: none;
+    }
+
+    .purify-nodes-arc {
+      position: relative;
+      width: 146px;
+      height: 28px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 2px;
+    }
+
+    .purify-nodes-arc.count-2 {
+      width: 96px;
+    }
+
+    .purify-nodes-arc.count-3 .p-gem:nth-child(2) {
+      transform: translateY(-5px);
+    }
+
+    .p-gem {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1.5px solid color-mix(in oklab, var(--en-suit) 56%, var(--brass-dim));
+      background: #0d1211;
+      color: rgba(255, 255, 255, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 280ms ease, border-color 280ms ease, color 280ms ease, box-shadow 280ms ease, transform 280ms ease;
+    }
+
+    .p-gem.is-lit {
+      background: radial-gradient(circle at 38% 32%, color-mix(in oklab, var(--en-suit) 75%, #fff) 0%, color-mix(in oklab, var(--en-suit) 55%, #0e1615) 100%);
+      border-color: color-mix(in oklab, var(--en-suit) 90%, #fff);
+      color: #091211;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.52);
+    }
+
+    .purify-caption {
+      font-size: 11px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .enemy-entity.is-purified .purify-caption {
+      color: var(--brass-bright);
+      font-weight: 600;
+    }
+
+    /* ---------- 右侧：紧凑悬浮 3 槽占星符石托盘 ---------- */
+    .rune-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-end;
+      padding-bottom: 18px;
+    }
+
+    .rune-tray {
+      width: 198px;
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--brass-line);
+      background: linear-gradient(180deg, rgba(16, 24, 22, 0.84) 0%, rgba(10, 14, 14, 0.82) 100%);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .rune-tray-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(214, 178, 103, 0.16);
+    }
+
+    .rune-tray-title {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brass-bright);
+    }
+
+    .rune-tray-count {
+      font-size: 11px;
+      color: var(--ink-muted);
+    }
+
+    .rune-slot {
+      width: 100%;
+      font-family: inherit;
+      text-align: left;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid rgba(99, 216, 203, 0.45);
+      background: linear-gradient(145deg, rgba(19, 36, 35, 0.9) 0%, rgba(11, 18, 18, 0.92) 100%);
+      color: var(--ink-primary);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      cursor: pointer;
+      transition: border-color 150ms ease, transform 150ms ease, background 150ms ease;
+    }
+
+    .rune-slot:hover:not(.is-empty):not(.is-used) {
+      border-color: var(--cup);
+      transform: translateY(-1px);
+      background: linear-gradient(145deg, rgba(25, 48, 46, 0.95) 0%, rgba(14, 23, 22, 0.95) 100%);
+    }
+
+    .rune-slot.is-empty {
+      border-style: dashed;
+      border-color: rgba(214, 178, 103, 0.28);
+      background: rgba(10, 14, 14, 0.42);
+      color: var(--ink-muted);
+      cursor: default;
+      justify-content: center;
+      height: 44px;
+      font-size: 11.5px;
+    }
+
+    .rune-slot.is-used {
+      opacity: 0.48;
+      border-style: dashed;
+      cursor: default;
+    }
+
+    .rune-gem-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid rgba(99, 216, 203, 0.56);
+      background: radial-gradient(circle at 35% 30%, rgba(99, 216, 203, 0.34), rgba(11, 20, 20, 0.95));
+      color: #97f0e6;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .rune-info-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #c5faf4;
+      line-height: 1.2;
+    }
+
+    .rune-info-desc {
+      font-size: 11px;
+      color: var(--ink-secondary);
+      line-height: 1.3;
+      margin-top: 2px;
+    }
+
+    /* ---------- 底部牌堆、扇形手牌与操控星仪 ---------- */
+    .bottom-deck {
+      height: 256px;
+      flex-shrink: 0;
+      display: grid;
+      grid-template-columns: 262px 1fr 262px;
+      align-items: end;
+      padding: 0 22px 18px;
+      position: relative;
+      z-index: 20;
+    }
+
+    /* 左下：有叠层厚度的卡背牌堆 */
+    .piles-dock {
+      display: flex;
+      align-items: flex-end;
+      gap: 14px;
+      padding-bottom: 6px;
+    }
+
+    .pile-btn {
+      position: relative;
+      font-family: inherit;
+      color: var(--ink-primary);
+      background: transparent;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pile-stack {
+      position: relative;
+      width: 66px;
+      height: 92px;
+    }
+
+    .pile-layer {
+      position: absolute;
+      inset: 0;
+      border-radius: 8px;
+      border: 1px solid rgba(214, 178, 103, 0.44);
+      background:
+        radial-gradient(circle at 50% 50%, rgba(214, 178, 103, 0.16) 0%, transparent 65%),
+        linear-gradient(155deg, #1b2422 0%, #0d1211 100%);
+      transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+    }
+
+    .pile-layer.l3 { transform: translate(-4px, 4px); opacity: 0.65; }
+    .pile-layer.l2 { transform: translate(-2px, 2px); opacity: 0.82; }
+    .pile-layer.l1 {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.56);
+    }
+
+    .pile-btn:hover .pile-layer.l1,
+    .pile-btn:focus-visible .pile-layer.l1 {
+      border-color: var(--brass-bright);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.68);
+    }
+
+    .pile-btn.is-empty .pile-layer.l3,
+    .pile-btn.is-empty .pile-layer.l2 {
+      opacity: 0;
+    }
+
+    .pile-btn.is-empty .pile-layer.l1 {
+      border-style: dashed;
+      border-color: rgba(214, 178, 103, 0.28);
+      background: rgba(11, 15, 14, 0.58);
+      box-shadow: none;
+    }
+
+    .pile-count-badge {
+      position: absolute;
+      right: -7px;
+      bottom: -6px;
+      min-width: 24px;
+      height: 24px;
+      padding: 0 6px;
+      border-radius: 999px;
+      border: 1.5px solid var(--brass);
+      background: #101615;
+      color: var(--brass-bright);
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.65);
+    }
+
+    .pile-label {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .exhaust-pill-btn {
+      font-family: inherit;
+      height: 44px;
+      padding: 0 11px;
+      border-radius: 10px;
+      border: 1px dashed rgba(214, 178, 103, 0.28);
+      background: rgba(12, 16, 15, 0.66);
+      color: var(--ink-secondary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-bottom: 18px;
+      transition: border-color 150ms ease, color 150ms ease;
+    }
+
+    .exhaust-pill-btn:hover {
+      border-color: var(--brass);
+      color: var(--brass-bright);
+    }
+
+    .exhaust-pill-btn b {
+      font-size: 14px;
+      color: var(--ink-primary);
+      line-height: 1.1;
+    }
+
+    .exhaust-pill-btn span {
+      font-size: 11px;
+    }
+
+    /* 底部中央：6 张真实扇形手牌（防闪烁分离外槽 + 内卡） */
+    .hand-fan {
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      height: 244px;
+      padding-bottom: 14px;
+      position: relative;
+    }
+
+    .hand-slot {
+      position: relative;
+      width: 150px;
+      height: 214px;
+      flex: none;
+      margin: 0 -9px;
+      border-radius: 10px;
+      cursor: grab;
+      z-index: calc(10 + var(--slot-i, 0));
+      transition: z-index 0s;
+    }
+
+    .hand-slot::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -24px;
+      height: 24px;
+      pointer-events: auto;
+    }
+
+    .hand-slot:active { cursor: grabbing; }
+
+    .hand-slot.is-raised {
+      z-index: 48;
+    }
+
+    .hand-slot.is-aiming {
+      z-index: 60;
+    }
+
+    .hand-slot.is-played {
+      pointer-events: none;
+    }
+
+    .hand-slot > .card {
+      transform: translateX(var(--push-x, 0px)) translateY(var(--fan-y, 0px)) rotate(var(--fan-rot, 0deg)) scale(1);
+      transform-origin: 50% 115%;
+      transition: transform 190ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms ease, box-shadow 160ms ease, opacity 120ms ease;
+    }
+
+    .hand-slot.is-raised > .card:not(.is-special-holo) {
+      transform: translateX(0px) translateY(-28px) rotate(0deg) scale(1.07);
+      border-color: var(--brass-bright);
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.78), 0 0 18px rgba(214, 178, 103, 0.24);
+    }
+
+    .hand-slot.is-aiming > .card:not(.is-special-holo) {
+      transform: translateX(0px) translateY(-38px) rotate(0deg) scale(1.09);
+      border-color: var(--brass-bright);
+      box-shadow: 0 22px 42px rgba(0, 0, 0, 0.85), 0 0 24px rgba(242, 213, 144, 0.38);
+    }
+
+    /* ---------- 塔罗卡面结构（严格继承 150×214 + 98px 4:3 画窗 + 哑光/全息铁律） ---------- */
+    .card {
+      --sc: var(--suit-sword);
+      --frame-border: #877554;
+      --frame-inner: rgba(214, 178, 103, 0.30);
+      --gem-color: #b4bcc8;
+      --gem-glow: rgba(180, 188, 200, 0.36);
+      --name-bg: linear-gradient(180deg, #211c16 0%, #15120e 100%);
+      position: relative;
+      width: 150px;
+      height: 214px;
+      flex: none;
+      padding: 0;
+      border-radius: 9px;
+      border: 1px solid var(--frame-border);
+      background: #0a090d;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      color: var(--ink-primary);
+      user-select: none;
+    }
+
+    .card.small {
+      width: 132px;
+      height: 190px;
+      border-radius: 8px;
+    }
+
+    .card.suit-sword { --sc: var(--suit-sword); }
+    .card.suit-cup { --sc: var(--suit-cup); }
+    .card.suit-wand { --sc: var(--suit-wand); }
+    .card.suit-coin { --sc: var(--suit-coin); }
+    .card.suit-none { --sc: var(--suit-none); }
+
+    .card.rar-basic,
+    .card.rar-common {
+      --frame-border: #877554;
+      --frame-inner: rgba(214, 178, 103, 0.30);
+      --gem-color: #b4bcc8;
+      --gem-glow: rgba(180, 188, 200, 0.36);
+      --name-bg: linear-gradient(180deg, #211c16 0%, #15120e 100%);
+    }
+
+    .card.rar-rare {
+      --frame-border: #e5be62;
+      --frame-inner: rgba(240, 212, 143, 0.64);
+      --gem-color: #ffd96a;
+      --gem-glow: rgba(255, 217, 106, 0.65);
+      --name-bg: linear-gradient(180deg, #2b2110 0%, #19130a 100%);
+    }
+
+    .card.rar-legend {
+      --frame-border: #f0cf7b;
+      --frame-inner: rgba(255, 232, 158, 0.72);
+      --gem-color: #ffe89e;
+      --gem-glow: rgba(255, 232, 158, 0.75);
+      --name-bg: linear-gradient(180deg, #312512 0%, #1d150b 100%);
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 3px;
+      border-radius: 6px;
+      border: 1px solid var(--frame-inner);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .card.is-special-holo::after {
+      box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--brass) 20%, transparent);
+    }
+
+    .card-surface {
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      overflow: hidden;
+      pointer-events: none;
+      background: linear-gradient(180deg, #131116 0%, #09080c 46%, #0b0a0e 100%);
+      z-index: 0;
+    }
+
+    .s1-top {
+      position: relative;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 5px 1px;
+      height: 25px;
+      flex-shrink: 0;
+    }
+
+    .cost-oct {
+      position: relative;
+      width: 20px;
+      height: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--brass-bright);
+      flex-shrink: 0;
+    }
+
+    .oct-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .cost-num {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-roman);
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--brass-bright);
+    }
+
+    .s1-zenith {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: rgba(11, 10, 15, 0.92);
+      border: 1px solid color-mix(in oklab, var(--brass) 58%, transparent);
+      font-family: var(--font-roman);
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      letter-spacing: 0.05em;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .s2-suit-pill {
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      color: var(--sc);
+      background: color-mix(in oklab, var(--sc) 12%, #0a090e);
+      border: 1px solid color-mix(in oklab, var(--sc) 66%, transparent);
+      flex-shrink: 0;
+    }
+
+    .s2-suit-elem {
+      font-size: 9.5px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--sc);
+    }
+
+    .icon-suit { width: 10px; height: 10px; display: block; }
+    .icon-type { width: 10px; height: 10px; display: inline-block; flex-shrink: 0; }
+
+    .s2-name-bar {
+      position: relative;
+      z-index: 4;
+      height: 19px;
+      margin: 1px 5px 3px;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: var(--name-bg);
+      border: 1px solid color-mix(in oklab, var(--frame-border) 62%, transparent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .s2-name {
+      font-family: var(--font-serif);
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--brass-bright);
+      white-space: nowrap;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .s2-art-frame {
+      position: relative;
+      z-index: 2;
+      height: 98px;
+      margin: 0 5px;
+      border-radius: 5px;
+      border: 1px solid color-mix(in oklab, var(--frame-border) 55%, #1c1914);
+      background: #08090e;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .card.small .s2-art-frame { height: 78px; }
+
+    .s2-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+      z-index: 0;
+    }
+
+    .s2-art-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(8, 9, 14, 0.14) 0%, transparent 18%, transparent 78%, rgba(8, 9, 14, 0.56) 100%),
+        radial-gradient(ellipse at 50% 45%, transparent 62%, rgba(8, 9, 14, 0.34) 100%);
+    }
+
+    .card.is-special-holo .s2-art-vignette {
+      background:
+        linear-gradient(180deg, rgba(8, 9, 14, 0.08) 0%, transparent 15%, transparent 82%, rgba(8, 9, 14, 0.42) 100%);
+    }
+
+    /* 仅限 deepseek_c08 与 legend_chariot 的局部全息镭射层（含面部径向保护遮罩） */
+    .holo-foil,
+    .holo-sheen {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      border-radius: inherit;
+      will-change: opacity, background-position;
+      -webkit-mask-image:
+        radial-gradient(ellipse 38% 48% at 50% 44%, rgba(0, 0, 0, 0.04) 0%, rgba(0, 0, 0, 0.12) 48%, rgba(0, 0, 0, 0.54) 74%, #000 94%);
+      mask-image:
+        radial-gradient(ellipse 38% 48% at 50% 44%, rgba(0, 0, 0, 0.04) 0%, rgba(0, 0, 0, 0.12) 48%, rgba(0, 0, 0, 0.54) 74%, #000 94%);
+    }
+
+    .holo-foil {
+      mix-blend-mode: screen;
+      opacity: 0.24;
+      background-image:
+        repeating-linear-gradient(
+          var(--holo-angle, 122deg),
+          transparent 0%,
+          rgba(186, 52, 255, 0.72) 5%,
+          transparent 10%,
+          rgba(0, 224, 255, 0.68) 15%,
+          transparent 20%,
+          rgba(255, 198, 36, 0.72) 25%,
+          transparent 30%
+        ),
+        radial-gradient(
+          circle 125px at var(--mx, 50%) var(--my, 50%),
+          rgba(196, 62, 255, 0.46) 0%,
+          rgba(0, 224, 255, 0.34) 44%,
+          rgba(255, 196, 36, 0.24) 72%,
+          transparent 92%
+        );
+      background-size: 230% 230%, 100% 100%;
+      background-position: var(--foil-x, 50%) var(--foil-y, 50%), 50% 50%;
+      transition: opacity 180ms ease-out;
+    }
+
+    .holo-sheen {
+      mix-blend-mode: screen;
+      opacity: 0.04;
+      background-image:
+        linear-gradient(
+          calc(var(--holo-angle, 122deg) - 10deg),
+          transparent 40%,
+          rgba(80, 224, 255, 0.12) 46%,
+          rgba(255, 248, 224, 0.22) 50%,
+          rgba(198, 108, 255, 0.12) 54%,
+          transparent 60%
+        );
+      background-size: 240% 240%;
+      background-position: var(--sheen-pos, 50%) 50%;
+      transition: opacity 180ms ease-out;
+    }
+
+    .holo-gold-edge {
+      position: absolute;
+      inset: 0;
+      padding: 4px;
+      border-radius: inherit;
+      z-index: 4;
+      pointer-events: none;
+      mix-blend-mode: screen;
+      opacity: 0.56;
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      mask-composite: exclude;
+      background-image:
+        radial-gradient(
+          circle 98px at var(--mx, 50%) var(--my, 50%),
+          rgba(255, 244, 186, 0.96) 0%,
+          rgba(240, 198, 86, 0.78) 32%,
+          rgba(162, 118, 255, 0.34) 56%,
+          rgba(0, 222, 255, 0.22) 74%,
+          transparent 90%
+        ),
+        radial-gradient(
+          circle 72px at calc(100% - var(--mx, 50%)) calc(100% - var(--my, 50%)),
+          rgba(240, 206, 112, 0.56) 0%,
+          transparent 76%
+        );
+      transition: opacity 180ms ease-out;
+    }
+
+    .hand-slot.is-raised > .card.is-special-holo .holo-foil,
+    .card.is-special-holo.is-tilting .holo-foil {
+      opacity: calc(0.54 + var(--hyp, 0.2) * 0.28);
+      transition: opacity 60ms linear;
+    }
+
+    .hand-slot.is-raised > .card.is-special-holo .holo-sheen,
+    .card.is-special-holo.is-tilting .holo-sheen {
+      opacity: calc(0.18 + var(--hyp, 0.15) * 0.10);
+      transition: opacity 60ms linear;
+    }
+
+    .hand-slot.is-raised > .card.is-special-holo .holo-gold-edge,
+    .card.is-special-holo.is-tilting .holo-gold-edge {
+      opacity: calc(0.86 + var(--hyp, 0.2) * 0.14);
+      transition: opacity 60ms linear;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hand-slot.is-raised > .card.is-special-holo,
+      .hand-slot.is-aiming > .card.is-special-holo {
+        transform: perspective(760px) translateX(0px) translateY(-28px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) rotate(0deg) scale(1.07);
+        border-color: var(--brass-bright);
+        box-shadow: 0 20px 38px rgba(0, 0, 0, 0.8), 0 0 22px rgba(214, 178, 103, 0.32);
+        transition: transform 55ms linear, box-shadow 150ms ease, border-color 150ms ease;
+      }
+    }
+
+    .s2-type-bar {
+      position: relative;
+      z-index: 6;
+      height: 16px;
+      margin: -8px 7px 2px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .s2-type-wing {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+    }
+
+    .s2-type-line {
+      flex: 1;
+      height: 1px;
+      background: color-mix(in oklab, var(--frame-border) 72%, transparent);
+    }
+
+    .s2-rar-gem {
+      width: 6px;
+      height: 6px;
+      background: var(--gem-color);
+      transform: rotate(45deg);
+      border: 1px solid rgba(10, 9, 12, 0.85);
+      box-shadow: 0 0 6px var(--gem-glow);
+      flex-shrink: 0;
+    }
+
+    .s2-type-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 9.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      white-space: nowrap;
+      border: 1px solid var(--frame-border);
+      background: #171412;
+      color: var(--ink-primary);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+    }
+
+    .card.type-attack .s2-type-pill {
+      background: #271310;
+      border-color: #b85a47;
+      color: #f09b87;
+    }
+
+    .card.type-skill .s2-type-pill {
+      background: #101e26;
+      border-color: #4b8aa8;
+      color: #82cff0;
+    }
+
+    .card.type-power .s2-type-pill {
+      background: #241c0d;
+      border-color: #c99c42;
+      color: #f2d282;
+    }
+
+    .s2-desc-box {
+      position: relative;
+      z-index: 4;
+      flex: 1;
+      min-height: 0;
+      padding: 2px 6px 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .s2-desc {
+      font-size: 9px;
+      line-height: 1.22;
+      letter-spacing: 0;
+      color: #efe7d9;
+      width: 100%;
+      text-wrap: pretty;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 4;
+    }
+
+    .card.small .s2-desc {
+      font-size: 8.5px;
+      line-height: 1.18;
+    }
+
+    .kw-gold {
+      color: #ffd257;
+      font-weight: 700;
+    }
+
+    /* ---------- 右下：黄铜能量球 + 4 节点花色连打轨 + 火漆结束回合 ---------- */
+    .controls-dock {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      padding-bottom: 6px;
+    }
+
+    .energy-chain-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .chain-link-bar {
+      padding: 7px 11px;
+      border-radius: 12px;
+      border: 1px solid var(--brass-line);
+      background: linear-gradient(180deg, rgba(16, 23, 22, 0.92) 0%, rgba(10, 14, 14, 0.94) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      min-width: 152px;
+      --chain-c: var(--brass);
+    }
+
+    .chain-link-bar.suit-sword { --chain-c: var(--sword); border-color: rgba(124, 212, 239, 0.56); }
+    .chain-link-bar.suit-cup { --chain-c: var(--cup); border-color: rgba(99, 216, 203, 0.56); }
+    .chain-link-bar.suit-wand { --chain-c: var(--wand); border-color: rgba(239, 160, 94, 0.56); }
+    .chain-link-bar.suit-coin { --chain-c: var(--coin); border-color: rgba(184, 204, 110, 0.56); }
+
+    .chain-head {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 11px;
+      color: var(--ink-secondary);
+      white-space: nowrap;
+    }
+
+    .chain-head b {
+      color: var(--chain-c);
+      font-weight: 700;
+    }
+
+    .chain-nodes {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .chain-conduit {
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      top: 50%;
+      height: 1.5px;
+      background: rgba(214, 178, 103, 0.24);
+      transform: translateY(-50%);
+      z-index: 0;
+    }
+
+    .chain-node {
+      position: relative;
+      z-index: 1;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 1px solid rgba(214, 178, 103, 0.42);
+      background: #0d1211;
+      color: var(--ink-muted);
+      font-size: 11px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 220ms ease;
+    }
+
+    .chain-node.is-on {
+      border-color: var(--chain-c);
+      background: radial-gradient(circle at 35% 30%, color-mix(in oklab, var(--chain-c) 68%, #fff) 0%, color-mix(in oklab, var(--chain-c) 38%, #0b1211) 100%);
+      color: #091211;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.48);
+    }
+
+    .energy-orb {
+      position: relative;
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      border: 2px solid var(--brass);
+      background:
+        radial-gradient(circle at 38% 32%, rgba(242, 213, 144, 0.28) 0%, rgba(44, 34, 18, 0.92) 48%, #100e09 100%);
+      box-shadow:
+        0 10px 24px rgba(0, 0, 0, 0.62),
+        inset 0 0 14px rgba(0, 0, 0, 0.72);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .energy-orb-ring {
+      position: absolute;
+      inset: -6px;
+      width: 90px;
+      height: 90px;
+      pointer-events: none;
+    }
+
+    .energy-val {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 800;
+      color: #fae5b0;
+      line-height: 1;
+    }
+
+    .energy-val small {
+      font-size: 13px;
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .energy-label {
+      font-size: 11px;
+      color: var(--brass);
+      margin-top: 2px;
+    }
+
+    .wax-end-btn {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 700;
+      color: #fdecd2;
+      background:
+        radial-gradient(circle at 28% 28%, var(--wax-bright) 0%, var(--wax) 58%, #3c120e 100%);
+      border: 1.5px solid #d69c67;
+      border-radius: 999px;
+      padding: 8px 20px 8px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      cursor: pointer;
+      box-shadow:
+        0 10px 24px rgba(0, 0, 0, 0.62),
+        inset 0 1px 0 rgba(255, 224, 178, 0.28);
+      transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .wax-end-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--brass-bright);
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.72);
+    }
+
+    .wax-end-btn:active {
+      transform: translateY(0px);
+    }
+
+    .wax-seal-icon {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(242, 213, 144, 0.65);
+      background: radial-gradient(circle, rgba(214, 178, 103, 0.22) 0%, rgba(56, 17, 13, 0.9) 100%);
+      color: var(--brass-bright);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ---------- 全局瞄准 SVG 层 & 星魂奥义 Cut-in 横幅 ---------- */
+    .aim-overlay {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 70;
+      overflow: visible;
+    }
+
+    .aim-path-glow {
+      fill: none;
+      stroke: rgba(242, 213, 144, 0.34);
+      stroke-width: 10;
+      stroke-linecap: round;
+    }
+
+    .aim-path-core {
+      fill: none;
+      stroke: var(--brass-bright);
+      stroke-width: 3;
+      stroke-linecap: round;
+      stroke-dasharray: 10 8;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .aim-path-core {
+        animation: aimFlow 0.7s linear infinite;
+      }
+      .reticle-spin {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: astroRotate 4.5s linear infinite;
+      }
+    }
+
+    @keyframes aimFlow {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    /* 仅限星魂奥义：对角 Star-Soul Cut-in 横幅（克制黄铜/星水光尘，无紫霓虹） */
+    .cutin-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 80;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .cutin-layer.is-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .cutin-scrim {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at center, rgba(10, 22, 24, 0.45) 0%, rgba(5, 8, 9, 0.72) 100%);
+    }
+
+    .cutin-ribbon {
+      position: relative;
+      width: min(1140px, 92vw);
+      height: 196px;
+      transform: skewX(-11deg);
+      border-top: 2px solid var(--brass-bright);
+      border-bottom: 2px solid var(--brass-bright);
+      background:
+        linear-gradient(90deg, rgba(8, 16, 18, 0.96) 0%, rgba(16, 40, 42, 0.96) 46%, rgba(12, 24, 26, 0.94) 100%);
+      box-shadow:
+        0 24px 64px rgba(0, 0, 0, 0.85),
+        inset 0 0 28px rgba(214, 178, 103, 0.14);
+      display: flex;
+      align-items: center;
+      padding: 0 46px;
+      gap: 32px;
+      overflow: hidden;
+    }
+
+    .cutin-ribbon::before {
+      content: "";
+      position: absolute;
+      inset: 5px 0;
+      border-top: 1px solid rgba(99, 216, 203, 0.42);
+      border-bottom: 1px solid rgba(99, 216, 203, 0.42);
+      pointer-events: none;
+    }
+
+    .cutin-portrait-box {
+      position: relative;
+      width: 158px;
+      height: 172px;
+      flex-shrink: 0;
+      transform: skewX(11deg);
+      border-radius: 12px;
+      border: 1.5px solid var(--brass-bright);
+      background: radial-gradient(circle at 50% 35%, rgba(99, 216, 203, 0.28), #070d0e 85%);
+      overflow: hidden;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.72);
+    }
+
+    .cutin-portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 8%;
+      display: block;
+    }
+
+    .cutin-copy {
+      transform: skewX(11deg);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 2;
+    }
+
+    .cutin-eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--cup);
+      font-weight: 700;
+    }
+
+    .cutin-title {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #f6dc9c;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+    }
+
+    .cutin-sub {
+      font-size: 14px;
+      color: var(--ink-primary);
+      max-width: 52ch;
+    }
+
+    .cutin-motes {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+
+    /* ---------- 离散抽屉、弹窗与 SVG 边框浮层 (@starting-style + overlay + transition-behavior) ---------- */
+    .discrete-drawer,
+    .discrete-modal,
+    .svg-tooltip {
+      margin: 0;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--ink-primary);
+    }
+
+    /* 战局记录右侧可折叠抽屉（默认收起） */
+    .discrete-drawer {
+      position: fixed;
+      top: 96px;
+      right: 18px;
+      left: auto;
+      bottom: auto;
+      width: 312px;
+      max-height: 520px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      border: 1px solid var(--brass-line-strong);
+      background: rgba(11, 16, 15, 0.96);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.78);
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      opacity: 0;
+      transform: translateX(24px);
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 240ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      transition-behavior: allow-discrete;
+    }
+
+    .discrete-drawer:popover-open {
+      display: flex;
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    @starting-style {
+      .discrete-drawer:popover-open {
+        opacity: 0;
+        transform: translateX(24px);
+      }
+    }
+
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(214, 178, 103, 0.22);
+    }
+
+    .drawer-title {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--brass-bright);
+    }
+
+    .drawer-list {
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+      padding-right: 4px;
+    }
+
+    .log-entry {
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: rgba(18, 26, 24, 0.74);
+      border-left: 2px solid var(--brass);
+    }
+
+    /* 遗物与伴星 SVG 边框浮层提示 */
+    .svg-tooltip {
+      position: fixed;
+      width: 274px;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: rgba(10, 15, 14, 0.97);
+      border: 1px solid var(--brass-line-strong);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
+      pointer-events: none;
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      opacity: 0;
+      transform: translateY(6px);
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 180ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      transition-behavior: allow-discrete;
+      z-index: 90;
+    }
+
+    .svg-tooltip:popover-open {
+      display: flex;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @starting-style {
+      .svg-tooltip:popover-open {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+    }
+
+    .tip-svg-corners {
+      position: absolute;
+      inset: 3px;
+      width: calc(100% - 6px);
+      height: calc(100% - 6px);
+      pointer-events: none;
+    }
+
+    .tip-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tip-title {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brass-bright);
+    }
+
+    .tip-tag {
+      font-size: 11px;
+      color: var(--cup);
+      border: 1px solid rgba(99, 216, 203, 0.36);
+      padding: 0 6px;
+      border-radius: 999px;
+    }
+
+    .tip-body {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--ink-primary);
+    }
+
+    /* 牌组与星环图鉴模态框 */
+    dialog.discrete-modal {
+      margin: auto;
+      width: min(980px, 92vw);
+      max-height: 84vh;
+      border-radius: 16px;
+      border: 1px solid var(--brass-line-strong);
+      background: linear-gradient(180deg, rgba(16, 23, 22, 0.98) 0%, rgba(9, 13, 13, 0.98) 100%);
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.85);
+      padding: 18px 22px;
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+      opacity: 0;
+      transform: scale(0.96);
+      transition-property: opacity, transform, display, overlay;
+      transition-duration: 220ms;
+      transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      transition-behavior: allow-discrete;
+    }
+
+    dialog.discrete-modal[open] {
+      display: flex;
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    @starting-style {
+      dialog.discrete-modal[open] {
+        opacity: 0;
+        transform: scale(0.96);
+      }
+    }
+
+    dialog.discrete-modal::backdrop {
+      background: rgba(4, 7, 7, 0.76);
+      backdrop-filter: blur(4px);
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--brass-line);
+      padding-bottom: 10px;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      color: var(--brass-bright);
+    }
+
+    .modal-body {
+      overflow-y: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      padding: 4px;
+    }
+
+    .codex-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      width: 100%;
+    }
+
+    .codex-node {
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(214, 178, 103, 0.24);
+      background: rgba(14, 21, 20, 0.86);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .codex-node.is-highlight {
+      border-color: var(--cup);
+      background: rgba(16, 32, 31, 0.9);
+    }
+
+    .codex-node-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--brass);
+    }
+
+    .codex-node-name {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .codex-node-desc {
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    /* ---------- 标题主视觉视图 (?view=title) ---------- */
+    .title-view {
+      align-items: center;
+      justify-content: center;
+      padding: 24px 48px;
+    }
+
+    .title-sanctuary {
+      width: min(1240px, 94vw);
+      display: grid;
+      grid-template-columns: 440px 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .title-portal-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+    }
+
+    .title-portal-ring {
+      position: absolute;
+      inset: -12px;
+      width: calc(100% + 24px);
+      height: calc(100% + 24px);
+      pointer-events: none;
+    }
+
+    .title-art-frame {
+      position: relative;
+      width: 376px;
+      height: 282px;
+      padding: 9px;
+      border-radius: 16px;
+      border: 1.5px solid var(--brass-bright);
+      background: linear-gradient(170deg, #1b2421 0%, #0d1211 100%);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.72);
+    }
+
+    .title-art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      border-radius: 9px;
+      display: block;
+    }
+
+    .title-zero-seal {
+      position: absolute;
+      bottom: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 4px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--brass-bright);
+      background: #0d1413;
+      font-family: var(--font-roman);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.72);
+    }
+
+    .title-right {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .title-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(99, 216, 203, 0.42);
+      background: rgba(15, 29, 28, 0.86);
+      color: var(--cup);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .title-h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.15;
+      background: linear-gradient(180deg, #fff4d2 0%, #e1b866 65%, #b98f3f 100%);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .title-lead {
+      margin: 0;
+      max-width: 58ch;
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+    }
+
+    .asc-dial-card {
+      width: 100%;
+      max-width: 580px;
+      padding: 16px 20px 18px;
+      border-radius: 16px;
+      border: 1px solid var(--brass-line);
+      background: linear-gradient(170deg, rgba(16, 24, 22, 0.9) 0%, rgba(9, 13, 13, 0.88) 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .asc-dial-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .asc-dial-title {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--brass-bright);
+    }
+
+    .asc-dial-arc {
+      position: relative;
+      height: 76px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 0 8px 6px;
+    }
+
+    .asc-arc-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .asc-pip {
+      position: relative;
+      z-index: 2;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid rgba(214, 178, 103, 0.36);
+      background: #0d1312;
+      color: var(--ink-secondary);
+      font-family: var(--font-roman);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 150ms ease, border-color 150ms ease, background 150ms ease, color 150ms ease;
+    }
+
+    .asc-pip:hover {
+      border-color: var(--brass-bright);
+      color: var(--brass-bright);
+    }
+
+    .asc-pip.is-selected {
+      border-color: var(--brass-bright);
+      background: radial-gradient(circle at 35% 30%, #f3d792 0%, #b98a3b 100%);
+      color: #120e07;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.56);
+    }
+
+    .asc-desc-text {
+      font-size: 13px;
+      color: var(--ink-primary);
+      padding-top: 4px;
+      border-top: 1px solid rgba(214, 178, 103, 0.16);
+    }
+
+    .title-cta-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 4px;
+    }
+
+    .btn-brass-cta {
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: #161108;
+      background: linear-gradient(180deg, #fae2a3 0%, #cfa451 100%);
+      border: 1px solid #ffefc5;
+      border-radius: 999px;
+      padding: 11px 28px;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.56);
+      transition: transform 150ms ease, box-shadow 150ms ease;
+    }
+
+    .btn-brass-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.65);
+    }
+
+    .btn-ghost-cta {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--brass-bright);
+      background: rgba(15, 22, 21, 0.86);
+      border: 1px solid var(--brass-line-strong);
+      border-radius: 999px;
+      padding: 11px 24px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: border-color 150ms ease, background 150ms ease;
+    }
+
+    .btn-ghost-cta:hover {
+      border-color: var(--brass-bright);
+      background: rgba(24, 34, 32, 0.94);
+    }
+
+    /* ---------- 星图与节点视图 (?view=nodes) ---------- */
+    .nodes-view {
+      padding: 20px 34px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nodes-layout {
+      width: min(1420px, 95vw);
+      height: 100%;
+      max-height: 820px;
+      display: grid;
+      grid-template-columns: 500px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .starchart-panel {
+      height: 100%;
+      max-height: 760px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      border: 1px solid var(--brass-line);
+      background: linear-gradient(170deg, rgba(14, 21, 20, 0.9) 0%, rgba(8, 12, 12, 0.9) 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+
+    .starchart-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(214, 178, 103, 0.18);
+      padding-bottom: 8px;
+    }
+
+    .starchart-title {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--brass-bright);
+    }
+
+    .starchart-canvas {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .starchart-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .map-node-btn {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      font-family: inherit;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--brass-line-strong);
+      background: #101716;
+      color: var(--ink-primary);
+      font-size: 12px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.52);
+      transition: transform 150ms ease, border-color 150ms ease, background 150ms ease;
+    }
+
+    .map-node-btn:hover,
+    .map-node-btn.is-selected {
+      border-color: var(--brass-bright);
+      background: #1d2926;
+      transform: translate(-50%, -52%);
+    }
+
+    .map-node-btn.is-current {
+      border-color: var(--cup);
+      box-shadow: 0 0 0 2px rgba(99, 216, 203, 0.25), 0 8px 20px rgba(0, 0, 0, 0.62);
+    }
+
+    .map-node-btn.is-visited {
+      opacity: 0.62;
+    }
+
+    .map-node-btn.is-boss {
+      border-color: rgba(239, 156, 140, 0.72);
+      background: #241312;
+      color: #ffd6cc;
+    }
+
+    .nodes-preview-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .nodes-col-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+
+    .nodes-col-head h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 22px;
+      color: var(--brass-bright);
+    }
+
+    .nodes-col-head span {
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .node-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .arcana-node-card {
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--brass-line);
+      background: linear-gradient(170deg, rgba(16, 24, 22, 0.92) 0%, rgba(9, 13, 13, 0.92) 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+
+    .arcana-node-card:hover,
+    .arcana-node-card.is-highlighted {
+      transform: translateY(-4px);
+      border-color: var(--brass-bright);
+    }
+
+    .node-card-art {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(214, 178, 103, 0.34);
+      background: #080b0b;
+    }
+
+    .node-card-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+    }
+
+    .node-card-kicker {
+      font-size: 11px;
+      color: var(--cup);
+      font-weight: 600;
+    }
+
+    .node-card-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--brass-bright);
+      line-height: 1.25;
+    }
+
+    .node-card-desc {
+      margin: 0;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+    }
+
+    .node-card-action {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid rgba(214, 178, 103, 0.16);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: var(--brass);
+    }
+
+    /* ---------- 减弱动态模式 (prefers-reduced-motion: reduce) ---------- */
+    @media (prefers-reduced-motion: reduce) {
+      .astro-slow-ring,
+      .astro-counter-ring,
+      .aim-path-core,
+      .reticle-spin {
+        animation: none !important;
+      }
+      .hand-slot > .card,
+      .enemy-card-flipper,
+      .relic-pill,
+      .comp-medallion,
+      .arcana-node-card,
+      .wax-end-btn,
+      .btn-brass-cta {
+        transition-property: opacity, border-color, background-color, box-shadow !important;
+      }
+      .hand-slot.is-raised > .card.is-special-holo,
+      .hand-slot.is-aiming > .card.is-special-holo {
+        transform: translateY(-18px) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 共享作者级 SVG 图标库 -->
+  <svg hidden aria-hidden="true" style="display:none;width:0;height:0;position:absolute">
+    <defs>
+      <symbol id="icon-oct-frame" viewBox="0 0 32 32">
+        <polygon points="10,2 22,2 30,10 30,22 22,30 10,30 2,22 2,10" fill="rgba(14,12,10,0.92)" stroke="currentColor" stroke-width="2" />
+        <polygon points="11,5 21,5 27,11 27,21 21,27 11,27 5,21 5,11" fill="none" stroke="rgba(240,212,143,0.45)" stroke-width="1" />
+      </symbol>
+      <symbol id="icon-suit-sword" viewBox="0 0 24 24">
+        <path d="M19 3l-2.5 5.5L9 16l-2.5-2.5L14 6z" fill="currentColor" />
+        <path d="M5 14.5l4.5 4.5M3.5 20.5l3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-suit-cup" viewBox="0 0 24 24">
+        <path d="M6 4h12v4a6 6 0 0 1-12 0V4z" fill="currentColor" opacity="0.9" />
+        <path d="M12 14v5M8 20h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-suit-wand" viewBox="0 0 24 24">
+        <path d="M5 20L17 4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M17.5 3.5l1.2 2.5 2.6.6-2 1.8.4 2.6-2.2-1.3-2.3 1.2.6-2.6-1.9-1.9 2.6-.5z" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-suit-coin" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2" />
+        <polygon points="12,6.5 13.7,10.2 17.5,10.5 14.5,13 15.5,16.8 12,14.8 8.5,16.8 9.5,13 6.5,10.5 10.3,10.2" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-suit-none" viewBox="0 0 24 24">
+        <polygon points="12,3 15,9 21,12 15,15 12,21 9,15 3,12 9,9" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-type-attack" viewBox="0 0 20 20">
+        <path d="M15.5 3.5L13 8.5 7.5 14l-2-2L11 6.5z" fill="currentColor" />
+        <path d="M4 13.5l2.5 2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-type-skill" viewBox="0 0 20 20">
+        <path d="M10 2.8l6 2.5v4.3c0 3.7-2.6 6.4-6 7.7-3.4-1.3-6-4-6-7.7V5.3z" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <circle cx="10" cy="9.5" r="2.1" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-type-power" viewBox="0 0 20 20">
+        <polygon points="10,2.5 16.5,10 10,17.5 3.5,10" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <polygon points="10,6.2 12.8,10 10,13.8 7.2,10" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-shield" viewBox="0 0 20 20">
+        <path d="M10 2.2l6.5 2.6v4.6c0 4.2-2.7 7.1-6.5 8.6-3.8-1.5-6.5-4.4-6.5-8.6V4.8z" fill="currentColor" opacity="0.24" stroke="currentColor" stroke-width="1.6" />
+      </symbol>
+      <symbol id="icon-intent-attack" viewBox="0 0 24 24">
+        <path d="M4.5 19.5L14.8 9.2l-1.4-2.8 5.8-2.6-2.6 5.8-2.8-1.4L3.5 18.5z" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-intent-edict" viewBox="0 0 24 24">
+        <path d="M4.5 19.5L14.2 9.8l-1.2-2.4 5.2-2.4-2.4 5.2-2.4-1.2L3.7 18.7z" fill="currentColor" />
+        <circle cx="17.5" cy="17.5" r="3.5" fill="none" stroke="#f2d590" stroke-width="1.7" />
+        <path d="M15 20l5-5" stroke="#f2d590" stroke-width="1.5" />
+      </symbol>
+      <symbol id="icon-relic-hourglass" viewBox="0 0 20 20">
+        <path d="M5.5 3.5h9M5.5 16.5h9M6.5 3.5c0 3.2 3.5 4.7 3.5 6.5s-3.5 3.3-3.5 6.5M13.5 3.5c0 3.2-3.5 4.7-3.5 6.5s3.5 3.3 3.5 6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-relic-quadrant" viewBox="0 0 20 20">
+        <path d="M4.5 15.5V4.5a11 11 0 0 1 11 11z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+        <path d="M4.5 4.5l7.5 11" stroke="currentColor" stroke-width="1.3" />
+      </symbol>
+      <symbol id="icon-relic-prism" viewBox="0 0 20 20">
+        <polygon points="10,2.8 17,15.5 3,15.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+        <path d="M10 2.8v12.7M6.5 9.2h7" stroke="currentColor" stroke-width="1.2" opacity="0.7" />
+      </symbol>
+      <symbol id="icon-rune-spring" viewBox="0 0 20 20">
+        <path d="M10 2.5C10 2.5 5 8.2 5 12a5 5 0 0 0 10 0c0-3.8-5-9.5-5-9.5z" fill="currentColor" opacity="0.28" stroke="currentColor" stroke-width="1.6" />
+        <path d="M7.8 12.2a2.2 2.2 0 0 0 2.2 2.2" fill="none" stroke="#e4fffc" stroke-width="1.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="icon-cardback" viewBox="0 0 40 56">
+        <rect x="4" y="4" width="32" height="48" rx="4" fill="none" stroke="currentColor" stroke-width="1" opacity="0.45" />
+        <circle cx="20" cy="28" r="9.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.75" />
+        <path d="M20 13l2 11 11 4-11 4-2 11-2-11-11-4 11-4z" fill="currentColor" opacity="0.7" />
+      </symbol>
+      <symbol id="icon-wax" viewBox="0 0 20 20">
+        <circle cx="10" cy="10" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4" />
+        <path d="M10 4.5l1.4 4.1L15.5 10l-4.1 1.4L10 15.5l-1.4-4.1L4.5 10l4.1-1.4z" fill="currentColor" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- 黑曜绿石星仪背景（0～XXI 刻度盘 + 同心黄铜星轨） -->
+  <div class="astrolabe-backdrop" aria-hidden="true">
+    <svg class="astrolabe-svg" viewBox="0 0 1600 960" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="astroGlow" cx="50%" cy="46%" r="54%">
+          <stop offset="0%" stop-color="#19302c" stop-opacity="0.42" />
+          <stop offset="52%" stop-color="#0e1716" stop-opacity="0.18" />
+          <stop offset="100%" stop-color="#080b0b" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <rect width="1600" height="960" fill="url(#astroGlow)" />
+      <g transform="translate(800 448)">
+        <!-- 静态外环与十字星纬线 -->
+        <line x1="-680" y1="0" x2="680" y2="0" stroke="rgba(214,178,103,0.08)" stroke-width="1" />
+        <line x1="0" y1="-440" x2="0" y2="440" stroke="rgba(214,178,103,0.08)" stroke-width="1" />
+        <circle r="446" fill="none" stroke="rgba(214,178,103,0.14)" stroke-width="1" />
+        <circle r="434" fill="none" stroke="rgba(214,178,103,0.08)" stroke-width="1" stroke-dasharray="2 10" />
+        <circle r="348" fill="none" stroke="rgba(214,178,103,0.15)" stroke-width="1.2" />
+        <!-- 缓慢旋转的内星盘环 -->
+        <g class="astro-slow-ring">
+          <circle r="276" fill="none" stroke="rgba(214,178,103,0.16)" stroke-width="1" stroke-dasharray="14 8 3 8" />
+          <polygon points="0,-276 239,138 -239,138" fill="none" stroke="rgba(214,178,103,0.06)" stroke-width="1" />
+          <polygon points="0,276 239,-138 -239,-138" fill="none" stroke="rgba(214,178,103,0.06)" stroke-width="1" />
+        </g>
+        <g class="astro-counter-ring">
+          <circle r="196" fill="none" stroke="rgba(99,216,203,0.12)" stroke-width="1" stroke-dasharray="6 14" />
+        </g>
+        <!-- 由 JS 注入的 0～XXI 阿卡纳刻度标记 -->
+        <g id="astrolabe-dial-markers"></g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="app-shell">
+    <!-- 顶部预览控制条 (?clean=1 自动隐藏) -->
+    <nav class="preview-bar" aria-label="方案预览切换与动画演练">
+      <div class="preview-group">
+        <span class="preview-brand">
+          <svg width="15" height="15" aria-hidden="true"><use href="#icon-wax" /></svg>
+          方案 A · 黑曜星仪占卜密室
+        </span>
+        <button type="button" class="pv-btn is-active" data-view-tab="combat">战斗牌桌</button>
+        <button type="button" class="pv-btn" data-view-tab="title">标题主视觉</button>
+        <button type="button" class="pv-btn" data-view-tab="nodes">星图与节点</button>
+      </div>
+      <div class="preview-group">
+        <button type="button" class="pv-btn" data-anim-step="reset">重置</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="deal">1. 发牌</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="aim">2. 瞄准</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="attack">3. 斩击</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="purify">4. 净化</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="ultimate">5. 星魂奥义</button>
+        <button type="button" class="pv-btn anim-btn" data-anim-step="enemy_turn">6. 敌方回合</button>
+      </div>
+    </nav>
+
+    <!-- ==================== 视图 1：战斗牌桌 ==================== -->
+    <main id="view-combat" class="view-panel is-active" aria-label="战斗牌桌">
+      <!-- 顶部细黄铜铭章导轨 -->
+      <header class="top-rail">
+        <div class="relics-row" aria-label="已持有的星盘铭章">
+          <span class="rail-tag">星盘铭章</span>
+          <button type="button" class="relic-pill" data-relic="hourglass">
+            <span class="relic-seal"><svg width="14" height="14" aria-hidden="true"><use href="#icon-relic-hourglass" /></svg></span>
+            <span>星屑沙漏</span>
+          </button>
+          <button type="button" class="relic-pill" data-relic="quadrant">
+            <span class="relic-seal"><svg width="14" height="14" aria-hidden="true"><use href="#icon-relic-quadrant" /></svg></span>
+            <span>铜制四分仪</span>
+          </button>
+          <button type="button" class="relic-pill is-rare" data-relic="prism">
+            <span class="relic-seal"><svg width="14" height="14" aria-hidden="true"><use href="#icon-relic-prism" /></svg></span>
+            <span>碎星棱镜</span>
+          </button>
+        </div>
+
+        <div class="top-right">
+          <div class="run-status" aria-live="polite">
+            <span>第 <b class="hl num">1</b> 幕</span>
+            <span>·</span>
+            <span>第 <b class="hl num">3</b> 层</span>
+            <span>·</span>
+            <span>回合 <b id="hud-turn" class="hl num">1</b></span>
+            <span>·</span>
+            <span>星尘 <b id="hud-stardust" class="hl num">128</b></span>
+          </div>
+          <button type="button" id="btn-open-deck" class="top-btn">
+            <svg width="14" height="14" aria-hidden="true"><use href="#icon-cardback" /></svg>
+            <span>牌组 <span class="num">12</span></span>
+          </button>
+          <button type="button" id="btn-open-codex" class="top-btn">
+            <svg width="14" height="14" aria-hidden="true"><use href="#icon-suit-none" /></svg>
+            <span>星环图鉴</span>
+          </button>
+          <button type="button" id="btn-toggle-log" class="top-btn" popovertarget="log-drawer" aria-expanded="false" aria-controls="log-drawer">
+            <svg width="14" height="14" aria-hidden="true"><use href="#icon-type-skill" /></svg>
+            <span>战局记录</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- 中央开放式牌桌 -->
+      <section class="combat-stage">
+        <!-- 左侧：黄铜星仪神龛 -->
+        <aside class="shrine-col" aria-label="主命与伴星神龛">
+          <div class="main-destiny-arch">
+            <svg class="arch-crest-svg" viewBox="0 0 120 16" aria-hidden="true">
+              <path d="M4 13 Q60 1 116 13" fill="none" stroke="rgba(214,178,103,0.72)" stroke-width="1.3" />
+              <polygon points="60,1 64,6 60,11 56,6" fill="#f2d590" />
+            </svg>
+            <div class="arch-portrait-frame">
+              <img class="arch-portrait-img" src="../assets/chars/deepseek.png" alt="主命星位 小 DeepSeek 立绘" />
+            </div>
+            <div class="destiny-info">
+              <div class="destiny-kicker">主命 · XVII 星星</div>
+              <div class="destiny-name">小 DeepSeek</div>
+              <div class="destiny-suit-tag">
+                <svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-cup" /></svg>
+                <span>圣杯 · 水</span>
+              </div>
+              <div class="destiny-passive">
+                <b>星泉不竭</b>：每回合首次手牌 ≤ 2 张打出圣杯牌时，获 1 能量并抽 1 牌。
+              </div>
+            </div>
+          </div>
+
+          <div class="companions-row">
+            <button type="button" class="comp-medallion suit-sword" data-companion="gemini">
+              <span class="comp-ring">
+                <img class="comp-img" src="../assets/chars/gemini.png" alt="伴星 Gemini 头像" />
+              </span>
+              <span class="comp-name">
+                <svg width="11" height="11" style="color:var(--sword)" aria-hidden="true"><use href="#icon-suit-sword" /></svg>
+                Gemini
+              </span>
+              <span class="comp-sub">成双之影 · 连打2 +4盾</span>
+            </button>
+
+            <button type="button" class="comp-medallion suit-wand" data-companion="claude">
+              <span class="comp-ring">
+                <img class="comp-img" src="../assets/chars/claude.png" alt="伴星 Claude 头像" />
+              </span>
+              <span class="comp-name">
+                <svg width="11" height="11" style="color:var(--wand)" aria-hidden="true"><use href="#icon-suit-wand" /></svg>
+                Claude
+              </span>
+              <span class="comp-sub">合卷守心 · 回合末 +3盾</span>
+            </button>
+          </div>
+
+          <div id="fool-hud" class="fool-hud">
+            <div id="shield-ripple" class="shield-ripple" aria-hidden="true"></div>
+            <div id="shield-absorb-float" class="shield-absorb-float" aria-hidden="true">格挡吸收</div>
+            <div class="fool-hud-top">
+              <span class="fool-title">
+                <svg width="13" height="13" aria-hidden="true"><use href="#icon-suit-none" /></svg>
+                0 · 愚者
+              </span>
+              <span id="player-block-badge" class="shield-badge is-zero">
+                <svg width="12" height="12" aria-hidden="true"><use href="#icon-shield" /></svg>
+                <span>格挡 <span id="player-block-val" class="num">0</span></span>
+              </span>
+            </div>
+            <div class="fool-hp-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="75" aria-label="愚者生命值">
+              <div id="player-hp-fill" class="fool-hp-fill" style="width: 100%"></div>
+              <div class="fool-hp-text num"><span id="player-hp-val">75</span>/75</div>
+            </div>
+            <div id="player-status-pills" class="fool-status-pills">
+              <span class="status-pill">水韵护持</span>
+              <span class="status-pill">顺流待发</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- 中央：开放式天鹅绒桌面与 2 张真实逆位敌人牌 -->
+        <div class="center-stage">
+          <div class="stage-banner-slot">
+            <div id="stage-phase-pill" class="phase-pill">第 1 回合 · 你的回合</div>
+          </div>
+
+          <div class="enemies-arena">
+            <!-- 敌人 1：逆位圣杯二 -->
+            <div id="enemy-1" class="enemy-entity suit-cup" tabindex="0" role="button" aria-label="目标敌人：逆位圣杯二，普通水元素，生命 31/31，意图断弦 7">
+              <div id="intent-1" class="intent-crest">
+                <span class="intent-icon"><svg width="16" height="16" aria-hidden="true"><use href="#icon-intent-attack" /></svg></span>
+                <span id="intent-1-name">断弦</span>
+                <span id="intent-1-val" class="intent-val num">7</span>
+                <span id="intent-1-sub" class="intent-sub" hidden>减半</span>
+              </div>
+
+              <div class="enemy-meta-row">
+                <div class="enemy-title-wrap">
+                  <span class="enemy-name">逆位圣杯二</span>
+                  <span class="enemy-tier-elem">普通 · 水元素</span>
+                </div>
+                <span id="ori-1" class="ori-badge">逆位</span>
+              </div>
+
+              <div class="enemy-card-stage">
+                <div id="enemy-1-flipper" class="enemy-card-flipper">
+                  <div class="enemy-face face-reversed">
+                    <div class="enemy-art-inner">
+                      <img class="enemy-art-img" src="../assets/cards/cup_02.webp" alt="逆位圣杯二 卡牌插画" />
+                      <div class="enemy-rev-veil" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                  <div class="enemy-face face-upright">
+                    <div class="enemy-art-inner">
+                      <img class="enemy-art-img" src="../assets/cards/cup_02.webp" alt="正位圣杯二 已净化插画" />
+                      <div class="enemy-upright-sheen" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                </div>
+                <!-- 斩击/净化冲击/伤害数字注入层 -->
+                <div id="enemy-1-fx" class="enemy-fx-layer" aria-hidden="true"></div>
+              </div>
+
+              <div class="enemy-hp-bar">
+                <div class="enemy-hp-track">
+                  <div id="enemy-1-hp-fill" class="enemy-hp-fill" style="width: 100%"></div>
+                  <div class="enemy-hp-text num"><span id="enemy-1-hp">31</span>/31</div>
+                </div>
+              </div>
+
+              <div class="purify-arc-wrap">
+                <svg class="purify-arc-svg" viewBox="0 0 236 36" aria-hidden="true">
+                  <path d="M 38 28 Q 118 6 198 28" fill="none" stroke="rgba(99,216,203,0.34)" stroke-width="1.6" />
+                </svg>
+                <div id="enemy-1-pips" class="purify-nodes-arc count-2">
+                  <span class="p-gem is-lit" title="已注入圣杯净化 1"><svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-cup" /></svg></span>
+                  <span class="p-gem" title="待注入圣杯净化"><svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-cup" /></svg></span>
+                </div>
+                <div id="enemy-1-purify-label" class="purify-caption num">水 · 1/2 圣杯净化</div>
+              </div>
+            </div>
+
+            <!-- 敌人 2：IV 逆位皇帝 -->
+            <div id="enemy-2" class="enemy-entity suit-wand is-elite" tabindex="0" role="button" aria-label="目标敌人：IV 逆位皇帝，精英火元素，生命 78/78，格挡 8，意图铁律 11 下回合禁宝剑">
+              <div id="intent-2" class="intent-crest">
+                <span class="intent-icon"><svg width="16" height="16" aria-hidden="true"><use href="#icon-intent-edict" /></svg></span>
+                <span>铁律</span>
+                <span class="intent-val num">11</span>
+                <span class="intent-sub">下回合禁宝剑</span>
+              </div>
+
+              <div class="enemy-meta-row">
+                <div class="enemy-title-wrap">
+                  <span class="enemy-name">IV 逆位皇帝</span>
+                  <span class="enemy-tier-elem">精英 · 火元素</span>
+                </div>
+                <span class="ori-badge">逆位</span>
+              </div>
+
+              <div class="enemy-card-stage">
+                <div class="enemy-card-flipper">
+                  <div class="enemy-face face-reversed">
+                    <div class="enemy-art-inner">
+                      <img class="enemy-art-img" src="../assets/cards/legend_emperor.webp" alt="IV 逆位皇帝 卡牌插画" />
+                      <div class="enemy-rev-veil" aria-hidden="true"></div>
+                    </div>
+                  </div>
+                </div>
+                <div id="enemy-2-fx" class="enemy-fx-layer" aria-hidden="true"></div>
+              </div>
+
+              <div class="enemy-hp-bar">
+                <span class="enemy-block-pill num" title="格挡 8">
+                  <svg width="12" height="12" aria-hidden="true"><use href="#icon-shield" /></svg>
+                  8
+                </span>
+                <div class="enemy-hp-track">
+                  <div class="enemy-hp-fill" style="width: 100%"></div>
+                  <div class="enemy-hp-text num">78/78</div>
+                </div>
+              </div>
+
+              <div class="purify-arc-wrap">
+                <svg class="purify-arc-svg" viewBox="0 0 236 36" aria-hidden="true">
+                  <path d="M 28 28 Q 118 4 208 28" fill="none" stroke="rgba(239,160,94,0.34)" stroke-width="1.6" />
+                </svg>
+                <div class="purify-nodes-arc count-3">
+                  <span class="p-gem is-lit"><svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-wand" /></svg></span>
+                  <span class="p-gem is-lit"><svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-wand" /></svg></span>
+                  <span class="p-gem"><svg width="11" height="11" aria-hidden="true"><use href="#icon-suit-wand" /></svg></span>
+                </div>
+                <div class="purify-caption num">火 · 2/3 权杖净化</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧：紧凑悬浮占星符石托盘 -->
+        <aside class="rune-col" aria-label="占星符石托盘">
+          <div class="rune-tray">
+            <div class="rune-tray-head">
+              <span class="rune-tray-title">占星符石</span>
+              <span class="rune-tray-count num">1/3</span>
+            </div>
+            <button type="button" id="rune-slot-0" class="rune-slot" title="点击激活清泉符石">
+              <span class="rune-gem-icon"><svg width="16" height="16" aria-hidden="true"><use href="#icon-rune-spring" /></svg></span>
+              <span>
+                <span class="rune-info-name" style="display:block">清泉符石</span>
+                <span class="rune-info-desc" style="display:block">回复 6 格挡 · 水系 +1</span>
+              </span>
+            </button>
+            <div class="rune-slot is-empty">空符石槽</div>
+            <div class="rune-slot is-empty">空符石槽</div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- 底部：叠层卡背牌堆 + 6 张扇形手牌 + 黄铜能量球与火漆结束回合 -->
+      <footer class="bottom-deck">
+        <div class="piles-dock" aria-label="牌堆状态">
+          <button type="button" id="pile-draw-btn" class="pile-btn" aria-label="抽牌堆 5 张">
+            <span class="pile-stack">
+              <span class="pile-layer l3"></span>
+              <span class="pile-layer l2"></span>
+              <span class="pile-layer l1">
+                <svg width="34" height="48" style="color:var(--brass)" aria-hidden="true"><use href="#icon-cardback" /></svg>
+              </span>
+              <span id="draw-count" class="pile-count-badge num">5</span>
+            </span>
+            <span class="pile-label">抽牌堆</span>
+          </button>
+
+          <button type="button" id="pile-discard-btn" class="pile-btn is-empty" aria-label="弃牌堆 0 张">
+            <span class="pile-stack">
+              <span class="pile-layer l3"></span>
+              <span class="pile-layer l2"></span>
+              <span class="pile-layer l1">
+                <svg width="30" height="42" style="color:rgba(214,178,103,0.42)" aria-hidden="true"><use href="#icon-cardback" /></svg>
+              </span>
+              <span id="discard-count" class="pile-count-badge num">0</span>
+            </span>
+            <span class="pile-label">弃牌堆</span>
+          </button>
+
+          <button type="button" id="pile-exhaust-btn" class="exhaust-pill-btn" aria-label="消耗区 0 张">
+            <b id="exhaust-count" class="num">0</b>
+            <span>消耗</span>
+          </button>
+        </div>
+
+        <div id="hand-fan" class="hand-fan" aria-label="当前手牌 6 张"></div>
+
+        <div class="controls-dock">
+          <div class="energy-chain-row">
+            <div id="chain-bar" class="chain-link-bar" aria-live="polite">
+              <div class="chain-head">
+                <span>连打轨</span>
+                <b id="chain-label">待起手</b>
+              </div>
+              <div class="chain-nodes">
+                <span class="chain-conduit" aria-hidden="true"></span>
+                <span class="chain-node num" title="第 1 张同花色">1</span>
+                <span class="chain-node num" title="第 2 张起 +2">2</span>
+                <span class="chain-node num" title="第 3 张起 +4">3</span>
+                <span class="chain-node num" title="第 4 张起 +6">4</span>
+              </div>
+            </div>
+
+            <div class="energy-orb" aria-label="当前能量 3/3">
+              <svg class="energy-orb-ring" viewBox="0 0 90 90" aria-hidden="true">
+                <circle cx="45" cy="45" r="42" fill="none" stroke="rgba(214,178,103,0.4)" stroke-width="1" stroke-dasharray="4 6" />
+              </svg>
+              <div class="energy-val num"><span id="energy-cur">3</span><small>/3</small></div>
+              <div class="energy-label">能量</div>
+            </div>
+          </div>
+
+          <button type="button" id="btn-end-turn" class="wax-end-btn">
+            <span class="wax-seal-icon"><svg width="15" height="15" aria-hidden="true"><use href="#icon-wax" /></svg></span>
+            <span>结束回合</span>
+          </button>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ==================== 视图 2：标题主视觉 ==================== -->
+    <main id="view-title" class="view-panel title-view" aria-label="标题主视觉">
+      <section class="title-sanctuary">
+        <div class="title-portal-wrap">
+          <svg class="title-portal-ring" viewBox="0 0 420 330" aria-hidden="true">
+            <ellipse cx="210" cy="165" rx="202" ry="152" fill="none" stroke="rgba(214,178,103,0.34)" stroke-width="1" stroke-dasharray="6 8" />
+            <ellipse cx="210" cy="165" rx="190" ry="140" fill="none" stroke="rgba(99,216,203,0.2)" stroke-width="1" />
+          </svg>
+          <div class="title-art-frame">
+            <img src="../assets/arcana/major_00_fool.webp" alt="0 愚者大阿卡纳主视觉插画" />
+            <div class="title-zero-seal">0 · THE FOOL · 星盘起点</div>
+          </div>
+        </div>
+
+        <div class="title-right">
+          <div class="title-eyebrow">
+            <svg width="13" height="13" aria-hidden="true"><use href="#icon-wax" /></svg>
+            <span>黑曜星仪 · 阿卡纳牌桌构筑</span>
+          </div>
+          <h1 class="title-h1">塔罗尖塔 · 愚者之旅</h1>
+          <p class="title-lead">
+            在黄铜星仪与黑曜绿绒桌之上唤醒主命星位，以四元素小阿卡纳串起连打，将逆位敌牌翻转为正位，直至穿过第二十一号「世界」门扉。
+          </p>
+
+          <div class="asc-dial-card">
+            <div class="asc-dial-head">
+              <span class="asc-dial-title">弧形逆位刻度盘 · 进阶等级</span>
+              <span id="asc-badge" class="num" style="font-size:13px;color:var(--brass-bright);font-weight:700">逆位 0 阶</span>
+            </div>
+            <div id="asc-dial-arc" class="asc-dial-arc" role="radiogroup" aria-label="选择逆位进阶等级 0 到 10">
+              <svg class="asc-arc-svg" viewBox="0 0 540 76" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M 22 52 Q 270 6 518 52" fill="none" stroke="rgba(214,178,103,0.38)" stroke-width="1.5" />
+              </svg>
+            </div>
+            <div id="asc-desc-text" class="asc-desc-text">进阶 0 · 标准难度：常规逆位遭遇与双格初始符石槽。</div>
+          </div>
+
+          <div class="title-cta-row">
+            <button type="button" id="btn-title-start" class="btn-brass-cta">
+              <svg width="16" height="16" aria-hidden="true"><use href="#icon-suit-none" /></svg>
+              <span>开始新的旅程</span>
+            </button>
+            <button type="button" id="btn-title-codex" class="btn-ghost-cta">
+              <svg width="15" height="15" aria-hidden="true"><use href="#icon-cardback" /></svg>
+              <span>星环图鉴</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== 视图 3：星图与节点 ==================== -->
+    <main id="view-nodes" class="view-panel nodes-view" aria-label="第 1 幕星图与节点">
+      <section class="nodes-layout">
+        <div class="starchart-panel">
+          <div class="starchart-head">
+            <span class="starchart-title">第 1 幕 · 黑曜星图路径</span>
+            <span class="num" style="font-size:12px;color:var(--cup)">当前：第 3 层</span>
+          </div>
+          <div class="starchart-canvas">
+            <svg class="starchart-svg" viewBox="0 0 456 640" aria-hidden="true">
+              <line x1="228" y1="585" x2="228" y2="492" stroke="#d6b267" stroke-width="2" />
+              <line x1="228" y1="492" x2="144" y2="395" stroke="rgba(214,178,103,0.34)" stroke-width="1.6" stroke-dasharray="5 5" />
+              <line x1="228" y1="492" x2="312" y2="395" stroke="#63d8cb" stroke-width="2" />
+              <line x1="144" y1="395" x2="132" y2="292" stroke="rgba(214,178,103,0.34)" stroke-width="1.6" stroke-dasharray="5 5" />
+              <line x1="312" y1="395" x2="132" y2="292" stroke="rgba(99,216,203,0.65)" stroke-width="1.8" stroke-dasharray="4 4" />
+              <line x1="312" y1="395" x2="324" y2="292" stroke="rgba(99,216,203,0.65)" stroke-width="1.8" stroke-dasharray="4 4" />
+              <line x1="132" y1="292" x2="228" y2="194" stroke="rgba(214,178,103,0.38)" stroke-width="1.6" stroke-dasharray="5 5" />
+              <line x1="324" y1="292" x2="228" y2="194" stroke="rgba(214,178,103,0.38)" stroke-width="1.6" stroke-dasharray="5 5" />
+              <line x1="228" y1="194" x2="228" y2="114" stroke="rgba(214,178,103,0.38)" stroke-width="1.6" stroke-dasharray="5 5" />
+              <line x1="228" y1="114" x2="228" y2="44" stroke="rgba(239,156,140,0.45)" stroke-width="1.6" stroke-dasharray="5 5" />
+            </svg>
+            <button type="button" class="map-node-btn is-visited" style="left:50%;top:91%" data-node-focus="0">1 层 · 初遇战斗</button>
+            <button type="button" class="map-node-btn is-visited" style="left:50%;top:77%" data-node-focus="0">2 层 · XIV 节制删牌</button>
+            <button type="button" class="map-node-btn" style="left:31%;top:62%" data-node-focus="0">3 层 · 普通敌阵</button>
+            <button type="button" class="map-node-btn is-current" style="left:68%;top:62%" data-node-focus="0">3 层 · 当前战局</button>
+            <button type="button" class="map-node-btn is-selected" style="left:29%;top:46%" data-node-focus="0">4 层 · IX 隐士篝火</button>
+            <button type="button" class="map-node-btn" style="left:71%;top:46%" data-node-focus="2">4 层 · II 女祭司帷幕</button>
+            <button type="button" class="map-node-btn" style="left:50%;top:30%" data-node-focus="1">5 层 · III 皇后商店</button>
+            <button type="button" class="map-node-btn" style="left:50%;top:18%" data-node-focus="1">6 层 · IV 精英皇帝</button>
+            <button type="button" class="map-node-btn is-boss" style="left:50%;top:7%" data-node-focus="2">7 层 · XIII 逆位死神</button>
+          </div>
+        </div>
+
+        <div class="nodes-preview-col">
+          <div class="nodes-col-head">
+            <h2>前方星图节点档卷</h2>
+            <span>三大关键阿卡纳节点预览</span>
+          </div>
+
+          <div class="node-cards-grid">
+            <article class="arcana-node-card is-highlighted" data-dossier="0">
+              <div class="node-card-art">
+                <img src="../assets/arcana/major_09_hermit.webp" alt="IX 隐士 篝火节点插画" />
+              </div>
+              <div class="node-card-kicker">第 4 层左侧 · 休整或锻牌</div>
+              <div class="node-card-title">IX 隐士 · 篝火</div>
+              <p class="node-card-desc">在风雪孤灯旁驻足：选择「小憩」回复 30% 最大生命，或以「冥想」免费将牌组中任意 1 张牌升阶为（+）。</p>
+              <div class="node-card-action">
+                <span>正位倾向 · 稳态续行</span>
+                <span>可选节点</span>
+              </div>
+            </article>
+
+            <article class="arcana-node-card" data-dossier="1">
+              <div class="node-card-art">
+                <img src="../assets/arcana/major_03_empress.webp" alt="III 皇后 商店节点插画" />
+              </div>
+              <div class="node-card-kicker">第 5 层汇合 · 星尘贸易</div>
+              <div class="node-card-title">III 皇后 · 商店</div>
+              <p class="node-card-desc">消耗星尘购入公共小阿卡纳、补充占星符石、收容星盘铭章，亦可花费 75 星尘删去 1 张冗余牌精简连打牌库。</p>
+              <div class="node-card-action">
+                <span>当前星尘 128</span>
+                <span>汇合节点</span>
+              </div>
+            </article>
+
+            <article class="arcana-node-card" data-dossier="2">
+              <div class="node-card-art">
+                <img src="../assets/arcana/major_02_priestess.webp" alt="II 女祭司 命运帷幕插画" />
+              </div>
+              <div class="node-card-kicker">第 4 层右侧 · 未知事件</div>
+              <div class="node-card-title">II 女祭司 · 命运帷幕</div>
+              <p class="node-card-desc">掀开石榴纹帷幕抽取盲牌：依牌面正逆位触发静谧赐福、代价契约、精英伏击或上古秘宝。</p>
+              <div class="node-card-action">
+                <span>石榴帷幕 · 神秘事件</span>
+                <span>高变数节点</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- SVG 全局瞄准线 -->
+  <svg id="aim-overlay" class="aim-overlay" aria-hidden="true"></svg>
+
+  <!-- 星魂奥义 Cut-in 横幅 -->
+  <div id="cutin-layer" class="cutin-layer" aria-hidden="true">
+    <div class="cutin-scrim"></div>
+    <div id="cutin-ribbon" class="cutin-ribbon">
+      <svg class="cutin-motes" viewBox="0 0 1140 196" preserveAspectRatio="none">
+        <g fill="none" stroke="rgba(214,178,103,0.22)" stroke-width="1">
+          <circle cx="980" cy="98" r="142" />
+          <circle cx="980" cy="98" r="98" stroke-dasharray="6 8" />
+          <circle cx="980" cy="98" r="56" stroke="rgba(99,216,203,0.26)" />
+        </g>
+        <circle cx="420" cy="42" r="2.2" fill="#f2d590" />
+        <circle cx="560" cy="148" r="2.6" fill="#63d8cb" />
+        <circle cx="710" cy="36" r="1.8" fill="#ffffff" />
+        <circle cx="880" cy="134" r="2.4" fill="#f2d590" />
+        <path d="M970 38 l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#9cf3e8" opacity="0.82" />
+        <path d="M1040 108 l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#f2d590" opacity="0.72" />
+      </svg>
+      <div class="cutin-portrait-box">
+        <img src="../assets/chars/deepseek.png" alt="小 DeepSeek 星魂奥义头像" />
+      </div>
+      <div class="cutin-copy">
+        <div class="cutin-eyebrow">星魂共鸣</div>
+        <div class="cutin-title">XVII 星星 · 希望满溢</div>
+        <div class="cutin-sub">星海微光注入牌桌：每当你打出牌后手牌 ≤ 3 张，对随机敌人造成 3 点伤害并获得 3 点格挡（每回合限 4 次）。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 战局记录右侧可折叠抽屉（默认收起） -->
+  <aside id="log-drawer" class="discrete-drawer" popover="auto" aria-label="战局记录">
+    <div class="drawer-head">
+      <span class="drawer-title">战局记录</span>
+      <button type="button" class="pv-btn" popovertarget="log-drawer" popovertargetaction="hide">收起</button>
+    </div>
+    <div id="log-list" class="drawer-list"></div>
+  </aside>
+
+  <!-- SVG 边框悬浮提示卡（遗物 + 伴星） -->
+  <div id="svg-tooltip" class="svg-tooltip" popover="manual" role="tooltip">
+    <svg class="tip-svg-corners" viewBox="0 0 268 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M2 14 V2 H14 M254 2 H266 V14 M2 86 V98 H14 M254 98 H266 V86" fill="none" stroke="rgba(242,213,144,0.72)" stroke-width="1.6" />
+    </svg>
+    <div class="tip-head">
+      <span id="tip-title" class="tip-title"></span>
+      <span id="tip-tag" class="tip-tag"></span>
+    </div>
+    <div id="tip-body" class="tip-body"></div>
+  </div>
+
+  <!-- 牌组与星环图鉴弹窗 -->
+  <dialog id="info-modal" class="discrete-modal" aria-labelledby="info-modal-title">
+    <div class="modal-head">
+      <h2 id="info-modal-title" class="modal-title">当前牌组（12 张）</h2>
+      <button type="button" id="btn-close-modal" class="pv-btn">关闭</button>
+    </div>
+    <div id="info-modal-body" class="modal-body"></div>
+  </dialog>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const REDUCED_MOTION = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      const SUIT_LABEL = {
+        sword: '风',
+        cup: '水',
+        wand: '火',
+        coin: '土',
+        none: ''
+      };
+
+      const SUIT_NAME = {
+        sword: '宝剑',
+        cup: '圣杯',
+        wand: '权杖',
+        coin: '星币',
+        none: '无花色'
+      };
+
+      const TYPE_LABEL = {
+        attack: '攻击',
+        skill: '技能',
+        power: '能力'
+      };
+
+      const RARITY_LABEL = {
+        common: '普通',
+        rare: '稀有',
+        legend: '传说',
+        basic: '基础'
+      };
+
+      const KW_RE = /(契约|格挡|净化|回流|消耗|蓄势)/g;
+
+      const HAND_CARDS = [
+        {
+          id: 'sword_03',
+          name: '宝剑三·裂风',
+          roman: 'III',
+          cost: 1,
+          type: 'attack',
+          suit: 'sword',
+          rarity: 'common',
+          holo: false,
+          art: '../assets/cards/sword_03.webp',
+          text: '造成 4 点伤害 2 次。'
+        },
+        {
+          id: 'cup_06',
+          name: '圣杯六·旧泉回甘',
+          roman: 'VI',
+          cost: 0,
+          type: 'skill',
+          suit: 'cup',
+          rarity: 'common',
+          holo: false,
+          art: '../assets/cards/cup_06.webp',
+          text: '回复 2 点生命。若本回合已完成净化，再回复 3 点。回流。消耗。'
+        },
+        {
+          id: 'deepseek_c08',
+          name: '希望满溢',
+          roman: 'XVII',
+          cost: 2,
+          type: 'power',
+          suit: 'cup',
+          rarity: 'rare',
+          holo: true,
+          art: '../assets/cards/deepseek_c08.webp',
+          text: '每当你打出牌后手牌不超过 3 张，对随机敌人造成 3 点伤害并获得 3 点格挡（每回合限 4 次）。'
+        },
+        {
+          id: 'wand_06',
+          name: '权杖六·凯旋',
+          roman: 'VI',
+          cost: 1,
+          type: 'attack',
+          suit: 'wand',
+          rarity: 'common',
+          holo: false,
+          art: '../assets/cards/wand_06.webp',
+          text: '造成 6 点伤害。蓄势。'
+        },
+        {
+          id: 'coin_08',
+          name: '星币八·赎时典契',
+          roman: 'VIII',
+          cost: 0,
+          type: 'skill',
+          suit: 'coin',
+          rarity: 'common',
+          holo: false,
+          art: '../assets/cards/coin_08.webp',
+          text: '契约 3。获得 1 点能量，抽 1 张牌。消耗。'
+        },
+        {
+          id: 'legend_chariot',
+          name: '战车·正位',
+          roman: 'VII',
+          cost: 2,
+          type: 'attack',
+          suit: 'none',
+          rarity: 'legend',
+          holo: true,
+          art: '../assets/cards/legend_chariot.webp',
+          text: '造成 12 点伤害 2 次。抽 2 张牌。消耗。'
+        }
+      ];
+
+      const EXTRA_DECK_CARDS = [
+        { id: 'deepseek_c01', name: '鲸尾拍水', roman: 'XVII', cost: 1, type: 'attack', suit: 'cup', rarity: 'basic', holo: false, art: '../assets/cards/deepseek_c01.webp', text: '回流。造成 6 点伤害。' },
+        { id: 'deepseek_c02', name: '掌心水滴', roman: 'XVII', cost: 0, type: 'skill', suit: 'cup', rarity: 'basic', holo: false, art: '../assets/cards/deepseek_c02.webp', text: '回流。获得 3 点格挡。' },
+        { id: 'cup_01', name: '圣杯王牌', roman: 'ACE', cost: 1, type: 'skill', suit: 'cup', rarity: 'common', holo: false, art: '../assets/cards/cup_01.webp', text: '回流。获得 4 点格挡，抽 1 张牌。' },
+        { id: 'basic_cup_guard', name: '圣杯守护', roman: 'BASIC', cost: 1, type: 'skill', suit: 'cup', rarity: 'basic', holo: false, art: '../assets/cards/basic_cup_guard.webp', text: '获得 5 点格挡。' },
+        { id: 'basic_sword_strike', name: '宝剑斩击', roman: 'BASIC', cost: 1, type: 'attack', suit: 'sword', rarity: 'basic', holo: false, art: '../assets/cards/basic_sword_strike.webp', text: '造成 6 点伤害。' },
+        { id: 'basic_wand_strike', name: '权杖击', roman: 'BASIC', cost: 1, type: 'attack', suit: 'wand', rarity: 'basic', holo: false, art: '../assets/cards/basic_wand_strike.webp', text: '造成 6 点伤害。' }
+      ];
+
+      const RELIC_INFO = {
+        hourglass: {
+          title: '星屑沙漏',
+          tag: '普通铭章',
+          body: '每场战斗第 1 回合开始时，检视抽牌堆顶 1 张牌，并获得 1 点星尘护持。'
+        },
+        quadrant: {
+          title: '铜制四分仪',
+          tag: '罕见铭章',
+          body: '每回合首次触发花色「连打 ≥ 2」时，额外获得 3 点格挡。'
+        },
+        prism: {
+          title: '碎星棱镜',
+          tag: '稀有铭章',
+          body: '每场战斗首次完成「净化」后，本回合打出的下一张牌触发 2 次。'
+        }
+      };
+
+      const COMPANION_INFO = {
+        gemini: {
+          title: 'Gemini · VI 恋人',
+          tag: '宝剑 · 风伴星',
+          body: '成双之影：每回合首次连打达到第 2 张时，获得 4 点格挡。（宝剑敌人净化需求 -1）'
+        },
+        claude: {
+          title: 'Claude · VIII 力量',
+          tag: '权杖 · 火伴星',
+          body: '合卷守心：每回合结束时，获得 3 点格挡。（权杖敌人净化需求 -1）'
+        }
+      };
+
+      const ASC_DESC = [
+        '进阶 0 · 标准难度：常规逆位遭遇与双格初始符石槽。',
+        '进阶 1 · 星象扰动：每幕星图额外出现 1 个精英节点。',
+        '进阶 2 · 逆流滋长：普通逆位敌人初始生命 +10%。',
+        '进阶 3 · 铁腕压境：精英敌人生命与攻击伤害 +10%。',
+        '进阶 4 · 终末重压：关底大阿卡纳 Boss 攻击伤害 +10%。',
+        '进阶 5 · 微火寒夜：IX 隐士篝火休息回复 30% → 25%。',
+        '进阶 6 · 脆弱星躯：愚者初始生命上限 75 → 70。',
+        '进阶 7 · 深层晦暗：普通敌人净化所需同花色牌 2 → 3。',
+        '进阶 8 · 迷惘潜入：起始牌组额外加入 1 张「迷惘」。',
+        '进阶 9 · 惜售奇货：III 皇后商店价格 +15%，换幕回复减半。',
+        '进阶 10 · 终局轮回：每幕关底 Boss 额外拥有 1 个逆位阶段。'
+      ];
+
+      const ARCANA_RING = [
+        { roman: '0', name: '愚者', note: '玩家化身 · 星盘起点', hl: true },
+        { roman: 'I', name: '魔术师', note: 'ChatGPT · 权杖火' },
+        { roman: 'II', name: '女祭司', note: '？事件 · 命运帷幕' },
+        { roman: 'III', name: '皇后', note: '商店 · 星尘丰饶' },
+        { roman: 'IV', name: '皇帝', note: '精英 · 独断禁令' },
+        { roman: 'V', name: '教皇', note: '星坛 · 兑换角色牌' },
+        { roman: 'VI', name: '恋人', note: 'Gemini · 宝剑风', hl: true },
+        { roman: 'VII', name: '战车', note: '精英 · 失控狂奔' },
+        { roman: 'VIII', name: '力量', note: 'Claude · 权杖火', hl: true },
+        { roman: 'IX', name: '隐士', note: '篝火 · 休息与冥想' },
+        { roman: 'X', name: '命运之轮', note: 'Qwen · 星币土' },
+        { roman: 'XI', name: '正义', note: 'GLM · 宝剑风' },
+        { roman: 'XII', name: '倒吊人', note: '献祭 · 以血换宝' },
+        { roman: 'XIII', name: '死神', note: '第 1 幕 Boss' },
+        { roman: 'XIV', name: '节制', note: '删改 · 删牌换花色' },
+        { roman: 'XV', name: '恶魔', note: 'Grok · 星币土' },
+        { roman: 'XVI', name: '高塔', note: '第 2 幕 Boss' },
+        { roman: 'XVII', name: '星星', note: '小 DeepSeek · 圣杯水', hl: true },
+        { roman: 'XVIII', name: '月亮', note: 'Kimi · 圣杯水' },
+        { roman: 'XIX', name: '太阳', note: '宝箱 · 铭章星尘' },
+        { roman: 'XX', name: '审判', note: '升级 · 免费双升' },
+        { roman: 'XXI', name: '世界', note: '最终 Boss · 双阶段' }
+      ];
+
+      // 战斗状态
+      const state = {
+        view: 'combat',
+        turn: 1,
+        energy: 3,
+        maxEnergy: 3,
+        playerHp: 75,
+        playerMaxHp: 75,
+        playerBlock: 0,
+        chainSuit: null,
+        chainCount: 0,
+        drawCount: 5,
+        discardCount: 0,
+        exhaustCount: 0,
+        enemy1Hp: 31,
+        enemy1MaxHp: 31,
+        enemy1Purify: 1,
+        enemy1Purified: false,
+        powerBuff: false,
+        runeUsed: false,
+        hoveredIdx: -1,
+        focusedIdx: -1,
+        aimingIdx: -1,
+        selectedIdx: -1,
+        logs: [
+          '第 1 回合开始 · 主命「小 DeepSeek」唤醒星泉。',
+          '「逆位圣杯二」已有 1/2 圣杯净化进度，准备断弦攻击 (7)。',
+          '「IV 逆位皇帝」披挂 8 点格挡，蓄备铁律禁令。'
+        ],
+        activeWaapi: [],
+        activeTimers: []
+      };
+
+      // DOM 引用
+      const handFanEl = document.getElementById('hand-fan');
+      const aimOverlay = document.getElementById('aim-overlay');
+      const cutinLayer = document.getElementById('cutin-layer');
+      const cutinRibbon = document.getElementById('cutin-ribbon');
+      const tooltipEl = document.getElementById('svg-tooltip');
+      const infoModal = document.getElementById('info-modal');
+      const logDrawer = document.getElementById('log-drawer');
+      const toggleLogBtn = document.getElementById('btn-toggle-log');
+
+      // 渲染 0～XXI 星盘外圈罗马数字刻度
+      function buildDialMarkers() {
+        const g = document.getElementById('astrolabe-dial-markers');
+        if (!g) return;
+        const romans = ['0','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'];
+        const ns = 'http://www.w3.org/2000/svg';
+        romans.forEach((r, idx) => {
+          const deg = -90 + (idx * 360) / romans.length;
+          const rad = (deg * Math.PI) / 180;
+          const x1 = Math.cos(rad) * 432;
+          const y1 = Math.sin(rad) * 432;
+          const x2 = Math.cos(rad) * 444;
+          const y2 = Math.sin(rad) * 444;
+          const tx = Math.cos(rad) * 462;
+          const ty = Math.sin(rad) * 462;
+
+          const tick = document.createElementNS(ns, 'line');
+          tick.setAttribute('x1', x1.toFixed(1));
+          tick.setAttribute('y1', y1.toFixed(1));
+          tick.setAttribute('x2', x2.toFixed(1));
+          tick.setAttribute('y2', y2.toFixed(1));
+          tick.setAttribute('stroke', r === 'XVII' ? 'rgba(99,216,203,0.7)' : 'rgba(214,178,103,0.28)');
+          tick.setAttribute('stroke-width', r === 'XVII' ? '1.8' : '1');
+          g.appendChild(tick);
+
+          const label = document.createElementNS(ns, 'text');
+          label.setAttribute('x', tx.toFixed(1));
+          label.setAttribute('y', (ty + 4).toFixed(1));
+          label.setAttribute('text-anchor', 'middle');
+          label.setAttribute('font-family', 'Georgia, serif');
+          label.setAttribute('font-size', r === 'XVII' || r === '0' ? '12' : '10');
+          label.setAttribute('fill', r === 'XVII' ? 'rgba(99,216,203,0.68)' : 'rgba(214,178,103,0.28)');
+          label.textContent = r;
+          g.appendChild(label);
+        });
+      }
+
+      // 构建单张标准塔罗卡面 DOM（仅 holo:true 卡挂载全息图层与 3D 指针倾斜）
+      function createCardElement(card, small = false) {
+        const el = document.createElement('div');
+        el.className = `card rar-${card.rarity} suit-${card.suit} type-${card.type}${card.holo ? ' is-special-holo' : ''}${small ? ' small' : ''}`;
+        el.dataset.cardId = card.id;
+
+        const surface = document.createElement('div');
+        surface.className = 'card-surface';
+        if (card.holo) {
+          const edge = document.createElement('div');
+          edge.className = 'holo-gold-edge';
+          edge.setAttribute('aria-hidden', 'true');
+          surface.appendChild(edge);
+        }
+        el.appendChild(surface);
+
+        // Top Bar
+        const top = document.createElement('div');
+        top.className = 's1-top';
+        top.innerHTML = `
+          <div class="cost-oct"><svg class="oct-svg" aria-hidden="true"><use href="#icon-oct-frame" /></svg><span class="cost-num num">${card.cost}</span></div>
+          <span class="s1-zenith">${card.roman}</span>
+          <span class="s2-suit-pill"><svg class="icon-suit" aria-hidden="true"><use href="#icon-suit-${card.suit}" /></svg>${SUIT_LABEL[card.suit] ? `<span class="s2-suit-elem">${SUIT_LABEL[card.suit]}</span>` : ''}</span>
+        `;
+        el.appendChild(top);
+
+        // Name Bar
+        const nameBar = document.createElement('div');
+        nameBar.className = 's2-name-bar';
+        nameBar.innerHTML = `<span class="s2-name">${card.name}</span>`;
+        el.appendChild(nameBar);
+
+        // 4:3 Art Window
+        const artFrame = document.createElement('div');
+        artFrame.className = 's2-art-frame';
+        const img = document.createElement('img');
+        img.className = 's2-art';
+        img.src = card.art;
+        img.alt = `${card.name} 卡面插画`;
+        img.draggable = false;
+        artFrame.appendChild(img);
+
+        if (card.holo) {
+          const foil = document.createElement('div');
+          foil.className = 'holo-foil';
+          foil.setAttribute('aria-hidden', 'true');
+          const sheen = document.createElement('div');
+          sheen.className = 'holo-sheen';
+          sheen.setAttribute('aria-hidden', 'true');
+          artFrame.appendChild(foil);
+          artFrame.appendChild(sheen);
+        }
+
+        const vig = document.createElement('div');
+        vig.className = 's2-art-vignette';
+        vig.setAttribute('aria-hidden', 'true');
+        artFrame.appendChild(vig);
+        el.appendChild(artFrame);
+
+        // Straddling Type Bar
+        const typeBar = document.createElement('div');
+        typeBar.className = 's2-type-bar';
+        typeBar.innerHTML = `
+          <span class="s2-type-wing"><span class="s2-type-line"></span><span class="s2-rar-gem"></span></span>
+          <span class="s2-type-pill"><svg class="icon-type" aria-hidden="true"><use href="#icon-type-${card.type}" /></svg><span>${TYPE_LABEL[card.type]}</span></span>
+          <span class="s2-type-wing"><span class="s2-rar-gem"></span><span class="s2-type-line"></span></span>
+        `;
+        el.appendChild(typeBar);
+
+        // Effect Desc Box
+        const descBox = document.createElement('div');
+        descBox.className = 's2-desc-box';
+        const desc = document.createElement('div');
+        desc.className = 's2-desc';
+        desc.innerHTML = card.text.replace(KW_RE, '<span class="kw-gold">$1</span>');
+        descBox.appendChild(desc);
+        el.appendChild(descBox);
+
+        if (card.holo) {
+          bindHoloTilt(el);
+        }
+        return el;
+      }
+
+      // 局部全息 3D 指针追踪（仅绑定在 deepseek_c08 与 legend_chariot）
+      function bindHoloTilt(cardEl) {
+        let rafId = null;
+        let lx = 0.5;
+        let ly = 0.5;
+        const apply = () => {
+          rafId = null;
+          const reduced = REDUCED_MOTION();
+          const nx = Math.max(-1, Math.min(1, (lx - 0.5) * 2));
+          const ny = Math.max(-1, Math.min(1, (ly - 0.5) * 2));
+          const rx = reduced ? 0 : -ny * 10.5;
+          const ry = reduced ? 0 : nx * 12.5;
+          const hyp = Math.min(1, Math.hypot(nx, ny));
+          cardEl.style.setProperty('--rx', `${rx.toFixed(2)}deg`);
+          cardEl.style.setProperty('--ry', `${ry.toFixed(2)}deg`);
+          cardEl.style.setProperty('--mx', `${(lx * 100).toFixed(1)}%`);
+          cardEl.style.setProperty('--my', `${(ly * 100).toFixed(1)}%`);
+          cardEl.style.setProperty('--foil-x', `${(50 + nx * 36).toFixed(1)}%`);
+          cardEl.style.setProperty('--foil-y', `${(50 + ny * 36).toFixed(1)}%`);
+          cardEl.style.setProperty('--holo-angle', `${(122 + nx * 42 - ny * 26).toFixed(1)}deg`);
+          cardEl.style.setProperty('--sheen-pos', `${(50 + (nx * 0.65 + ny * 0.35) * 44).toFixed(1)}%`);
+          cardEl.style.setProperty('--hyp', hyp.toFixed(3));
+        };
+        cardEl.addEventListener('pointermove', (e) => {
+          const r = cardEl.getBoundingClientRect();
+          if (!r.width || !r.height) return;
+          lx = (e.clientX - r.left) / r.width;
+          ly = (e.clientY - r.top) / r.height;
+          cardEl.classList.add('is-tilting');
+          if (rafId == null) rafId = requestAnimationFrame(apply);
+        });
+        const clear = () => {
+          if (rafId != null) { cancelAnimationFrame(rafId); rafId = null; }
+          cardEl.classList.remove('is-tilting');
+          ['--rx','--ry','--mx','--my','--foil-x','--foil-y','--holo-angle','--sheen-pos','--hyp'].forEach((k) => cardEl.style.removeProperty(k));
+        };
+        cardEl.addEventListener('pointerleave', clear);
+        cardEl.addEventListener('pointercancel', clear);
+      }
+
+      // 构建扇形手牌并绑定无闪烁推挤 + 真实拖拽瞄准 / 点击打出
+      const slotEls = [];
+      function buildHand() {
+        handFanEl.innerHTML = '';
+        slotEls.length = 0;
+        const mid = (HAND_CARDS.length - 1) / 2;
+
+        HAND_CARDS.forEach((card, idx) => {
+          const slot = document.createElement('div');
+          slot.className = 'hand-slot';
+          slot.tabIndex = 0;
+          slot.setAttribute('role', 'button');
+          slot.setAttribute('aria-label', `${card.name}，${card.cost}费，${RARITY_LABEL[card.rarity]}${TYPE_LABEL[card.type]}，${card.text}`);
+          slot.style.setProperty('--slot-i', String(idx));
+
+          const off = idx - mid;
+          const rot = off * 3.0;
+          const fanY = off * off * 2.0 - 20.0;
+
+          const cardEl = createCardElement(card, false);
+          cardEl.style.setProperty('--fan-rot', `${rot.toFixed(2)}deg`);
+          cardEl.style.setProperty('--fan-y', `${fanY.toFixed(2)}px`);
+          cardEl.style.setProperty('--push-x', '0px');
+          slot.appendChild(cardEl);
+
+          slot.addEventListener('pointerenter', () => {
+            if (state.aimingIdx !== -1) return;
+            state.hoveredIdx = idx;
+            updateHandSpread();
+          });
+          slot.addEventListener('pointerleave', () => {
+            if (state.hoveredIdx === idx) {
+              state.hoveredIdx = -1;
+              updateHandSpread();
+            }
+          });
+          slot.addEventListener('focusin', () => {
+            state.focusedIdx = idx;
+            updateHandSpread();
+          });
+          slot.addEventListener('focusout', () => {
+            if (state.focusedIdx === idx) {
+              state.focusedIdx = -1;
+              updateHandSpread();
+            }
+          });
+
+          bindCardDragAndClick(slot, cardEl, card, idx);
+          handFanEl.appendChild(slot);
+          slotEls.push(slot);
+        });
+      }
+
+      function updateHandSpread() {
+        const active = state.aimingIdx !== -1
+          ? state.aimingIdx
+          : state.selectedIdx !== -1
+            ? state.selectedIdx
+            : state.hoveredIdx !== -1
+              ? state.hoveredIdx
+              : state.focusedIdx;
+
+        slotEls.forEach((slot, i) => {
+          const cardEl = slot.firstElementChild;
+          slot.classList.toggle('is-raised', i === active);
+          slot.classList.toggle('is-aiming', i === state.aimingIdx || i === state.selectedIdx);
+          if (active === -1) {
+            cardEl.style.setProperty('--push-x', '0px');
+          } else if (i < active) {
+            const dist = active - i;
+            cardEl.style.setProperty('--push-x', dist === 1 ? '-24px' : '-12px');
+          } else if (i > active) {
+            const dist = i - active;
+            cardEl.style.setProperty('--push-x', dist === 1 ? '24px' : '12px');
+          } else {
+            cardEl.style.setProperty('--push-x', '0px');
+          }
+        });
+      }
+
+      // 真实拖拽瞄准 + 点击打出
+      function bindCardDragAndClick(slot, cardEl, card, idx) {
+        let dragging = false;
+        let startX = 0;
+        let startY = 0;
+        let moved = false;
+
+        slot.addEventListener('pointerdown', (e) => {
+          if (e.button !== 0 || slot.classList.contains('is-played')) return;
+          dragging = true;
+          moved = false;
+          startX = e.clientX;
+          startY = e.clientY;
+          slot.setPointerCapture(e.pointerId);
+        });
+
+        slot.addEventListener('pointermove', (e) => {
+          if (!dragging) return;
+          const dy = e.clientY - startY;
+          const dx = e.clientX - startX;
+          if (!moved && Math.hypot(dx, dy) > 10) {
+            moved = true;
+          }
+          if (moved && dy < -52) {
+            state.aimingIdx = idx;
+            updateHandSpread();
+            const hoveredEnemy = getEnemyAtPoint(e.clientX, e.clientY);
+            highlightTargetEnemy(hoveredEnemy ? hoveredEnemy.id : null);
+            const origin = cardEl.getBoundingClientRect();
+            const sx = origin.left + origin.width / 2;
+            const sy = origin.top + 14;
+            let tx = e.clientX;
+            let ty = e.clientY;
+            if (hoveredEnemy) {
+              const er = hoveredEnemy.querySelector('.enemy-card-stage').getBoundingClientRect();
+              tx = er.left + er.width / 2;
+              ty = er.top + er.height / 2;
+            }
+            drawAimArrow(sx, sy, tx, ty, Boolean(hoveredEnemy));
+          } else if (moved) {
+            state.aimingIdx = -1;
+            clearAimArrow();
+            highlightTargetEnemy(null);
+          }
+        });
+
+        const finishPointer = (e) => {
+          if (!dragging) return;
+          dragging = false;
+          try { slot.releasePointerCapture(e.pointerId); } catch (_) {}
+
+          if (state.aimingIdx === idx) {
+            const targetEnemy = getEnemyAtPoint(e.clientX, e.clientY);
+            state.aimingIdx = -1;
+            clearAimArrow();
+            highlightTargetEnemy(null);
+            updateHandSpread();
+            if (targetEnemy) {
+              triggerCardPlay(card, idx, targetEnemy.id);
+              return;
+            }
+          } else if (!moved) {
+            // 单击交互
+            if (card.type === 'attack') {
+              if (state.selectedIdx === idx) {
+                state.selectedIdx = -1;
+                clearAimArrow();
+                highlightTargetEnemy(null);
+              } else {
+                state.selectedIdx = idx;
+                const r = cardEl.getBoundingClientRect();
+                const e1 = document.getElementById('enemy-1').querySelector('.enemy-card-stage').getBoundingClientRect();
+                drawAimArrow(r.left + r.width / 2, r.top + 12, e1.left + e1.width / 2, e1.top + e1.height / 2, true);
+                highlightTargetEnemy('enemy-1');
+              }
+              updateHandSpread();
+              updatePhasePill();
+            } else {
+              triggerCardPlay(card, idx, 'enemy-1');
+            }
+          }
+        };
+
+        slot.addEventListener('pointerup', finishPointer);
+        slot.addEventListener('pointercancel', finishPointer);
+        slot.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerCardPlay(card, idx, 'enemy-1');
+          }
+        });
+      }
+
+      function getEnemyAtPoint(x, y) {
+        const e1 = document.getElementById('enemy-1');
+        const e2 = document.getElementById('enemy-2');
+        for (const el of [e1, e2]) {
+          const r = el.getBoundingClientRect();
+          if (x >= r.left - 18 && x <= r.right + 18 && y >= r.top - 18 && y <= r.bottom + 18) {
+            return el;
+          }
+        }
+        return null;
+      }
+
+      function highlightTargetEnemy(id) {
+        document.getElementById('enemy-1').classList.toggle('is-targeted', id === 'enemy-1');
+        document.getElementById('enemy-2').classList.toggle('is-targeted', id === 'enemy-2');
+      }
+
+      // 点击敌人完成单选攻击
+      ['enemy-1', 'enemy-2'].forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener('click', () => {
+          if (state.selectedIdx !== -1) {
+            const idx = state.selectedIdx;
+            state.selectedIdx = -1;
+            clearAimArrow();
+            highlightTargetEnemy(null);
+            updateHandSpread();
+            triggerCardPlay(HAND_CARDS[idx], idx, id);
+          }
+        });
+      });
+
+      function triggerCardPlay(card, idx, targetId) {
+        if (card.id === 'sword_03') {
+          window.__demoAnim('attack');
+        } else if (card.id === 'deepseek_c08') {
+          window.__demoAnim('ultimate');
+        } else if (card.id === 'cup_06') {
+          window.__demoAnim('purify');
+        } else {
+          // 其余牌反馈：扣除能量、推进连打并记录战局
+          state.energy = Math.max(0, state.energy - card.cost);
+          if (card.suit !== 'none') {
+            state.chainCount = state.chainSuit === card.suit ? Math.min(4, state.chainCount + 1) : 1;
+            state.chainSuit = card.suit;
+          }
+          if (card.id === 'coin_08') {
+            state.playerHp = Math.max(1, state.playerHp - 3);
+            state.energy += 1;
+            state.exhaustCount += 1;
+          } else {
+            state.discardCount += 1;
+          }
+          addLog(`打出「${card.name}」（目标：${targetId === 'enemy-2' ? 'IV 逆位皇帝' : '逆位圣杯二'}）。`);
+          syncHud();
+        }
+      }
+
+      // SVG 二次贝塞尔曲线瞄准箭头与旋转星标准星
+      function drawAimArrow(x1, y1, x2, y2, locked = true) {
+        const cx = (x1 + x2) / 2 + (x1 < x2 ? -42 : 42);
+        const cy = Math.min(y1, y2) - 115;
+        const d = `M ${x1.toFixed(1)} ${y1.toFixed(1)} Q ${cx.toFixed(1)} ${cy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+        const color = locked ? '#f2d590' : '#7cd4ef';
+        aimOverlay.innerHTML = `
+          <defs>
+            <marker id="aim-arrowhead" markerWidth="12" markerHeight="12" refX="7" refY="6" orient="auto">
+              <path d="M 1 1 L 10 6 L 1 11 L 3.8 6 Z" fill="${color}" />
+            </marker>
+          </defs>
+          <path class="aim-path-glow" d="${d}" />
+          <path class="aim-path-core" d="${d}" style="stroke:${color}" marker-end="url(#aim-arrowhead)" />
+          <g transform="translate(${x2.toFixed(1)} ${y2.toFixed(1)})">
+            <g class="reticle-spin">
+              <circle r="24" fill="none" stroke="${color}" stroke-width="1.6" stroke-dasharray="5 5" opacity="0.92" />
+              <path d="M0 -30 V-18 M0 18 V30 M-30 0 H-18 M18 0 H30" stroke="${color}" stroke-width="1.8" stroke-linecap="round" />
+            </g>
+            <circle r="5" fill="${color}" opacity="0.95" />
+          </g>
+        `;
+      }
+
+      function clearAimArrow() {
+        aimOverlay.innerHTML = '';
+      }
+
+      // 辅助：清理进行中的动画与计时器
+      function clearActiveAnimations() {
+        state.activeWaapi.forEach((a) => {
+          try { a.cancel(); } catch (_) {}
+        });
+        state.activeWaapi.length = 0;
+        state.activeTimers.forEach((id) => clearTimeout(id));
+        state.activeTimers.length = 0;
+      }
+
+      function trackAnim(anim) {
+        state.activeWaapi.push(anim);
+        return anim;
+      }
+
+      function later(fn, ms) {
+        const id = setTimeout(fn, ms);
+        state.activeTimers.push(id);
+        return id;
+      }
+
+      function addLog(text) {
+        state.logs.unshift(text);
+        if (state.logs.length > 16) state.logs.length = 16;
+        renderLogs();
+      }
+
+      function renderLogs() {
+        const list = document.getElementById('log-list');
+        if (!list) return;
+        list.innerHTML = state.logs.map((line) => `<div class="log-entry">${line}</div>`).join('');
+      }
+
+      function updatePhasePill() {
+        const pill = document.getElementById('stage-phase-pill');
+        if (!pill) return;
+        pill.className = 'phase-pill';
+        if (state.selectedIdx !== -1 || state.aimingIdx !== -1) {
+          pill.classList.add('is-targeting');
+          pill.textContent = '瞄准目标 · 点击或松手以打出牌面';
+        } else {
+          pill.textContent = `第 ${state.turn} 回合 · 你的回合`;
+        }
+      }
+
+      function syncHud() {
+        document.getElementById('hud-turn').textContent = String(state.turn);
+        document.getElementById('energy-cur').textContent = String(state.energy);
+        document.getElementById('draw-count').textContent = String(state.drawCount);
+        document.getElementById('discard-count').textContent = String(state.discardCount);
+        document.getElementById('exhaust-count').textContent = String(state.exhaustCount);
+        document.getElementById('pile-discard-btn').classList.toggle('is-empty', state.discardCount === 0);
+
+        // Player HP & Block
+        document.getElementById('player-hp-val').textContent = String(state.playerHp);
+        document.getElementById('player-hp-fill').style.width = `${Math.max(0, (state.playerHp / state.playerMaxHp) * 100)}%`;
+        document.getElementById('player-block-val').textContent = String(state.playerBlock);
+        document.getElementById('player-block-badge').classList.toggle('is-zero', state.playerBlock === 0);
+
+        // Player Status Pills
+        const pills = document.getElementById('player-status-pills');
+        pills.innerHTML = `<span class="status-pill">水韵护持</span>${state.powerBuff ? '<span class="status-pill is-gold">希望满溢 0/4</span>' : '<span class="status-pill">顺流待发</span>'}`;
+
+        // Chain Bar
+        const chainBar = document.getElementById('chain-bar');
+        chainBar.className = `chain-link-bar${state.chainSuit ? ` suit-${state.chainSuit}` : ''}`;
+        const chainLabel = document.getElementById('chain-label');
+        if (!state.chainSuit || state.chainCount === 0) {
+          chainLabel.textContent = '待起手';
+        } else {
+          const nextBonus = state.chainCount === 1 ? '+2' : state.chainCount === 2 ? '+4' : '+6';
+          chainLabel.textContent = `${SUIT_NAME[state.chainSuit]} ×${state.chainCount}（下张${nextBonus}）`;
+        }
+        const nodes = chainBar.querySelectorAll('.chain-node');
+        nodes.forEach((n, i) => n.classList.toggle('is-on', i < state.chainCount));
+
+        // Enemy 1 State
+        const e1 = document.getElementById('enemy-1');
+        e1.classList.toggle('is-purified', state.enemy1Purified);
+        const e1Name = e1.querySelector('.enemy-name');
+        if (e1Name) e1Name.textContent = state.enemy1Purified ? '正位圣杯二' : '逆位圣杯二';
+        document.getElementById('enemy-1-hp').textContent = String(state.enemy1Hp);
+        document.getElementById('enemy-1-hp-fill').style.width = `${Math.max(0, (state.enemy1Hp / state.enemy1MaxHp) * 100)}%`;
+        document.getElementById('ori-1').textContent = state.enemy1Purified ? '正位 · 已净化 · 意图减半' : '逆位';
+
+        const intent1 = document.getElementById('intent-1');
+        intent1.classList.toggle('is-purified', state.enemy1Purified);
+        document.getElementById('intent-1-val').textContent = state.enemy1Purified ? '3' : '7';
+        document.getElementById('intent-1-sub').hidden = !state.enemy1Purified;
+
+        const pips = document.querySelectorAll('#enemy-1-pips .p-gem');
+        pips.forEach((g, i) => g.classList.toggle('is-lit', i < state.enemy1Purify));
+        document.getElementById('enemy-1-purify-label').textContent = state.enemy1Purified
+          ? '水 · 2/2 已净化'
+          : `水 · ${state.enemy1Purify}/2 圣杯净化`;
+
+        updatePhasePill();
+      }
+
+      // 6 大可交互动画 API
+      window.__demoAnim = function (step, options = {}) {
+        clearActiveAnimations();
+        clearAimArrow();
+        highlightTargetEnemy(null);
+        cutinLayer.classList.remove('is-visible');
+        document.getElementById('enemy-1-fx').innerHTML = '';
+        document.getElementById('enemy-2-fx').innerHTML = '';
+        document.getElementById('shield-absorb-float').style.opacity = '0';
+
+        // 恢复所有手牌的静态状态（先撤销位移或隐藏）
+        slotEls.forEach((slot) => {
+          slot.classList.remove('is-played', 'is-aiming', 'is-raised');
+          const c = slot.firstElementChild;
+          c.style.opacity = '1';
+        });
+
+        document.querySelectorAll('.pv-btn[data-anim-step]').forEach((b) => {
+          b.classList.toggle('is-active', b.dataset.animStep === step);
+        });
+
+        if (step === 'reset') {
+          Object.assign(state, {
+            turn: 1,
+            energy: 3,
+            playerHp: 75,
+            playerBlock: 0,
+            chainSuit: null,
+            chainCount: 0,
+            drawCount: 5,
+            discardCount: 0,
+            exhaustCount: 0,
+            enemy1Hp: 31,
+            enemy1Purify: 1,
+            enemy1Purified: false,
+            powerBuff: false,
+            runeUsed: false,
+            hoveredIdx: -1,
+            focusedIdx: -1,
+            aimingIdx: -1,
+            selectedIdx: -1
+          });
+          document.getElementById('rune-slot-0').classList.remove('is-used');
+          updateHandSpread();
+          syncHud();
+          return;
+        }
+
+        if (step === 'deal') {
+          const drawRect = document.getElementById('pile-draw-btn').querySelector('.pile-stack').getBoundingClientRect();
+          const drawCx = drawRect.left + drawRect.width / 2;
+          const drawCy = drawRect.top + drawRect.height / 2;
+          const mid = (slotEls.length - 1) / 2;
+          const reduced = REDUCED_MOTION();
+          const dur = reduced ? 240 : 580;
+          const stagger = reduced ? 25 : 36;
+          const totalTimeline = dur + (slotEls.length - 1) * stagger;
+          const holdProgress = typeof options.holdProgress === 'number' ? options.holdProgress : null;
+
+          slotEls.forEach((slot, idx) => {
+            const cardEl = slot.firstElementChild;
+            const r = cardEl.getBoundingClientRect();
+            const cardCx = r.left + r.width / 2;
+            const cardCy = r.top + r.height / 2;
+            const dx = drawCx - cardCx;
+            const dy = drawCy - cardCy;
+            const off = idx - mid;
+            const endRot = off * 3.0;
+            const endY = off * off * 2.0 - 20.0;
+
+            const keyframes = reduced
+              ? [
+                  { opacity: 0 },
+                  { opacity: 1 }
+                ]
+              : [
+                  {
+                    transform: `translate(${dx}px, ${dy}px) rotate(-28deg) scale(0.36)`,
+                    opacity: 0.2
+                  },
+                  {
+                    transform: `translate(${(dx * 0.68).toFixed(1)}px, ${(dy * 0.68 - 175).toFixed(1)}px) rotate(-18deg) scale(0.68)`,
+                    opacity: 1,
+                    offset: 0.35
+                  },
+                  {
+                    transform: `translate(${(dx * 0.38).toFixed(1)}px, ${(endY - 215).toFixed(1)}px) rotate(${(endRot * 0.2 - 6).toFixed(2)}deg) scale(0.86)`,
+                    opacity: 1,
+                    offset: 0.62
+                  },
+                  {
+                    transform: `translate(${(dx * 0.12).toFixed(1)}px, ${(endY - 76).toFixed(1)}px) rotate(${(endRot * 0.7).toFixed(2)}deg) scale(0.96)`,
+                    opacity: 1,
+                    offset: 0.84
+                  },
+                  {
+                    transform: `translateX(0px) translateY(${endY}px) rotate(${endRot}deg) scale(1)`,
+                    opacity: 1
+                  }
+                ];
+
+            const anim = trackAnim(cardEl.animate(keyframes, {
+              duration: dur,
+              delay: idx * stagger,
+              easing: 'ease-in-out',
+              fill: 'both'
+            }));
+
+            if (holdProgress !== null) {
+              anim.pause();
+              anim.currentTime = totalTimeline * Math.max(0.05, Math.min(0.98, holdProgress));
+            } else {
+              anim.onfinish = () => {
+                try { anim.cancel(); } catch (_) {}
+              };
+            }
+          });
+          addLog('发牌阶段：6 张牌自抽牌堆飞入扇形手牌。');
+          return;
+        }
+
+        if (step === 'aim') {
+          state.aimingIdx = 0; // 宝剑三·裂风
+          updateHandSpread();
+          updatePhasePill();
+          const cardRect = slotEls[0].firstElementChild.getBoundingClientRect();
+          const e1Rect = document.getElementById('enemy-1').querySelector('.enemy-card-stage').getBoundingClientRect();
+          drawAimArrow(
+            cardRect.left + cardRect.width / 2,
+            cardRect.top + 12,
+            e1Rect.left + e1Rect.width / 2,
+            e1Rect.top + e1Rect.height / 2,
+            true
+          );
+          highlightTargetEnemy('enemy-1');
+          return;
+        }
+
+        if (step === 'attack') {
+          const swordSlot = slotEls[0];
+          const swordCard = swordSlot.firstElementChild;
+          const enemy1 = document.getElementById('enemy-1');
+          const e1Stage = enemy1.querySelector('.enemy-card-stage');
+          const fxLayer = document.getElementById('enemy-1-fx');
+          const discardRect = document.getElementById('pile-discard-btn').querySelector('.pile-stack').getBoundingClientRect();
+
+          const cardRect = swordCard.getBoundingClientRect();
+          const e1Rect = e1Stage.getBoundingClientRect();
+          const dxTarget = (e1Rect.left + e1Rect.width / 2) - (cardRect.left + cardRect.width / 2);
+          const dyTarget = (e1Rect.top + e1Rect.height / 2) - (cardRect.top + cardRect.height / 2);
+          const dxDiscard = (discardRect.left + discardRect.width / 2) - (cardRect.left + cardRect.width / 2);
+          const dyDiscard = (discardRect.top + discardRect.height / 2) - (cardRect.top + cardRect.height / 2);
+
+          state.energy = 2;
+          state.chainSuit = 'sword';
+          state.chainCount = 1;
+          state.enemy1Hp = 23;
+          state.discardCount = 1;
+          syncHud();
+
+          const renderSlashAndDmg = () => {
+            fxLayer.innerHTML = `
+              <svg class="slash-svg" viewBox="0 0 272 216">
+                <path id="slash-1" class="slash-path" d="M 38 170 Q 134 92 232 34" stroke="#7cd4ef" stroke-width="5" />
+                <path id="slash-2" class="slash-path" d="M 224 166 Q 134 98 46 38" stroke="#f2d590" stroke-width="4.5" />
+              </svg>
+              <div id="dmg-1" class="dmg-popup" style="left:33%;top:22%">-4</div>
+              <div id="dmg-2" class="dmg-popup" style="left:69%;top:36%">-4</div>
+            `;
+            const s1 = fxLayer.querySelector('#slash-1');
+            const s2 = fxLayer.querySelector('#slash-2');
+            const d1 = fxLayer.querySelector('#dmg-1');
+            const d2 = fxLayer.querySelector('#dmg-2');
+
+            if (options.holdAtSlash) {
+              s1.style.strokeDashoffset = '0';
+              s1.style.opacity = '1';
+              s2.style.strokeDashoffset = '0';
+              s2.style.opacity = '1';
+              d1.style.opacity = '1';
+              d2.style.opacity = '1';
+              return;
+            }
+
+            trackAnim(s1.animate([
+              { strokeDashoffset: 280, opacity: 0.2 },
+              { strokeDashoffset: 0, opacity: 1, offset: 0.45 },
+              { strokeDashoffset: -120, opacity: 0 }
+            ], { duration: 420, easing: 'ease-out', fill: 'forwards' }));
+
+            trackAnim(s2.animate([
+              { strokeDashoffset: 280, opacity: 0.2 },
+              { strokeDashoffset: 0, opacity: 1, offset: 0.45 },
+              { strokeDashoffset: -120, opacity: 0 }
+            ], { duration: 420, delay: 90, easing: 'ease-out', fill: 'forwards' }));
+
+            [d1, d2].forEach((el, i) => {
+              trackAnim(el.animate([
+                { transform: 'translate(-50%, 8px) scale(0.75)', opacity: 0 },
+                { transform: 'translate(-50%, -14px) scale(1.15)', opacity: 1, offset: 0.28 },
+                { transform: 'translate(-50%, -44px) scale(1)', opacity: 0 }
+              ], { duration: 760, delay: i * 95, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }));
+            });
+
+            if (!REDUCED_MOTION()) {
+              trackAnim(e1Stage.animate([
+                { transform: 'translateX(0)' },
+                { transform: 'translateX(-8px)' },
+                { transform: 'translateX(7px)' },
+                { transform: 'translateX(-5px)' },
+                { transform: 'translateX(0)' }
+              ], { duration: 240, easing: 'ease-out' }));
+            }
+          };
+
+          if (options.holdAtSlash) {
+            swordCard.style.opacity = '0.28';
+            renderSlashAndDmg();
+            addLog('打出「宝剑三·裂风」，对「逆位圣杯二」造成 4×2 点伤害（31 → 23）。');
+            return;
+          }
+
+          const flight = trackAnim(swordCard.animate(
+            REDUCED_MOTION()
+              ? [{ opacity: 1 }, { opacity: 0.35 }]
+              : [
+                  { transform: 'translate(0, -24px) scale(1.04)', opacity: 1 },
+                  { transform: `translate(${dxTarget}px, ${dyTarget}px) rotate(-14deg) scale(0.78)`, opacity: 1, offset: 0.42 },
+                  { transform: `translate(${dxTarget * 0.6}px, ${dyTarget * 0.4}px) rotate(110deg) scale(0.62)`, opacity: 0.9, offset: 0.64 },
+                  { transform: `translate(${dxDiscard}px, ${dyDiscard}px) rotate(260deg) scale(0.28)`, opacity: 0 }
+                ],
+            { duration: 760, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }
+          ));
+          flight.onfinish = () => { swordSlot.classList.add('is-played'); };
+          later(renderSlashAndDmg, 230);
+          addLog('打出「宝剑三·裂风」，对「逆位圣杯二」造成 4×2 点伤害（31 → 23）。');
+          return;
+        }
+
+        if (step === 'purify') {
+          state.enemy1Purify = 2;
+          state.enemy1Purified = true;
+          const fxLayer = document.getElementById('enemy-1-fx');
+          const flipper = document.getElementById('enemy-1-flipper');
+
+          // 金色星仪光环冲击波 SVG
+          fxLayer.innerHTML = `
+            <svg class="purify-shockwave" viewBox="0 0 240 240">
+              <circle cx="120" cy="120" r="96" fill="none" stroke="#f2d590" stroke-width="3.5" />
+              <circle cx="120" cy="120" r="76" fill="none" stroke="#63d8cb" stroke-width="2" stroke-dasharray="10 6" />
+            </svg>
+          `;
+          const ring = fxLayer.querySelector('.purify-shockwave');
+
+          if (options.immediateFinal) {
+            flipper.style.transition = 'none';
+            syncHud();
+            void flipper.offsetWidth;
+            flipper.style.transition = '';
+            return;
+          }
+
+          syncHud();
+
+          if (options.holdMidFlip) {
+            const flipAnim = trackAnim(flipper.animate([
+              { transform: 'rotateY(0deg)' },
+              { transform: 'rotateY(180deg)' }
+            ], { duration: 700, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'both' }));
+            flipAnim.pause();
+            flipAnim.currentTime = 320;
+            const shockAnim = trackAnim(ring.animate([
+              { transform: 'translate(-50%, -50%) scale(0.35)', opacity: 0.9 },
+              { transform: 'translate(-50%, -50%) scale(1.25)', opacity: 0 }
+            ], { duration: 720, fill: 'both' }));
+            shockAnim.pause();
+            shockAnim.currentTime = 320;
+            return;
+          }
+
+          if (options.holdShockwave) {
+            ring.style.opacity = '0.92';
+            ring.style.transform = 'translate(-50%, -50%) scale(1.06)';
+            addLog('水元素净化达成 2/2！「逆位圣杯二」翻转为正位，本回合攻击意图减半（7 → 3）。');
+            return;
+          }
+
+          trackAnim(ring.animate(
+            REDUCED_MOTION()
+              ? [{ opacity: 0.7 }, { opacity: 0 }]
+              : [
+                  { transform: 'translate(-50%, -50%) scale(0.32)', opacity: 0.95 },
+                  { transform: 'translate(-50%, -50%) scale(1.32)', opacity: 0 }
+                ],
+            { duration: 720, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'forwards' }
+          ));
+
+          addLog('水元素净化达成 2/2！「逆位圣杯二」翻转为正位，本回合攻击意图减半（7 → 3）。');
+          return;
+        }
+
+        if (step === 'ultimate') {
+          state.energy = Math.max(0, state.energy - 2);
+          state.chainSuit = 'cup';
+          state.chainCount = 1;
+          state.powerBuff = true;
+          state.playerBlock += 3;
+          syncHud();
+
+          cutinLayer.classList.add('is-visible');
+          if (!REDUCED_MOTION()) {
+            trackAnim(cutinRibbon.animate([
+              { transform: 'skewX(-11deg) translateX(-70px)', opacity: 0 },
+              { transform: 'skewX(-11deg) translateX(0px)', opacity: 1 }
+            ], { duration: 240, easing: 'cubic-bezier(0.16, 1, 0.3, 1)', fill: 'both' }));
+          }
+
+          if (!options.holdBanner) {
+            later(() => {
+              const out = trackAnim(cutinLayer.animate([
+                { opacity: 1 },
+                { opacity: 0 }
+              ], { duration: 220, fill: 'forwards' }));
+              out.onfinish = () => {
+                cutinLayer.classList.remove('is-visible');
+                try { out.cancel(); } catch (_) {}
+              };
+            }, 640);
+          }
+
+          addLog('发动「希望满溢」（XVII 星星）：此后打出牌且手牌 ≤ 3 张时自动造成 3 伤并获 3 格挡。');
+          return;
+        }
+
+        if (step === 'enemy_turn') {
+          if (state.playerBlock < 6) state.playerBlock = 8;
+          syncHud();
+
+          const pill = document.getElementById('stage-phase-pill');
+          pill.className = 'phase-pill is-enemy-turn';
+          pill.textContent = '逆位敌方回合';
+
+          const e1 = document.getElementById('enemy-1');
+          const foolHud = document.getElementById('fool-hud');
+          const ripple = document.getElementById('shield-ripple');
+          const absorb = document.getElementById('shield-absorb-float');
+
+          const e1Rect = e1.getBoundingClientRect();
+          const hudRect = foolHud.getBoundingClientRect();
+          const lx = (hudRect.right - 20) - e1Rect.left;
+          const ly = (hudRect.top + hudRect.height / 2) - (e1Rect.top + e1Rect.height / 2);
+
+          const triggerDeflect = () => {
+            const incoming = state.enemy1Purified ? 3 : 7;
+            state.playerBlock = Math.max(0, state.playerBlock - incoming);
+            syncHud();
+
+            absorb.textContent = `格挡吸收 -${incoming}`;
+            if (options.holdAtImpact) {
+              ripple.style.opacity = '0.88';
+              absorb.style.opacity = '1';
+              return;
+            }
+            trackAnim(ripple.animate([
+              { transform: 'scale(0.95)', opacity: 0.92 },
+              { transform: 'scale(1.14)', opacity: 0 }
+            ], { duration: 540, easing: 'ease-out', fill: 'forwards' }));
+
+            trackAnim(absorb.animate([
+              { transform: 'translateY(6px)', opacity: 0 },
+              { transform: 'translateY(-10px)', opacity: 1, offset: 0.3 },
+              { transform: 'translateY(-26px)', opacity: 0 }
+            ], { duration: 920, easing: 'cubic-bezier(0.22, 1, 0.36, 1)', fill: 'forwards' }));
+          };
+
+          if (options.holdAtImpact) {
+            triggerDeflect();
+            return;
+          }
+
+          if (!REDUCED_MOTION()) {
+            trackAnim(e1.animate([
+              { transform: 'translate(0, 0) scale(1)' },
+              { transform: `translate(${(lx * 0.42).toFixed(1)}px, ${(ly * 0.42).toFixed(1)}px) scale(1.06)`, offset: 0.4 },
+              { transform: 'translate(0, 0) scale(1)' }
+            ], { duration: 640, delay: 220, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }));
+          }
+
+          later(triggerDeflect, 470);
+          later(() => {
+            state.turn = 2;
+            state.energy = state.maxEnergy;
+            state.chainSuit = null;
+            state.chainCount = 0;
+            state.playerBlock = 0;
+            syncHud();
+            addLog(`第 2 回合开始 · 愚者护盾成功吸收敌方攻击。`);
+          }, 1360);
+        }
+      };
+
+      // 视图切换 API
+      window.__setView = function (view) {
+        if (!['combat', 'title', 'nodes'].includes(view)) view = 'combat';
+        state.view = view;
+        document.querySelectorAll('.view-panel').forEach((p) => {
+          p.classList.toggle('is-active', p.id === `view-${view}`);
+        });
+        document.querySelectorAll('.pv-btn[data-view-tab]').forEach((b) => {
+          b.classList.toggle('is-active', b.dataset.viewTab === view);
+        });
+        if (view !== 'combat') {
+          clearAimArrow();
+          cutinLayer.classList.remove('is-visible');
+        }
+      };
+
+      // SVG 边框浮层提示绑定（遗物 & 伴星）
+      function showSvgTooltip(anchorEl, data) {
+        document.getElementById('tip-title').textContent = data.title;
+        document.getElementById('tip-tag').textContent = data.tag;
+        document.getElementById('tip-body').textContent = data.body;
+        try { tooltipEl.showPopover(); } catch (_) { tooltipEl.style.display = 'flex'; }
+
+        const r = anchorEl.getBoundingClientRect();
+        const tw = 274;
+        const left = Math.max(12, Math.min(r.left, window.innerWidth - tw - 12));
+        const top = r.bottom + 8 + 130 > window.innerHeight ? r.top - 124 : r.bottom + 8;
+        tooltipEl.style.left = `${Math.round(left)}px`;
+        tooltipEl.style.top = `${Math.round(top)}px`;
+      }
+
+      function hideSvgTooltip() {
+        try { tooltipEl.hidePopover(); } catch (_) { tooltipEl.style.display = 'none'; }
+      }
+
+      document.querySelectorAll('.relic-pill').forEach((btn) => {
+        const data = RELIC_INFO[btn.dataset.relic];
+        if (!data) return;
+        btn.addEventListener('pointerenter', () => showSvgTooltip(btn, data));
+        btn.addEventListener('pointerleave', hideSvgTooltip);
+        btn.addEventListener('focus', () => showSvgTooltip(btn, data));
+        btn.addEventListener('blur', hideSvgTooltip);
+      });
+
+      document.querySelectorAll('.comp-medallion').forEach((btn) => {
+        const data = COMPANION_INFO[btn.dataset.companion];
+        if (!data) return;
+        btn.addEventListener('pointerenter', () => showSvgTooltip(btn, data));
+        btn.addEventListener('pointerleave', hideSvgTooltip);
+        btn.addEventListener('focus', () => showSvgTooltip(btn, data));
+        btn.addEventListener('blur', hideSvgTooltip);
+      });
+
+      // 占星符石交互
+      document.getElementById('rune-slot-0').addEventListener('click', (e) => {
+        const btn = e.currentTarget;
+        if (state.runeUsed) return;
+        state.runeUsed = true;
+        btn.classList.add('is-used');
+        state.playerBlock += 6;
+        if (!state.enemy1Purified) {
+          window.__demoAnim('purify');
+        } else {
+          syncHud();
+        }
+        addLog('捏碎「清泉符石」：获得 6 点格挡并推进 1 层水元素净化。');
+      });
+
+      // 战局记录折叠抽屉 aria-expanded 同步
+      logDrawer.addEventListener('toggle', (e) => {
+        toggleLogBtn.setAttribute('aria-expanded', e.newState === 'open' ? 'true' : 'false');
+      });
+
+      // 牌组 / 星环图鉴模态框
+      function openDeckModal(title, list) {
+        document.getElementById('info-modal-title').textContent = title;
+        const body = document.getElementById('info-modal-body');
+        body.innerHTML = '';
+        list.forEach((c) => body.appendChild(createCardElement(c, true)));
+        infoModal.showModal();
+      }
+
+      function openCodexModal() {
+        document.getElementById('info-modal-title').textContent = '0～XXI 大阿卡纳星环图鉴';
+        const body = document.getElementById('info-modal-body');
+        body.innerHTML = `<div class="codex-grid">${ARCANA_RING.map((item) => `
+          <div class="codex-node${item.hl ? ' is-highlight' : ''}">
+            <div class="codex-node-top"><span class="serif" style="font-weight:700">${item.roman}</span><span>大阿卡纳</span></div>
+            <div class="codex-node-name">${item.name}</div>
+            <div class="codex-node-desc">${item.note}</div>
+          </div>`).join('')}</div>`;
+        infoModal.showModal();
+      }
+
+      document.getElementById('btn-open-deck').addEventListener('click', () => {
+        openDeckModal('当前牌组（12 张）', [...HAND_CARDS, ...EXTRA_DECK_CARDS]);
+      });
+      document.getElementById('pile-draw-btn').addEventListener('click', () => {
+        openDeckModal('抽牌堆（5 张 · 顺序已洗混）', EXTRA_DECK_CARDS.slice(0, state.drawCount));
+      });
+      document.getElementById('pile-discard-btn').addEventListener('click', () => {
+        openDeckModal(`弃牌堆（${state.discardCount} 张）`, state.discardCount ? [HAND_CARDS[0]] : []);
+      });
+      document.getElementById('pile-exhaust-btn').addEventListener('click', () => {
+        openDeckModal(`消耗区（${state.exhaustCount} 张）`, state.exhaustCount ? [HAND_CARDS[4]] : []);
+      });
+      document.getElementById('btn-open-codex').addEventListener('click', openCodexModal);
+      document.getElementById('btn-title-codex').addEventListener('click', openCodexModal);
+      document.getElementById('btn-close-modal').addEventListener('click', () => infoModal.close());
+      infoModal.addEventListener('click', (e) => {
+        if (e.target === infoModal) infoModal.close();
+      });
+
+      // 标题视图：弧形逆位刻度盘 0–10
+      function buildAscensionDial() {
+        const arcEl = document.getElementById('asc-dial-arc');
+        const badge = document.getElementById('asc-badge');
+        const desc = document.getElementById('asc-desc-text');
+        const yOffsets = [10, 17, 22, 26, 29, 30, 29, 26, 22, 17, 10];
+        for (let i = 0; i <= 10; i++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `asc-pip${i === 0 ? ' is-selected' : ''}`;
+          btn.textContent = String(i);
+          btn.setAttribute('role', 'radio');
+          btn.setAttribute('aria-checked', i === 0 ? 'true' : 'false');
+          btn.style.transform = `translateY(${-yOffsets[i]}px)`;
+          btn.addEventListener('click', () => {
+            arcEl.querySelectorAll('.asc-pip').forEach((p, idx) => {
+              const sel = idx === i;
+              p.classList.toggle('is-selected', sel);
+              p.setAttribute('aria-checked', sel ? 'true' : 'false');
+            });
+            badge.textContent = `逆位 ${i} 阶`;
+            desc.textContent = ASC_DESC[i];
+          });
+          arcEl.appendChild(btn);
+        }
+      }
+
+      document.getElementById('btn-title-start').addEventListener('click', () => {
+        window.__setView('combat');
+      });
+
+      // 节点视图交互高亮
+      document.querySelectorAll('.map-node-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.map-node-btn').forEach((b) => b.classList.remove('is-selected'));
+          btn.classList.add('is-selected');
+          const dIdx = btn.dataset.nodeFocus;
+          document.querySelectorAll('.arcana-node-card').forEach((card) => {
+            card.classList.toggle('is-highlighted', card.dataset.dossier === dIdx);
+          });
+        });
+      });
+
+      // 预览栏事件绑定
+      document.querySelectorAll('.pv-btn[data-view-tab]').forEach((btn) => {
+        btn.addEventListener('click', () => window.__setView(btn.dataset.viewTab));
+      });
+      document.querySelectorAll('.pv-btn[data-anim-step]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (state.view !== 'combat') window.__setView('combat');
+          window.__demoAnim(btn.dataset.animStep);
+        });
+      });
+
+      document.getElementById('btn-end-turn').addEventListener('click', () => {
+        window.__demoAnim('enemy_turn');
+      });
+
+      // 初始化
+      buildDialMarkers();
+      buildHand();
+      buildAscensionDial();
+      renderLogs();
+      syncHud();
+
+      // 解析 URL 参数 (?view=combat|title|nodes & ?clean=1)
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('clean') === '1') {
+        document.body.classList.add('is-clean');
+      }
+      const initView = params.get('view') || 'combat';
+      window.__setView(initView);
+    })();
+  </script>
+</body>
+</html>

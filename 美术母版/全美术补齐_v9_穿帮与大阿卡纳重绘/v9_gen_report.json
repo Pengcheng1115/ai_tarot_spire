@@ -1,0 +1,673 @@
+{
+  "updated_at": "2026-11-22T12:07:35.069193+00:00",
+  "project_id": "gen-lang-client-0965932809",
+  "location": "global",
+  "gen_model": "gemini-nano-banana-2.1",
+  "qa_model": "gemini-3-flash-preview",
+  "concurrency": 1,
+  "budget_cap_usd": 3.2,
+  "spent_usd": 1.21426,
+  "remaining_budget_usd": 1.98574,
+  "total_gen_cost_usd": 1.149529,
+  "total_qa_cost_usd": 0.064731,
+  "stopped_reason": "",
+  "total_target": 15,
+  "generated": 15,
+  "qa_failed": [],
+  "results": [
+    {
+      "id": "evt_main_chatgpt",
+      "group": "fix",
+      "title": "主事件 · 万象案台 (ChatGPT 双臂穿帮修复)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\evt_main_chatgpt.png",
+      "bytes": 1711621,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072275,
+      "qa_cost_usd": 0.006052,
+      "total_cost_usd": 0.078327,
+      "errors": [],
+      "elapsed_s": 39.7,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "ref_gpt.jpg"
+          ],
+          "bytes": 1711621,
+          "gen_cost_usd": 0.072275,
+          "qa_usage": {
+            "prompt_tokens": 2451,
+            "candidates_tokens": 158,
+            "thoughts_tokens": 1451,
+            "cost_usd": 0.006052
+          },
+          "qa": {
+            "arm_count": 2,
+            "matches_character_sheet": true,
+            "no_text_or_border": true,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The generated image perfectly matches the character's design from the reference sheet, including the horns, silver hair with ahoge, wings, tail, and outfit details. The scene contains all four required tarot artifacts (sword, chalice, pentacle, and a lit wooden wand) and the pomegranate-patterned curtains. Crucially, the character has exactly two arms and hands, with no AI-generated artifacts or extra limbs. The image is clean, unclipped, and follows all layout instructions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "act3_elite_chariot",
+      "group": "fix",
+      "title": "Act 3 精英 · 逆位战车失控 (双臂左向重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\act3_elite_chariot.png",
+      "bytes": 1181361,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071511,
+      "qa_cost_usd": 0.004143,
+      "total_cost_usd": 0.075654,
+      "errors": [],
+      "elapsed_s": 30.91,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [],
+          "bytes": 1181361,
+          "gen_cost_usd": 0.071511,
+          "qa_usage": {
+            "prompt_tokens": 1410,
+            "candidates_tokens": 130,
+            "thoughts_tokens": 1016,
+            "cost_usd": 0.004143
+          },
+          "qa": {
+            "arm_count": 2,
+            "facing_left": true,
+            "pure_white_bg": true,
+            "no_detached_sparks": true,
+            "unclipped": true,
+            "matches_woodcut_style": true,
+            "passed": true,
+            "reason": "The image correctly depicts a 2-armed charioteer facing left on a pure white background. All elements are within the frame, there are no detached sparks, and the style matches the requested bold ink woodcut look with the specified abyss-teal accents."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hud_fool_token",
+      "group": "fix",
+      "title": "HUD 地图棋子 · 愚者 v8 暗黑星仪徽章",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\hud_fool_token.png",
+      "bytes": 1613050,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.139255,
+      "qa_cost_usd": 0.007946,
+      "total_cost_usd": 0.147201,
+      "errors": [],
+      "elapsed_s": 37.25,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "fool_v8_cand3.png"
+          ],
+          "bytes": 1613050,
+          "gen_cost_usd": 0.069575,
+          "qa_usage": {
+            "prompt_tokens": 2621,
+            "candidates_tokens": 159,
+            "thoughts_tokens": 1011,
+            "cost_usd": 0.004821
+          },
+          "qa": {
+            "matches_v8_dark_fool": true,
+            "no_jester_hat_or_bells": true,
+            "pure_white_bg": true,
+            "no_text": true,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The candidate image perfectly captures the 'dark gothic Fool' bust from the reference, including the tousled dark hair, calm expression, high collar, and ivory cravat. The token design uses a clean circular bronze frame with celestial details and teal glints. The background is pure white, the token is unclipped, and the bezel ring contains only mechanical notches/slots with strictly no Roman numerals, digits, or letters."
+          }
+        }
+      ]
+    },
+    {
+      "id": "deepseek_c08",
+      "group": "fix",
+      "title": "DeepSeek 稀有卡 · 希望满溢 (去金角框全出血)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\deepseek_c08.png",
+      "bytes": 1886508,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.069895,
+      "qa_cost_usd": 0.005066,
+      "total_cost_usd": 0.074961,
+      "errors": [],
+      "elapsed_s": 33.78,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "ref_deepseek_mini.jpg"
+          ],
+          "bytes": 1886508,
+          "gen_cost_usd": 0.069895,
+          "qa_usage": {
+            "prompt_tokens": 2458,
+            "candidates_tokens": 128,
+            "thoughts_tokens": 1151,
+            "cost_usd": 0.005066
+          },
+          "qa": {
+            "matches_character_sheet": true,
+            "is_bust_closeup": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_text": false,
+            "cropped": false,
+            "passed": true,
+            "reason": "The illustration accurately depicts the character from the reference sheet in a bust-up composition. All required elements—the constellation whale, starry ribbons, ahoge, and whale-fin ears—are present and unclipped. There is no border, text, or golden corner filigree."
+          }
+        }
+      ]
+    },
+    {
+      "id": "grok_c04",
+      "group": "fix",
+      "title": "Grok 普卡 · 预支代价 (无英文乱码木刻精修)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\grok_c04.png",
+      "bytes": 1946573,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071053,
+      "qa_cost_usd": 0.00254,
+      "total_cost_usd": 0.073593,
+      "errors": [],
+      "elapsed_s": 30.12,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_03.png",
+            "v5_43_sword_06.png"
+          ],
+          "bytes": 1946573,
+          "gen_cost_usd": 0.071053,
+          "qa_usage": {
+            "prompt_tokens": 1365,
+            "candidates_tokens": 113,
+            "thoughts_tokens": 506,
+            "cost_usd": 0.00254
+          },
+          "qa": {
+            "has_any_text_or_letters": false,
+            "woodcut_style_match": true,
+            "has_human_or_hand": false,
+            "has_border": false,
+            "passed": true,
+            "reason": "The illustration follows the woodcut style perfectly, featuring only geometric star-orbit lines on the parchment scroll with no letters, numbers, or fake cursive script. All other constraints, including the absence of humans/hands and borders, are met."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_00_fool",
+      "group": "arcana",
+      "title": "0 · 愚者 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_00_fool.png",
+      "bytes": 1654577,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071019,
+      "qa_cost_usd": 0.003811,
+      "total_cost_usd": 0.07483,
+      "errors": [],
+      "elapsed_s": 38.28,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "fool_v8_cand3.png",
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1654577,
+          "gen_cost_usd": 0.071019,
+          "qa_usage": {
+            "prompt_tokens": 2635,
+            "candidates_tokens": 164,
+            "thoughts_tokens": 667,
+            "cost_usd": 0.003811
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "matches_v8_dark_fool": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The candidate image perfectly replicates the dark gothic Fool character from the reference sheet, including the specific attire, armillary staff, and ivory rose. The scene features the nocturnal obsidian cliff and spectral hound as requested, with no borders, text, or bright non-gothic elements."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_02_priestess",
+      "group": "arcana",
+      "title": "II · 女祭司 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_02_priestess.png",
+      "bytes": 1911013,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.074436,
+      "qa_cost_usd": 0.003704,
+      "total_cost_usd": 0.07814,
+      "errors": [],
+      "elapsed_s": 35.58,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1911013,
+          "gen_cost_usd": 0.074436,
+          "qa_usage": {
+            "prompt_tokens": 1462,
+            "candidates_tokens": 176,
+            "thoughts_tokens": 815,
+            "cost_usd": 0.003704
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The image successfully captures the High Priestess in a dark gothic style. It features the deep indigo robes, lunar crown, star-chart scroll, and the silver crescent reflection. The pillars contain moon phase motifs but strictly exclude the B/J letters. There are no borders, corner filigree, Roman numerals, or TORA text as requested. The crown and background elements are properly framed and unclipped."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_03_empress",
+      "group": "arcana",
+      "title": "III · 皇后 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_03_empress.png",
+      "bytes": 2059668,
+      "attempts": 1,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073302,
+      "qa_cost_usd": 0.004839,
+      "total_cost_usd": 0.078141,
+      "errors": [
+        "429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-"
+      ],
+      "elapsed_s": 88.53,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2059668,
+          "gen_cost_usd": 0.073302,
+          "qa_usage": {
+            "prompt_tokens": 1452,
+            "candidates_tokens": 181,
+            "thoughts_tokens": 1190,
+            "cost_usd": 0.004839
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The illustration perfectly captures the dark gothic Empress archetype. It features the specific requested elements: a crown of tarnished stars, dark pomegranate and ivory robes, the bronze scepter, and the heart-shaped stone shield with pomegranate carvings. The atmosphere is moody and nocturnal with nocturnal mist and twilight wheat. Crucially, it adheres to all negative constraints, containing no Venus symbol, no border filigree, and no text or Roman numerals."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_05_hierophant",
+      "group": "arcana",
+      "title": "V · 教皇 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_05_hierophant.png",
+      "bytes": 1955094,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071467,
+      "qa_cost_usd": 0.002324,
+      "total_cost_usd": 0.073791,
+      "errors": [],
+      "elapsed_s": 41.23,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1955094,
+          "gen_cost_usd": 0.071467,
+          "qa_usage": {
+            "prompt_tokens": 1449,
+            "candidates_tokens": 160,
+            "thoughts_tokens": 373,
+            "cost_usd": 0.002324
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The illustration perfectly captures the Hierophant arcana in a moody dark gothic style. It includes the triple-tiered crown, blessing hand, triple-cross staff, and crossed keys at the base. There is no corner filigree, border, or text/numerals present, and the image is properly composed without clipping."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_09_hermit",
+      "group": "arcana",
+      "title": "IX · 隐士 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_09_hermit.png",
+      "bytes": 2035784,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072543,
+      "qa_cost_usd": 0.002266,
+      "total_cost_usd": 0.074809,
+      "errors": [],
+      "elapsed_s": 35.39,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2035784,
+          "gen_cost_usd": 0.072543,
+          "qa_usage": {
+            "prompt_tokens": 1447,
+            "candidates_tokens": 149,
+            "thoughts_tokens": 365,
+            "cost_usd": 0.002266
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The image perfectly captures the dark gothic Hermit aesthetic with a hooded figure, gnarled staff, and lantern on a dark mountain peak. There are no borders, text, or letters, and the composition is well-framed within the 4:3 aspect ratio."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_12_hanged",
+      "group": "arcana",
+      "title": "XII · 倒吊人 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_12_hanged.png",
+      "bytes": 2034140,
+      "attempts": 1,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071685,
+      "qa_cost_usd": 0.004672,
+      "total_cost_usd": 0.076357,
+      "errors": [
+        "429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-"
+      ],
+      "elapsed_s": 71.38,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2034140,
+          "gen_cost_usd": 0.071685,
+          "qa_usage": {
+            "prompt_tokens": 1454,
+            "candidates_tokens": 170,
+            "thoughts_tokens": 1145,
+            "cost_usd": 0.004672
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The image perfectly captures the Hanged Man arcana in the specified dark gothic style. It features the figure in slate-indigo and crimson robes suspended upside-down by one ankle from a T-shaped deadwood tree with leaf sprouts. The bronze astrolabe halo is correctly placed, and there are no borders, corner filigrees, or text/numerals present."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_14_temperance",
+      "group": "arcana",
+      "title": "XIV · 节制 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_14_temperance.png",
+      "bytes": 2096793,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.074037,
+      "qa_cost_usd": 0.004158,
+      "total_cost_usd": 0.078195,
+      "errors": [],
+      "elapsed_s": 41.11,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2096793,
+          "gen_cost_usd": 0.074037,
+          "qa_usage": {
+            "prompt_tokens": 1452,
+            "candidates_tokens": 168,
+            "thoughts_tokens": 976,
+            "cost_usd": 0.004158
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The illustration perfectly captures the Temperance arcana in a moody dark gothic style. It features the charcoal-winged angel in aged-ivory robes, pouring abyss-teal and gold liquid between chalices. There are no borders, corner filigree, Roman numerals, or forbidden text symbols. All elements are unclipped and the color palette strictly follows the prompt requirements."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_19_sun",
+      "group": "arcana",
+      "title": "XIX · 太阳 (暗黑哥特巴洛克重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_19_sun.png",
+      "bytes": 2074692,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.070856,
+      "qa_cost_usd": 0.002916,
+      "total_cost_usd": 0.073772,
+      "errors": [],
+      "elapsed_s": 34.2,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2074692,
+          "gen_cost_usd": 0.070856,
+          "qa_usage": {
+            "prompt_tokens": 1470,
+            "candidates_tokens": 143,
+            "thoughts_tokens": 584,
+            "cost_usd": 0.002916
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The image perfectly adheres to the dark gothic baroque style with a sculptural gold relief sun, muted sunflowers, and a pale steed. It contains no prohibited borders, text, or cartoonish elements, and all elements are correctly framed without clipping."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_20_judgment",
+      "group": "arcana",
+      "title": "XX · 审判 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_20_judgment.png",
+      "bytes": 2060900,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073225,
+      "qa_cost_usd": 0.003757,
+      "total_cost_usd": 0.076982,
+      "errors": [],
+      "elapsed_s": 40.16,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2060900,
+          "gen_cost_usd": 0.073225,
+          "qa_usage": {
+            "prompt_tokens": 1449,
+            "candidates_tokens": 154,
+            "thoughts_tokens": 857,
+            "cost_usd": 0.003757
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The illustration perfectly captures the dark gothic 'Judgment' arcana with an angel blowing a cross-banner trumpet over figures rising from sarcophagi in a moody, monochromatic style. There are no borders, filigree, text, or symbols, and the composition is well-contained within the frame."
+          }
+        }
+      ]
+    },
+    {
+      "id": "major_21_world",
+      "group": "arcana",
+      "title": "XXI · 世界 (暗黑塔罗重绘)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\raw\\major_21_world.png",
+      "bytes": 2055962,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.07297,
+      "qa_cost_usd": 0.006537,
+      "total_cost_usd": 0.079507,
+      "errors": [],
+      "elapsed_s": 70.28,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2055962,
+          "gen_cost_usd": 0.07297,
+          "qa_usage": {
+            "prompt_tokens": 1459,
+            "candidates_tokens": 166,
+            "thoughts_tokens": 1770,
+            "cost_usd": 0.006537
+          },
+          "qa": {
+            "matches_tarot_arcana": true,
+            "matches_dark_gothic_style": true,
+            "has_any_border_or_corner_filigree": false,
+            "has_any_text_or_letters": false,
+            "too_bright_cartoon": false,
+            "unclipped": true,
+            "passed": true,
+            "reason": "The image perfectly matches the requested 'The World' tarot iconography with a central dancer, starry laurel wreath, and the four guardians (angel, eagle, bull, lion) in the corners. The dark gothic style is well-executed with bronze and pomegranate accents on a moody dark background. There are no borders, frames, or legible text/numerals."
+          }
+        }
+      ]
+    }
+  ]
+}

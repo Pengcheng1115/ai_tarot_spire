@@ -1,0 +1,809 @@
+[
+  {
+    "id": "basic_sword_strike",
+    "name": "宝剑斩击",
+    "pool": "basic",
+    "owner": null,
+    "suit": "sword",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "basic",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 6 点伤害。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 9 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 9,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "简练银线勾勒的单柄直剑，剑尖带一点微风纹路",
+    "notes": "起始基础攻击牌（宝剑）。"
+  },
+  {
+    "id": "basic_wand_strike",
+    "name": "权杖击",
+    "pool": "basic",
+    "owner": null,
+    "suit": "wand",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "basic",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [],
+    "text": "造成 6 点伤害。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 9 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 9,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "简练线稿绘制的木质火杖，杖头燃着一簇小火苗",
+    "notes": "起始基础攻击牌（权杖）。"
+  },
+  {
+    "id": "basic_cup_guard",
+    "name": "圣杯守护",
+    "pool": "basic",
+    "owner": null,
+    "suit": "cup",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "basic",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 5 点格挡。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 5
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "简练铜线圣杯，杯口浮起一层弧形水膜",
+    "notes": "起始基础防御牌（圣杯）。"
+  },
+  {
+    "id": "basic_coin_guard",
+    "name": "星币守护",
+    "pool": "basic",
+    "owner": null,
+    "suit": "coin",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "basic",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 5 点格挡。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 5
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 8 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "镌刻五芒星的厚重金币，外圈环绕一圈石纹盾影",
+    "notes": "起始基础防御牌（星币）。"
+  },
+  {
+    "id": "legend_chariot",
+    "name": "战车·正位",
+    "pool": "legend",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "legend",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "造成 12 点伤害 2 次。抽 2 张牌。消耗。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 12,
+        "hits": 2,
+        "target": "enemy"
+      },
+      {
+        "op": "draw",
+        "n": 2
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "造成 16 点伤害 2 次。抽 2 张牌。消耗。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 16,
+          "hits": 2,
+          "target": "enemy"
+        },
+        {
+          "op": "draw",
+          "n": 2
+        }
+      ],
+      "keywords": [
+        "exhaust"
+      ]
+    },
+    "art_hint": "星空华盖下的黑金战车正位全幅画，黑白双狮并辔直驰",
+    "notes": "净化击杀精英逆位战车后掉落；无花色，不打断也不计入连打。"
+  },
+  {
+    "id": "legend_emperor",
+    "name": "皇帝·正位",
+    "pool": "legend",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "legend",
+    "type": "power",
+    "cost": 1,
+    "keywords": [],
+    "text": "每回合开始时，获得 6 点格挡，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "block",
+            "value": 6
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "每回合开始时，获得 6 点格挡，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "block",
+              "value": 6
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "端坐于红石王座上的黄金帝王正位全幅画，手持安卡权杖与金球",
+    "notes": "净化击杀精英逆位皇帝后掉落；能力牌每场战斗打出一次后持续生效。"
+  },
+  {
+    "id": "legend_death",
+    "name": "死神·正位",
+    "pool": "legend",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "legend",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "对所有敌人施加 2 层易伤和 2 层虚弱，并使其净化进度 +1。回复 6 点生命。消耗。",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 2,
+        "target": "all"
+      },
+      {
+        "op": "apply",
+        "status": "weak",
+        "n": 2,
+        "target": "all"
+      },
+      {
+        "op": "purify_progress",
+        "n": 1,
+        "target": "all"
+      },
+      {
+        "op": "heal",
+        "n": 6
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "对所有敌人施加 3 层易伤和 3 层虚弱，并使其净化进度 +2。回复 8 点生命。消耗。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 3,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "weak",
+          "n": 3,
+          "target": "all"
+        },
+        {
+          "op": "purify_progress",
+          "n": 2,
+          "target": "all"
+        },
+        {
+          "op": "heal",
+          "n": 8
+        }
+      ],
+      "keywords": [
+        "exhaust"
+      ]
+    },
+    "art_hint": "破晓地平线前策白马而行的银甲骑士正位全幅画，旗帜上绽放白蔷薇",
+    "notes": "净化击杀第 1 幕 Boss 逆位死神后掉落。"
+  },
+  {
+    "id": "legend_tower",
+    "name": "高塔·正位",
+    "pool": "legend",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "legend",
+    "type": "attack",
+    "cost": 3,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "对所有敌人施加 2 层易伤，然后对所有敌人造成 28 点伤害。消耗。",
+    "effects": [
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 2,
+        "target": "all"
+      },
+      {
+        "op": "damage",
+        "value": 28,
+        "hits": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "cost": 3,
+      "text": "对所有敌人施加 3 层易伤，然后对所有敌人造成 36 点伤害。消耗。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 3,
+          "target": "all"
+        },
+        {
+          "op": "damage",
+          "value": 36,
+          "hits": 1,
+          "target": "all"
+        }
+      ],
+      "keywords": [
+        "exhaust"
+      ]
+    },
+    "art_hint": "金色落雷劈开石塔金冠的正位全幅画，星火与碎石在夜空中四散",
+    "notes": "净化击杀第 2 幕 Boss 逆位高塔后掉落。"
+  },
+  {
+    "id": "status_mist",
+    "name": "迷雾",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": -1,
+    "keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "text": "不可打出。虚无。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "黑金卡面上翻涌的灰白水雾与倒悬星纹",
+    "notes": "规则书状态牌：阻塞手牌位，回合结束仍在手中时自动消耗。"
+  },
+  {
+    "id": "status_scorch",
+    "name": "灼痕",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。回合结束时若在手中，失去 2 点生命。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_end",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 2
+          }
+        ]
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "焦黑羊皮纸上烙出的暗红火漆裂痕",
+    "notes": "规则书状态牌：仅在手中且回合结束时触发失去生命。"
+  },
+  {
+    "id": "status_rust",
+    "name": "锈蚀",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": 1,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "消耗。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "生满铜绿与铁锈的残缺星盘齿轮",
+    "notes": "规则书状态牌：1 费无效果，需花费能量打出以消耗清出牌组。"
+  },
+  {
+    "id": "status_crack",
+    "name": "裂隙",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "卡面中央斜裂开一道漆黑深缝，隐约透出逆位暗纹",
+    "notes": "战斗中持续占据手牌与抽牌位，需靠弃牌或消耗手牌的效果处理。"
+  },
+  {
+    "id": "status_chills",
+    "name": "寒意",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": 1,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "消耗。回合结束时若在手中，获得 1 层虚弱。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_end",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "weak",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "结满霜花的黑曜石杯底，泛着幽蓝寒光",
+    "notes": "仅在手中且回合结束时触发；可花费 1 点能量打出并消耗以解除。"
+  },
+  {
+    "id": "status_splinter",
+    "name": "倒刺",
+    "pool": "status",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "status",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。在手中时，每打出 1 张攻击牌，失去 1 点生命。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "attack_played",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "缠绕暗银荆棘的碎剑刃片",
+    "notes": "仅在该牌处于手牌中时监听 attack_played 触发。"
+  },
+  {
+    "id": "curse_confusion",
+    "name": "迷惘",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "失去指向的破碎罗盘，指针在逆位暗纹中打转",
+    "notes": "规则书诅咒牌：永久占用牌组卡位，需在商店或删改节点移除。"
+  },
+  {
+    "id": "curse_obsession",
+    "name": "执念",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。在手中时，你每回合打出的第 1 张牌费用 +1。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "紧紧攥住锈蚀铜币的影子之手，缠着暗红丝线",
+    "notes": "规则书诅咒牌；需引擎特判：只要此牌在手牌中，本回合第 1 张打出的牌费用 +1。"
+  },
+  {
+    "id": "curse_oblivion",
+    "name": "遗忘",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。抽到时，随机弃 1 张手牌。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "边缘化为灰烬消散的空白塔罗残页",
+    "notes": "规则书诅咒牌；需引擎特判：抽到此牌时触发随机弃 1 张手牌（相当于 discard n=1, choose=false）。"
+  },
+  {
+    "id": "curse_fetter",
+    "name": "宿缚",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable",
+      "innate"
+    ],
+    "text": "不可打出。固有。",
+    "effects": [],
+    "upgrade": null,
+    "art_hint": "锁住星环一角的暗铁锁链与逆位符印",
+    "notes": "每场战斗必定出现在起始手牌中，压低首回合手牌空间。"
+  },
+  {
+    "id": "curse_decay",
+    "name": "枯萎",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable"
+    ],
+    "text": "不可打出。回合结束时若在手中，获得 1 层脆弱。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_end",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "frail",
+            "n": 1,
+            "target": "self"
+          }
+        ]
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "凋零垂折的黑玫瑰与龟裂星币浮雕",
+    "notes": "仅在手中且回合结束时触发。"
+  },
+  {
+    "id": "curse_omen",
+    "name": "厄兆",
+    "pool": "curse",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "curse",
+    "cost": -1,
+    "keywords": [
+      "unplayable",
+      "ethereal"
+    ],
+    "text": "不可打出。虚无。被消耗时，失去 3 点生命。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "exhausted",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 3
+          }
+        ]
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "裂成两半的乌鸦铜章与倒映血月的裂镜",
+    "notes": "虚无在回合结束时将其消耗并触发 exhausted 钩子；若通过其他效果主动消耗同样触发。"
+  },
+  {
+    "id": "coin_token",
+    "name": "星币",
+    "pool": "token",
+    "owner": null,
+    "suit": "coin",
+    "rank": "-",
+    "axis": "coinB",
+    "rarity": "special",
+    "type": "attack",
+    "cost": 0,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "造成 3 点伤害。消耗。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "小巧精致的金色五芒星飞镖币",
+    "notes": "规范必含衍生牌；带星币花色，可参与星币连打与土元素净化。"
+  },
+  {
+    "id": "sword_token",
+    "name": "风刃",
+    "pool": "token",
+    "owner": null,
+    "suit": "sword",
+    "rank": "-",
+    "axis": "swordB",
+    "rarity": "special",
+    "type": "attack",
+    "cost": 0,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "造成 2 点伤害，施加 1 层印记。消耗。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 2,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "apply",
+        "status": "mark",
+        "n": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "青银色细长飞刀图标，刃背刻有细小风纹",
+    "notes": "宝剑衍生牌，提供 0 费宝剑连打与印记铺垫。"
+  },
+  {
+    "id": "cup_token",
+    "name": "月露",
+    "pool": "token",
+    "owner": null,
+    "suit": "cup",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "skill",
+    "cost": 0,
+    "keywords": [
+      "exhaust"
+    ],
+    "text": "获得 3 点格挡。消耗。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 3
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "晶莹垂落的一滴银蓝水珠，内里映出新月轮廓",
+    "notes": "圣杯衍生牌，提供 0 费圣杯连打与防御垫牌。"
+  },
+  {
+    "id": "wand_token",
+    "name": "星火",
+    "pool": "token",
+    "owner": null,
+    "suit": "wand",
+    "rank": "-",
+    "axis": "wandA",
+    "rarity": "special",
+    "type": "attack",
+    "cost": 0,
+    "keywords": [
+      "chant",
+      "exhaust"
+    ],
+    "text": "咏唱。造成 3 点伤害。消耗。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 3,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "跃动的金橙色星形火苗小图标",
+    "notes": "权杖衍生牌，咏唱由引擎按本场已打出能力牌数自动加成。"
+  },
+  {
+    "id": "blank_token",
+    "name": "空白牌",
+    "pool": "token",
+    "owner": null,
+    "suit": "none",
+    "rank": "-",
+    "axis": "none",
+    "rarity": "special",
+    "type": "skill",
+    "cost": 0,
+    "keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "text": "保留。抽 1 张牌。消耗。",
+    "effects": [
+      {
+        "op": "draw",
+        "n": 1
+      }
+    ],
+    "upgrade": null,
+    "art_hint": "边缘镀金的空白羊皮卡牌，中央只印一枚极淡的 0 号星印",
+    "notes": "无花色衍生过牌，不打断连打，可保留至需要时换牌。"
+  }
+]

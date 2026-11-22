@@ -1,0 +1,212 @@
+{
+  "internal": [
+    {
+      "name": "内部01_宝剑六_哑光木刻公共牌.png",
+      "path": "美术标杆/内部标杆/内部01_宝剑六_哑光木刻公共牌.png",
+      "source": "美术母版/卡牌风格方案_v5_分层测试/assets_v5_43/v5_43_sword_06.png",
+      "size": [
+        800,
+        600
+      ],
+      "note": "宝剑 6 定稿（粗黑木刻线 + 三色阶平涂 + 场景叙事标杆）"
+    },
+    {
+      "name": "内部02_DeepSeek大招_亮色二次元特殊牌.png",
+      "path": "美术标杆/内部标杆/内部02_DeepSeek大招_亮色二次元特殊牌.png",
+      "source": "美术母版/卡牌风格方案_v5_分层测试/assets_v5_43/v5_43_deepseek_c08.png",
+      "size": [
+        800,
+        600
+      ],
+      "note": "DeepSeek 稀有大招（亮色二次元胸像 >=60% + 四角金纹标杆）"
+    },
+    {
+      "name": "内部03_正式版193卡_卡面版式与混排.png",
+      "path": "美术标杆/内部标杆/内部03_正式版193卡_卡面版式与混排.png",
+      "source": "美术母版/卡牌风格方案_v5_分层测试/captures/2026-11-21_正式版_193全卡合入实机验收图.png",
+      "size": [
+        1600,
+        1236
+      ],
+      "note": "193 卡实机牌桌（杀戮尖塔式框体 + 哑光/镭射混排标杆）"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "#01",
+      "filename": "01_sts2_01.jpg",
+      "path": "美术标杆/候选/01_sts2_01.jpg",
+      "title": "杀戮尖塔 2 · 官方图#1",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1787169309",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#02",
+      "filename": "02_sts2_02.jpg",
+      "path": "美术标杆/候选/02_sts2_02.jpg",
+      "title": "杀戮尖塔 2 · 官方图#2",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1787169309",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#03",
+      "filename": "03_sts2_03.jpg",
+      "path": "美术标杆/候选/03_sts2_03.jpg",
+      "title": "杀戮尖塔 2 · 官方图#3",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.1920x1080.jpg?t=1787169309",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#04",
+      "filename": "04_sts2_04.jpg",
+      "path": "美术标杆/候选/04_sts2_04.jpg",
+      "title": "杀戮尖塔 2 · 官方图#4",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/0fdb2940c0d367a40b2be6433daf12e3634089cf/ss_0fdb2940c0d367a40b2be6433daf12e3634089cf.1920x1080.jpg?t=1787169309",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#05",
+      "filename": "05_sts2_05.jpg",
+      "path": "美术标杆/候选/05_sts2_05.jpg",
+      "title": "杀戮尖塔 2 · 官方图#5",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/18e8bda7bc4cdb37b90e0e2ce546967cbec87076/ss_18e8bda7bc4cdb37b90e0e2ce546967cbec87076.1920x1080.jpg?t=1787169309",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#06",
+      "filename": "06_inscryption_01.jpg",
+      "path": "美术标杆/候选/06_inscryption_01.jpg",
+      "title": "Inscryption · 官方图#1",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_0191a69b0e94a9a7784f5b81e27f06379910645a.1920x1080.jpg?t=1777572925",
+      "size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "id": "#07",
+      "filename": "07_inscryption_02.jpg",
+      "path": "美术标杆/候选/07_inscryption_02.jpg",
+      "title": "Inscryption · 官方图#2",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_3b714682e9e0a214df1630a234e9f6764528eece.1920x1080.jpg?t=1777572925",
+      "size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "id": "#08",
+      "filename": "08_inscryption_03.jpg",
+      "path": "美术标杆/候选/08_inscryption_03.jpg",
+      "title": "Inscryption · 官方图#3",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_7bfe728822807d232398df1cb1a5d64addd3d8fb.1920x1080.jpg?t=1777572925",
+      "size": [
+        1920,
+        1079
+      ]
+    },
+    {
+      "id": "#09",
+      "filename": "09_inscryption_04.jpg",
+      "path": "美术标杆/候选/09_inscryption_04.jpg",
+      "title": "Inscryption · 官方图#4",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/ss_79a146c36a3f0b728a8e0085327cec8c7fba82d6.1920x1080.jpg?t=1777572925",
+      "size": [
+        1919,
+        1079
+      ]
+    },
+    {
+      "id": "#10",
+      "filename": "10_cultist_01.jpg",
+      "path": "美术标杆/候选/10_cultist_01.jpg",
+      "title": "Cultist Sim · 官方图#1",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718670/ss_5206dd7f298f61caac7ef81018ae05c32060b242.1920x1080.jpg?t=1761059623",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#11",
+      "filename": "11_cultist_02.jpg",
+      "path": "美术标杆/候选/11_cultist_02.jpg",
+      "title": "Cultist Sim · 官方图#2",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718670/ss_5c76c30252dc7d4ee71e7fafdab20933ff46f45c.1920x1080.jpg?t=1761059623",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#12",
+      "filename": "12_cultist_03.jpg",
+      "path": "美术标杆/候选/12_cultist_03.jpg",
+      "title": "Cultist Sim · 官方图#3",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718670/ss_37d150e6ebc820fc36d6c8becaa3fbd35f7a69e0.1920x1080.jpg?t=1761059623",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#13",
+      "filename": "13_cultist_04.jpg",
+      "path": "美术标杆/候选/13_cultist_04.jpg",
+      "title": "Cultist Sim · 官方图#4",
+      "origin": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/718670/ss_16c6bc2b9fa9fbd1687f63f2252c777e1179a85d.1920x1080.jpg?t=1761059623",
+      "size": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "id": "#14",
+      "filename": "14_rw1909_00_Fool.png",
+      "path": "美术标杆/候选/14_rw1909_00_Fool.png",
+      "title": "Rider-Waite 1909 · 0 愚者（构图与视觉符号参考）",
+      "origin": "Rider-Waite 1909 (Public Domain)",
+      "size": [
+        1086,
+        1810
+      ]
+    },
+    {
+      "id": "#15",
+      "filename": "15_rw1909_13_Death.png",
+      "path": "美术标杆/候选/15_rw1909_13_Death.png",
+      "title": "Rider-Waite 1909 · XIII 死神（剪影与留白戏剧性参考）",
+      "origin": "Rider-Waite 1909 (Public Domain)",
+      "size": [
+        1086,
+        1810
+      ]
+    },
+    {
+      "id": "#16",
+      "filename": "16_rw1909_17_Star.png",
+      "path": "美术标杆/候选/16_rw1909_17_Star.png",
+      "title": "Rider-Waite 1909 · XVII 星星（夜空星象与前景比例参考）",
+      "origin": "Rider-Waite 1909 (Public Domain)",
+      "size": [
+        1086,
+        1810
+      ]
+    }
+  ]
+}

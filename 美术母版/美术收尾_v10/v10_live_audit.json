@@ -1,0 +1,106 @@
+{
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "map_audit": {
+    "bgSrc": "./assets/map/star_chart_bg.webp",
+    "bgSize": [
+      1280,
+      720
+    ],
+    "availCount": 6,
+    "previewPaths": 5,
+    "bossText": "首领 · 第 1 幕 · XIII",
+    "brokenImgs": []
+  },
+  "combat_audits": {
+    "enc_act2_swords": {
+      "enemies": [
+        {
+          "name": "逆位宝剑四",
+          "src": "./assets/enemies/act2_sword_four.webp",
+          "w": 512,
+          "h": 512
+        },
+        {
+          "name": "逆位宝剑七",
+          "src": "./assets/enemies/act2_norm_sword.webp",
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "cards": [
+        {
+          "name": "宝剑斩击",
+          "zenith": "基础",
+          "src": "./assets/cards/basic_sword_strike.webp"
+        },
+        {
+          "name": "圣杯守护",
+          "zenith": "基础",
+          "src": "./assets/cards/basic_cup_guard.webp"
+        },
+        {
+          "name": "终审判决",
+          "zenith": "XI",
+          "src": "./assets/cards/glm_c08.webp"
+        },
+        {
+          "name": "苍蓝月蚀",
+          "zenith": "XVIII",
+          "src": "./assets/cards/kimi_c08.webp"
+        },
+        {
+          "name": "渊海归寂",
+          "zenith": "XVIII",
+          "src": "./assets/cards/kimi_c14.webp"
+        }
+      ]
+    },
+    "enc_act2_cups": {
+      "enemies": [
+        {
+          "name": "逆位圣杯五",
+          "src": "./assets/enemies/act2_norm_cup.webp",
+          "w": 512,
+          "h": 512
+        },
+        {
+          "name": "逆位圣杯六",
+          "src": "./assets/enemies/act2_cup_six.webp",
+          "w": 512,
+          "h": 512
+        }
+      ],
+      "cards": [
+        {
+          "name": "宝剑斩击",
+          "zenith": "基础",
+          "src": "./assets/cards/basic_sword_strike.webp"
+        },
+        {
+          "name": "圣杯守护",
+          "zenith": "基础",
+          "src": "./assets/cards/basic_cup_guard.webp"
+        },
+        {
+          "name": "终审判决",
+          "zenith": "XI",
+          "src": "./assets/cards/glm_c08.webp"
+        },
+        {
+          "name": "苍蓝月蚀",
+          "zenith": "XVIII",
+          "src": "./assets/cards/kimi_c08.webp"
+        },
+        {
+          "name": "渊海归寂",
+          "zenith": "XVIII",
+          "src": "./assets/cards/kimi_c14.webp"
+        }
+      ]
+    }
+  },
+  "cards_zenith_checked": 193,
+  "bad_zeniths": []
+}

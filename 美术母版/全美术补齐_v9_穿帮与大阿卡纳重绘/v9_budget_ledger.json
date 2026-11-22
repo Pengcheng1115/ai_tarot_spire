@@ -1,0 +1,13 @@
+{
+  "budget_cap_usd": 3.2,
+  "precall_buffer_usd": 0.09,
+  "total_gen_calls": 18,
+  "total_qa_calls": 16,
+  "total_429_events": 2,
+  "total_retries_qa": 0,
+  "total_gen_cost_usd": 1.149529,
+  "total_qa_cost_usd": 0.06473100000000001,
+  "spent_usd": 1.21426,
+  "remaining_budget_usd": 1.98574,
+  "updated_at": "2026-11-22T12:07:35.068642+00:00"
+}

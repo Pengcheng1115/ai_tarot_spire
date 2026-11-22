@@ -1,0 +1,1000 @@
+{
+  "flipped_enemies": {
+    "act1_elite_knight": {
+      "id": "act1_elite_knight",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 69590,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3673,
+      "occupancy_pct": 36.73,
+      "edge_mean_luma": 15.82,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\enemies_flipped\\act1_elite_knight.webp"
+    },
+    "act2_norm_cup": {
+      "id": "act2_norm_cup",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 76028,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.4008,
+      "occupancy_pct": 40.08,
+      "edge_mean_luma": 15.88,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\enemies_flipped\\act2_norm_cup.webp"
+    },
+    "act3_norm_cup": {
+      "id": "act3_norm_cup",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 81892,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.487,
+      "occupancy_pct": 48.7,
+      "edge_mean_luma": 16.44,
+      "white_edge_ratio": 0.0004,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\enemies_flipped\\act3_norm_cup.webp"
+    },
+    "act3_norm_wand": {
+      "id": "act3_norm_wand",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 92414,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3922,
+      "occupancy_pct": 39.22,
+      "edge_mean_luma": 19.34,
+      "white_edge_ratio": 0.0002,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\enemies_flipped\\act3_norm_wand.webp"
+    }
+  },
+  "updated_at": "2026-11-22T12:08:02.440473+00:00",
+  "redraw_records": {
+    "evt_main_chatgpt": {
+      "id": "evt_main_chatgpt",
+      "size": [
+        640,
+        480
+      ],
+      "mode": "RGB",
+      "bytes": 74724,
+      "before": {
+        "size": [
+          640,
+          480
+        ],
+        "mode": "RGB",
+        "bytes": 87316,
+        "mean_rgb": [
+          74.0,
+          63.4,
+          70.1
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          7.3,
+          20.9,
+          37.5,
+          106.3,
+          201.2
+        ],
+        "dark_lt20_pct": 24.1
+      },
+      "after": {
+        "size": [
+          640,
+          480
+        ],
+        "mode": "RGB",
+        "bytes": 74724,
+        "mean_rgb": [
+          89.8,
+          69.7,
+          66.9
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          9.0,
+          19.0,
+          37.5,
+          136.5,
+          213.3
+        ],
+        "dark_lt20_pct": 26.7
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\evt_main_chatgpt.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\events\\evt_main_chatgpt.webp"
+    },
+    "act3_elite_chariot": {
+      "id": "act3_elite_chariot",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 75250,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3961,
+      "occupancy_pct": 39.61,
+      "edge_mean_luma": 16.08,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\enemies\\act3_elite_chariot.webp",
+      "specks_removed": 0,
+      "holes_pixels": 90306
+    },
+    "hud_fool_token": {
+      "id": "hud_fool_token",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "bytes": 25326,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.6207,
+      "occupancy_pct": 62.07,
+      "edge_mean_luma": 14.7,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\hud\\hud_fool_token.webp",
+      "specks_removed": 0,
+      "holes_pixels": 0
+    },
+    "deepseek_c08": {
+      "id": "deepseek_c08",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 73016,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 64064,
+        "mean_rgb": [
+          61.9,
+          80.1,
+          121.9
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          6.0,
+          20.0,
+          49.1,
+          127.8,
+          222.6
+        ],
+        "dark_lt20_pct": 25.0
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 73016,
+        "mean_rgb": [
+          63.7,
+          97.8,
+          150.8
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          15.0,
+          40.4,
+          76.0,
+          140.6,
+          215.4
+        ],
+        "dark_lt20_pct": 9.3
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\deepseek_c08.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\cards\\deepseek_c08.webp"
+    },
+    "grok_c04": {
+      "id": "grok_c04",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 69752,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 87140,
+        "mean_rgb": [
+          73.6,
+          63.9,
+          58.3
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          3.6,
+          15.0,
+          46.8,
+          87.7,
+          209.4
+        ],
+        "dark_lt20_pct": 28.9
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 69752,
+        "mean_rgb": [
+          77.4,
+          75.0,
+          70.4
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          5.0,
+          12.9,
+          47.9,
+          109.5,
+          216.4
+        ],
+        "dark_lt20_pct": 29.6
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\grok_c04.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\cards\\grok_c04.webp"
+    },
+    "major_00_fool": {
+      "id": "major_00_fool",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 42248,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 55170,
+        "mean_rgb": [
+          174.6,
+          158.1,
+          115.2
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          22.3,
+          103.6,
+          176.1,
+          222.2,
+          245.3
+        ],
+        "dark_lt20_pct": 4.4
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 42248,
+        "mean_rgb": [
+          34.9,
+          43.8,
+          46.8
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          9.4,
+          22.3,
+          38.1,
+          56.0,
+          85.3
+        ],
+        "dark_lt20_pct": 21.6
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_00_fool.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_00_fool.webp"
+    },
+    "major_02_priestess": {
+      "id": "major_02_priestess",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 51298,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 61520,
+        "mean_rgb": [
+          66.5,
+          75.9,
+          92.1
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          12.0,
+          30.6,
+          57.2,
+          102.3,
+          203.7
+        ],
+        "dark_lt20_pct": 14.1
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 51298,
+        "mean_rgb": [
+          33.4,
+          32.0,
+          31.6
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          3.9,
+          6.0,
+          18.9,
+          42.1,
+          118.8
+        ],
+        "dark_lt20_pct": 51.5
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_02_priestess.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_02_priestess.webp"
+    },
+    "major_03_empress": {
+      "id": "major_03_empress",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 63468,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 80892,
+        "mean_rgb": [
+          106.6,
+          84.4,
+          58.1
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          16.6,
+          39.3,
+          71.3,
+          124.5,
+          215.0
+        ],
+        "dark_lt20_pct": 7.9
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 63468,
+        "mean_rgb": [
+          38.6,
+          41.3,
+          39.3
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          3.4,
+          15.5,
+          32.5,
+          54.4,
+          106.2
+        ],
+        "dark_lt20_pct": 32.6
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_03_empress.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_03_empress.webp"
+    },
+    "major_05_hierophant": {
+      "id": "major_05_hierophant",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 57772,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 64062,
+        "mean_rgb": [
+          86.5,
+          76.6,
+          76.1
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          19.5,
+          39.9,
+          65.2,
+          110.6,
+          180.3
+        ],
+        "dark_lt20_pct": 5.6
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 57772,
+        "mean_rgb": [
+          34.5,
+          35.9,
+          33.1
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          4.9,
+          15.1,
+          28.8,
+          47.7,
+          88.3
+        ],
+        "dark_lt20_pct": 34.9
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_05_hierophant.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_05_hierophant.webp"
+    },
+    "major_09_hermit": {
+      "id": "major_09_hermit",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 57658,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 50834,
+        "mean_rgb": [
+          50.6,
+          53.5,
+          70.9
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          10.1,
+          25.2,
+          43.9,
+          71.0,
+          139.7
+        ],
+        "dark_lt20_pct": 18.7
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 57658,
+        "mean_rgb": [
+          39.7,
+          49.2,
+          47.3
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          5.6,
+          23.4,
+          38.2,
+          59.5,
+          111.9
+        ],
+        "dark_lt20_pct": 18.9
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_09_hermit.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_09_hermit.webp"
+    },
+    "major_12_hanged": {
+      "id": "major_12_hanged",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 54662,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 45278,
+        "mean_rgb": [
+          37.3,
+          55.9,
+          77.0
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          12.9,
+          29.0,
+          44.1,
+          64.8,
+          125.9
+        ],
+        "dark_lt20_pct": 13.5
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 54662,
+        "mean_rgb": [
+          34.0,
+          41.7,
+          42.2
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          9.5,
+          22.1,
+          36.2,
+          52.1,
+          79.4
+        ],
+        "dark_lt20_pct": 20.6
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_12_hanged.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_12_hanged.webp"
+    },
+    "major_14_temperance": {
+      "id": "major_14_temperance",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 64038,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 62122,
+        "mean_rgb": [
+          79.1,
+          77.3,
+          76.4
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          15.0,
+          27.1,
+          50.0,
+          120.9,
+          212.0
+        ],
+        "dark_lt20_pct": 13.2
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 64038,
+        "mean_rgb": [
+          36.4,
+          43.4,
+          41.0
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          5.7,
+          13.7,
+          29.1,
+          56.0,
+          120.0
+        ],
+        "dark_lt20_pct": 36.3
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_14_temperance.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_14_temperance.webp"
+    },
+    "major_19_sun": {
+      "id": "major_19_sun",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 65182,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 74866,
+        "mean_rgb": [
+          127.6,
+          132.2,
+          113.2
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          31.7,
+          74.3,
+          127.8,
+          179.5,
+          230.6
+        ],
+        "dark_lt20_pct": 1.5
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 65182,
+        "mean_rgb": [
+          43.2,
+          41.2,
+          33.2
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          6.6,
+          17.5,
+          33.6,
+          57.8,
+          101.2
+        ],
+        "dark_lt20_pct": 30.4
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_19_sun.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_19_sun.webp"
+    },
+    "major_20_judgment": {
+      "id": "major_20_judgment",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 61022,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 67478,
+        "mean_rgb": [
+          133.0,
+          102.1,
+          104.5
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          44.2,
+          72.5,
+          101.3,
+          142.1,
+          215.7
+        ],
+        "dark_lt20_pct": 0.2
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 61022,
+        "mean_rgb": [
+          47.6,
+          55.7,
+          55.5
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          8.4,
+          23.1,
+          43.1,
+          73.5,
+          134.2
+        ],
+        "dark_lt20_pct": 21.1
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_20_judgment.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_20_judgment.webp"
+    },
+    "major_21_world": {
+      "id": "major_21_world",
+      "size": [
+        480,
+        360
+      ],
+      "mode": "RGB",
+      "bytes": 63722,
+      "before": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 69324,
+        "mean_rgb": [
+          70.2,
+          69.4,
+          113.0
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          13.1,
+          33.7,
+          61.6,
+          103.5,
+          183.9
+        ],
+        "dark_lt20_pct": 11.2
+      },
+      "after": {
+        "size": [
+          480,
+          360
+        ],
+        "mode": "RGB",
+        "bytes": 63722,
+        "mean_rgb": [
+          30.2,
+          34.0,
+          31.7
+        ],
+        "luma_p5_p25_p50_p75_p95": [
+          7.0,
+          15.1,
+          23.5,
+          40.8,
+          88.6
+        ],
+        "dark_lt20_pct": 39.3
+      },
+      "master_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\masters\\major_21_world.png",
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\webp\\arcana\\major_21_world.webp"
+    }
+  },
+  "failures": [],
+  "sheets": {
+    "fixes": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\2026-11-22_v9_穿帮与卡面修复_前后对比.png",
+    "arcana": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v9_穿帮与大阿卡纳重绘\\2026-11-22_v9_大阿卡纳10张暗黑塔罗重绘_前后对比.png"
+  },
+  "deployed_at": "2026-11-22T12:08:57.785941+00:00",
+  "deployed_to_production": true,
+  "deployed_files": [
+    {
+      "id": "evt_main_chatgpt",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\events\\evt_main_chatgpt.webp",
+      "bytes": 74724,
+      "size": [
+        640,
+        480
+      ]
+    },
+    {
+      "id": "act3_elite_chariot",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\enemies\\act3_elite_chariot.webp",
+      "bytes": 75250,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "hud_fool_token",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\hud\\hud_fool_token.webp",
+      "bytes": 25326,
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "deepseek_c08",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\cards\\deepseek_c08.webp",
+      "bytes": 73016,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "grok_c04",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\cards\\grok_c04.webp",
+      "bytes": 69752,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_00_fool",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_00_fool.webp",
+      "bytes": 42248,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_02_priestess",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_02_priestess.webp",
+      "bytes": 51298,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_03_empress",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_03_empress.webp",
+      "bytes": 63468,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_05_hierophant",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_05_hierophant.webp",
+      "bytes": 57772,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_09_hermit",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_09_hermit.webp",
+      "bytes": 57658,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_12_hanged",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_12_hanged.webp",
+      "bytes": 54662,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_14_temperance",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_14_temperance.webp",
+      "bytes": 64038,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_19_sun",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_19_sun.webp",
+      "bytes": 65182,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_20_judgment",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_20_judgment.webp",
+      "bytes": 61022,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "major_21_world",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\arcana\\major_21_world.webp",
+      "bytes": 63722,
+      "size": [
+        480,
+        360
+      ]
+    },
+    {
+      "id": "act1_elite_knight",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\enemies\\act1_elite_knight.webp",
+      "bytes": 69590,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "act2_norm_cup",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\enemies\\act2_norm_cup.webp",
+      "bytes": 76028,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "act3_norm_cup",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\enemies\\act3_norm_cup.webp",
+      "bytes": 81892,
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "act3_norm_wand",
+      "dst": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\enemies\\act3_norm_wand.webp",
+      "bytes": 92414,
+      "size": [
+        512,
+        512
+      ]
+    }
+  ]
+}

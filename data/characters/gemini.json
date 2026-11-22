@@ -1,0 +1,891 @@
+{
+  "id": "gemini",
+  "name": "Gemini",
+  "arcana": "VI 恋人",
+  "suit": "sword",
+  "axis": "swordA",
+  "look": "蓝紫猫耳、粉金异色瞳（@ZipZipPipe 原设），灵动而带有成双成对的双子气质",
+  "main_passive": {
+    "name": "双星同调",
+    "text": "你的连击攻击，每一段都享受连打加成（原本只加在第 1 段）。",
+    "effects": [],
+    "special": "gemini_chain_all_hits"
+  },
+  "companion_passive": {
+    "name": "成双之影",
+    "text": "每回合首次连打达到第 2 张时，获得 4 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "chain_reached:2",
+        "limit_per_turn": 1,
+        "effects": [
+          {
+            "op": "block",
+            "value": 4
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "改为：每回合首次连打达到第 2 张时，获得 6 点格挡并抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "chain_reached:2",
+        "limit_per_turn": 1,
+        "effects": [
+          {
+            "op": "block",
+            "value": 6
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ]
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "多段连击：0～1 费多段攻击垫高宝剑连打，主命被动让每一段都吃满加成。",
+    "乙": "回流转调：带回流的宝剑牌配合「转调」把连打接到圣杯上，切花色净化后再拿回收益。"
+  },
+  "cards": [
+    {
+      "id": "gemini_c01",
+      "name": "双芒轻刺",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 6 点伤害 2 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 8 点伤害 2 次。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 8,
+            "hits": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "粉金双色星芒化作一对轻巧风刃，交错掠过夜色",
+      "notes": "主命起始攻击牌（1/2），直接体现二段连击与主命被动的协同。"
+    },
+    {
+      "id": "gemini_c02",
+      "name": "猫影步",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 8 点格挡。抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 10 点格挡。抽 1 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 10
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "蓝紫猫耳少女轻跃于星轨之间，身后留下一道半透明残影",
+      "notes": "主命起始技能牌（2/2），兼具保命与延续连打的过牌能力。"
+    },
+    {
+      "id": "gemini_c03",
+      "name": "比翼双斩",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 0,
+      "keywords": [],
+      "text": "造成 2 点伤害 2 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 2,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "造成 3 点伤害 2 次。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 3,
+            "hits": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "两柄细剑如双燕并飞，一前一后切开气流",
+      "notes": "流派甲普通牌 1/3：0 费垫连打计数与吃满连打加成的核心小牌。"
+    },
+    {
+      "id": "gemini_c04",
+      "name": "星羽乱舞",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "对随机敌人造成 2 点伤害 3 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 2,
+          "hits": 3,
+          "target": "random"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "对随机敌人造成 3 点伤害 3 次。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 3,
+            "hits": 3,
+            "target": "random"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "粉紫光羽化作三道疾风剑气，在星幕间四散穿梭",
+      "notes": "流派甲普通牌 2/3：三段随机伤害，连打高时爆发可观。"
+    },
+    {
+      "id": "gemini_c05",
+      "name": "双子幻步",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。若当前连打至少 3 张，获得 1 层锋锐。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 3
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "sharpness",
+              "n": 1,
+              "target": "self"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 7 点格挡。若当前连打至少 3 张，获得 1 层锋锐。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "if",
+            "cond": {
+              "chain_gte": 3
+            },
+            "then": [
+              {
+                "op": "apply",
+                "status": "sharpness",
+                "n": 1,
+                "target": "self"
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "少女在双面镜前旋身起舞，剑锋掠过镜面泛起冷冽银光",
+      "notes": "流派甲普通牌 3/3：提供格挡并叠加锋锐，放大后续每段连击。审校：附带锋锐，格挡 6→5（升级 8→7），符合「附带效果主数值下调」。"
+    },
+    {
+      "id": "gemini_c06",
+      "name": "异瞳疾闪",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 3 点伤害 2 次。若当前连打至少 3 张，改为 3 次。",
+      "effects": [
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 3
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 3,
+              "hits": 3,
+              "target": "enemy"
+            }
+          ],
+          "else": [
+            {
+              "op": "damage",
+              "value": 3,
+              "hits": 2,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 4 点伤害 2 次。若当前连打至少 3 张，改为 3 次。",
+        "effects": [
+          {
+            "op": "if",
+            "cond": {
+              "chain_gte": 3
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 3,
+                "target": "enemy"
+              }
+            ],
+            "else": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 2,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "粉瞳与金瞳同时亮起，左剑破风、右剑追影，先后刺出成对剑光",
+      "notes": "流派甲罕见牌 1/2：高连打奖励型四段攻击，鼓励牌序安排。审校：原为两个 damage op，主命被动下连打 3 可打出 28 点，超模；改为单个 op 条件加段，连打 3 时约 21 点。"
+    },
+    {
+      "id": "gemini_c07",
+      "name": "双弦共鸣",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每回合首次连打达到第 3 张时，获得 1 点能量并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "chain_reached:3",
+          "limit_per_turn": 1,
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合首次连打达到第 3 张时，获得 1 点能量并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "chain_reached:3",
+            "limit_per_turn": 1,
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "两根发光星弦缠绕于剑柄之上，随着连击节拍交替震颤",
+      "notes": "流派甲罕见牌 2/2：将连打推进到第 3 张转化为额外费与过牌的续航引擎。"
+    },
+    {
+      "id": "gemini_c08",
+      "name": "终曲·双星落",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "rare",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [],
+      "text": "对所有敌人造成 3 点伤害 4 次。对所有敌人施加 1 层易伤。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 3,
+          "hits": 4,
+          "target": "all"
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 1,
+          "target": "all"
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "对所有敌人造成 4 点伤害 4 次。对所有敌人施加 2 层易伤。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 4,
+            "hits": 4,
+            "target": "all"
+          },
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 2,
+            "target": "all"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "蓝紫夜幕中双星并坠，粉金交织的星魂剑雨倾泻而下",
+      "notes": "流派甲稀有终点牌：群体四段连击配合易伤，连打拉满时具备清场与斩杀能力。"
+    },
+    {
+      "id": "gemini_c09",
+      "name": "水风交错",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 5 点伤害；若本回合打出过圣杯牌，改为 9 点。",
+      "effects": [
+        {
+          "op": "if",
+          "cond": {
+            "suit_played_this_turn": {
+              "suit": "cup",
+              "n": 1
+            }
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 9,
+              "hits": 1,
+              "target": "enemy"
+            }
+          ],
+          "else": [
+            {
+              "op": "damage",
+              "value": 5,
+              "hits": 1,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 6 点伤害；若本回合打出过圣杯牌，改为 11 点。",
+        "effects": [
+          {
+            "op": "if",
+            "cond": {
+              "suit_played_this_turn": {
+                "suit": "cup",
+                "n": 1
+              }
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 11,
+                "hits": 1,
+                "target": "enemy"
+              }
+            ],
+            "else": [
+              {
+                "op": "damage",
+                "value": 6,
+                "hits": 1,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "宝剑划破涟漪水面，飞溅的水珠在风中凝成第二道剑影",
+      "notes": "流派乙普通牌 1/3：混搭圣杯回流机制，鼓励先出圣杯牌后再接宝剑攻击。审校：合并为单个 damage op，避免连打加成重复结算；升级 7+5→6/11。"
+    },
+    {
+      "id": "gemini_c10",
+      "name": "双影择一",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。抽 1 张牌，然后弃 1 张牌。",
+      "effects": [
+        {
+          "op": "draw",
+          "n": 1
+        },
+        {
+          "op": "discard",
+          "n": 1,
+          "choose": true
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "回流。抽 2 张牌，然后弃 1 张牌。",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 2
+          },
+          {
+            "op": "discard",
+            "n": 1,
+            "choose": true
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "少女指尖轻点两张悬浮牌面，一张化作清风散去，一张落入掌心",
+      "notes": "流派乙普通牌 2/3：体现恋人「选择」牌义，过滤手牌寻找所需花色并推进净化。审校：删去 0 费净化进度 +1（不断宝剑连打就能推进净化，破坏核心取舍），保留「选择」滤牌。"
+    },
+    {
+      "id": "gemini_c11",
+      "name": "镜面转调",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。连打花色改为圣杯（不加计数）。若本回合已净化过敌人，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "chain_set",
+          "suit": "cup"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 8 点格挡。连打花色改为圣杯（不加计数）。若本回合已净化过敌人，获得 1 点能量。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          },
+          {
+            "op": "chain_set",
+            "suit": "cup"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "蓝紫剑刃映出圣杯倒影，风纹与水波在镜框边缘交融切换",
+      "notes": "流派乙普通牌 3/3：用 chain_set 保留当前连打计数并转入圣杯花色，解决切花色断连打的痛点。审校：三重效果，格挡 6→5（升级 9→8）。转调是流派乙的核心桥梁：本牌之后打圣杯牌不断连打。"
+    },
+    {
+      "id": "gemini_c12",
+      "name": "双生轮舞",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 3 点伤害 2 次；若本回合已净化过敌人，改为造成 3 点伤害 3 次并施加 1 层虚弱。",
+      "effects": [
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 3,
+              "hits": 3,
+              "target": "enemy"
+            },
+            {
+              "op": "apply",
+              "status": "weak",
+              "n": 1,
+              "target": "enemy"
+            }
+          ],
+          "else": [
+            {
+              "op": "damage",
+              "value": 3,
+              "hits": 2,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 4 点伤害 2 次；若本回合已净化过敌人，改为造成 4 点伤害 3 次并施加 2 层虚弱。",
+        "effects": [
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 3,
+                "target": "enemy"
+              },
+              {
+                "op": "apply",
+                "status": "weak",
+                "n": 2,
+                "target": "enemy"
+              }
+            ],
+            "else": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 2,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "双子剑影绕着正位光阵旋转切入，如成对飞燕比翼共舞",
+      "notes": "流派乙罕见牌 1/2：把净化收益转化为三段连击与虚弱控制。"
+    },
+    {
+      "id": "gemini_c13",
+      "name": "恋人的抉择",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合首次净化敌人时，抽 1 张牌并获得 1 点能量。每回合前 2 次打出圣杯牌时，获得 3 点格挡。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "draw",
+              "n": 1
+            },
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        },
+        {
+          "op": "hook",
+          "trigger": "suit_played:cup",
+          "effects": [
+            {
+              "op": "block",
+              "value": 3
+            }
+          ],
+          "limit_per_turn": 2
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每回合首次净化敌人时，抽 1 张牌并获得 1 点能量。每回合前 2 次打出圣杯牌时，获得 3 点格挡。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "draw",
+                "n": 1
+              },
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          },
+          {
+            "op": "hook",
+            "trigger": "suit_played:cup",
+            "effects": [
+              {
+                "op": "block",
+                "value": 3
+              }
+            ],
+            "limit_per_turn": 2
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "金色天平与双色丝带悬于星盘上方，宝剑与圣杯在两侧达成微妙平衡",
+      "notes": "流派乙罕见牌 2/2：二元双钩子能力，同时奖励主动切花色净化与抓圣杯公共牌。审校：多敌人时每次净化抽 2 回 1 过强，改为抽 1；圣杯格挡 4→3。"
+    },
+    {
+      "id": "gemini_c14",
+      "name": "双星合璧",
+      "pool": "character",
+      "owner": "gemini",
+      "suit": "sword",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "rare",
+      "type": "skill",
+      "cost": 2,
+      "keywords": [
+        "reflux",
+        "exhaust"
+      ],
+      "text": "回流。获得 8 格挡，本回合每打 1 牌 +2。目标净化 +1；本回合已净化则抽 1 得 1 能量。消耗。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8,
+          "plus_per": {
+            "source": "cards_played_this_turn",
+            "k": 2
+          }
+        },
+        {
+          "op": "purify_progress",
+          "n": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            },
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。获得 10 格挡，本回合每打 1 牌 +2。目标净化 +1；本回合已净化则抽 1 得 1 能量。消耗。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 10,
+            "plus_per": {
+              "source": "cards_played_this_turn",
+              "k": 2
+            }
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 1
+              },
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": [
+          "reflux",
+          "exhaust"
+        ]
+      },
+      "art_hint": "粉金与蓝紫两道星魂双影相拥合一，在牌桌上绽放正位光环",
+      "notes": "流派乙稀有终点牌：先推进净化再判定净化状态，可作为临门一脚完成净化并反哺能量与手牌，开启下半轮宝剑连打。审校：格挡基数 10→8；作为全角色唯一的净化进度牌之一，保留 +1 但带消耗。"
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "arcana": "I 魔术师",
+  "suit": "wand",
+  "axis": "wandA",
+  "look": "白龙角、星光龙翼、小蓝云团（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "万象启示",
+    "text": "每回合打出的第 1 张牌可视为任意花色。每回合首次打出能力牌时，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "power_played",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": "chatgpt_first_card_any_suit"
+  },
+  "companion_passive": {
+    "name": "万全行囊",
+    "text": "每场战斗开始时，抽 2 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 2
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "每场战斗开始时，抽 2 张牌并获得 1 点能量。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 2
+          },
+          {
+            "op": "energy",
+            "n": 1
+          }
+        ]
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "星火咏唱：多打能力牌，叠高咏唱牌数值。",
+    "乙": "戏法净化：用权杖牌变出星币，切星币花色净化，再吃净化回报。"
+  },
+  "cards": [
+    {
+      "id": "chatgpt_c01",
+      "name": "燃星法印",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "basic",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 1 层锋锐和 6 点格挡。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "sharpness",
+          "n": 1,
+          "target": "self"
+        },
+        {
+          "op": "block",
+          "value": 6
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 1 层锋锐和 8 点格挡。",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          },
+          {
+            "op": "block",
+            "value": 8
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "悬浮在蓝白色云团上的赤金法印，正点燃杖尖微光",
+      "notes": "主命起始牌 1/2：开局即提供 1 张能力牌，点亮咏唱与主命被动。"
+    },
+    {
+      "id": "chatgpt_c02",
+      "name": "魔杖弹幕",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "chant"
+      ],
+      "text": "咏唱。造成 8 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 8,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "咏唱。造成 9 点伤害。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 9,
+            "hits": 1,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "chant"
+        ]
+      },
+      "art_hint": "星光龙翼掠过时带出的数道金色火矢",
+      "notes": "主命起始牌 2/2：咏唱基础攻击。"
+    },
+    {
+      "id": "chatgpt_c03",
+      "name": "星芒护幕",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "chant"
+      ],
+      "text": "咏唱。获得 4 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 4
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "咏唱。获得 6 点格挡。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 6
+          }
+        ],
+        "keywords": [
+          "chant"
+        ]
+      },
+      "art_hint": "一团软绵小蓝云散开成半透明星辉光幕",
+      "notes": "流派甲普通 1/3：0 费咏唱格挡，能力牌越多越厚。"
+    },
+    {
+      "id": "chatgpt_c04",
+      "name": "炽焰飞弹",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "chant"
+      ],
+      "text": "咏唱。造成 3 点伤害。若本场已打出至少 2 张能力牌，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 3,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "powers_played_gte": 2
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "咏唱。造成 5 点伤害。若本场已打出至少 2 张能力牌，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 5,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "powers_played_gte": 2
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "chant"
+        ]
+      },
+      "art_hint": "从白龙角尖迸射而出的炽烈星焰弹",
+      "notes": "流派甲普通 2/3：咏唱攻击，中后期附带过牌。"
+    },
+    {
+      "id": "chatgpt_c05",
+      "name": "云端壁垒",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "common",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合开始时，获得 1 点格挡。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "block",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合开始时，获得 2 点格挡。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "block",
+                "value": 2
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "环绕牌桌缓缓盘旋的几朵星光小蓝云",
+      "notes": "流派甲普通 3/3：廉价能力牌，给咏唱计数；升级 0 费。"
+    },
+    {
+      "id": "chatgpt_c06",
+      "name": "魔力回响",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每回合第 1 次打出能力牌时，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "power_played",
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合第 1 次打出能力牌时，获得 1 点能量。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "power_played",
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "两枚互相映照的琉璃权杖微缩星环",
+      "notes": "流派甲罕见 1/2：能力牌回费；打出本牌时不触发自身。"
+    },
+    {
+      "id": "chatgpt_c07",
+      "name": "星焰齐鸣",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "chant"
+      ],
+      "text": "咏唱。对所有敌人造成 5 点伤害。若本场已打出至少 2 张能力牌，给予所有敌人 1 层易伤。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "all"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "powers_played_gte": 2
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "vulnerable",
+              "n": 1,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "咏唱。对所有敌人造成 7 点伤害。若本场已打出至少 2 张能力牌，给予所有敌人 1 层易伤。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "all"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "powers_played_gte": 2
+            },
+            "then": [
+              {
+                "op": "apply",
+                "status": "vulnerable",
+                "n": 1,
+                "target": "all"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "chant"
+        ]
+      },
+      "art_hint": "双翼舒展于夜空，洒下覆盖整张牌桌的金色星雨",
+      "notes": "流派甲罕见 2/2：咏唱群攻。"
+    },
+    {
+      "id": "chatgpt_c08",
+      "name": "万象真言",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "wandA",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "获得 1 层锋锐和 1 层坚毅。每回合开始时，获得 1 点格挡，本场每打出过 1 张能力牌再 +1。",
+      "effects": [
+        {
+          "op": "apply",
+          "status": "sharpness",
+          "n": 1,
+          "target": "self"
+        },
+        {
+          "op": "apply",
+          "status": "resolve",
+          "n": 1,
+          "target": "self"
+        },
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "block",
+              "value": 1,
+              "plus_per": {
+                "source": "powers_played",
+                "k": 1
+              }
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 1 层锋锐和 1 层坚毅。每回合开始时，获得 1 点格挡，本场每打出过 1 张能力牌再 +1。",
+        "effects": [
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 1,
+            "target": "self"
+          },
+          {
+            "op": "apply",
+            "status": "resolve",
+            "n": 1,
+            "target": "self"
+          },
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "block",
+                "value": 1,
+                "plus_per": {
+                  "source": "powers_played",
+                  "k": 1
+                }
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "头戴白龙角、张开星光龙翼的魔术师托起四元素微缩星盘，自信微笑",
+      "notes": "流派甲稀有终点：能力牌数量转化为攻防双增益。审校：删去每回合抽 1，避免与主命过牌叠加超模。"
+    },
+    {
+      "id": "chatgpt_c09",
+      "name": "星云占匣",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 3 点格挡。将 1 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 3
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 5 点格挡。将 1 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "嵌着星象铜锁的小蓝云匣微启，映出即将翻开的牌角",
+      "notes": "流派乙普通 1/3：星币是星币花色，可直接用来净化土元素敌人，但会打断权杖连打。"
+    },
+    {
+      "id": "chatgpt_c10",
+      "name": "戏法飞币",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 4 点伤害。若本回合打出过星币牌，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 4,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "suit_played_this_turn": {
+              "suit": "coin",
+              "n": 1
+            }
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 6 点伤害。若本回合打出过星币牌，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 6,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "suit_played_this_turn": {
+                "suit": "coin",
+                "n": 1
+              }
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "指尖轻弹火漆权杖，火花中凭空飞出一枚金星币",
+      "notes": "流派乙普通 2/3：奖励本回合切过星币花色。"
+    },
+    {
+      "id": "chatgpt_c11",
+      "name": "万相调律",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "exhaust"
+      ],
+      "text": "占卜 2。使目标净化进度 +1。消耗。",
+      "effects": [
+        {
+          "op": "scry",
+          "n": 2
+        },
+        {
+          "op": "purify_progress",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "占卜 3。使目标净化进度 +1。给予目标 1 层虚弱。消耗。",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 3
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "apply",
+            "status": "weak",
+            "n": 1,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "exhaust"
+        ]
+      },
+      "art_hint": "四色星砂在法杖顶端汇成细流，轻触逆位牌面",
+      "notes": "流派乙普通 3/3：一次性净化戏法。审校：加消耗，防止 0 费无限推进净化、绕开切花色取舍。"
+    },
+    {
+      "id": "chatgpt_c12",
+      "name": "破妄幻戏",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 5 点伤害。若本回合已净化过敌人，将 1 张「星币」加入手牌并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 1,
+              "to": "hand"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 7 点伤害。若本回合已净化过敌人，将 2 张「星币」加入手牌并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 2,
+                "to": "hand"
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "逆位暗影翻正的瞬间，星光龙翼切开光幕",
+      "notes": "流派乙罕见 1/2：净化回报。"
+    },
+    {
+      "id": "chatgpt_c13",
+      "name": "蓝云百宝袋",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "占卜 3。将 2 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "scry",
+          "n": 3
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 2,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "占卜 3。将 3 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 3
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 3,
+            "to": "hand"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "鼓囊囊的星蓝云团抖落出星币与预兆牌页",
+      "notes": "流派乙罕见 2/2：一次凑够普通土元素敌人的净化张数。"
+    },
+    {
+      "id": "chatgpt_c14",
+      "name": "四象天幕",
+      "pool": "character",
+      "owner": "chatgpt",
+      "suit": "wand",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 3,
+      "keywords": [],
+      "text": "每回合开始时，将 1 张「星币」加入手牌。每回合首次净化敌人时，获得 1 点能量并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 1,
+              "to": "hand"
+            }
+          ]
+        },
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "每回合开始时，将 1 张「星币」加入手牌。每回合首次净化敌人时，获得 1 点能量并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 1,
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "魔术师展开星光龙翼主持占卜台，风火水土四器在金幕前齐鸣",
+      "notes": "流派乙稀有终点：把切花色净化变成能量与过牌。"
+    }
+  ]
+}

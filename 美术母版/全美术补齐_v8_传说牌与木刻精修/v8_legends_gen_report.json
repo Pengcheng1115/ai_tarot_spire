@@ -1,0 +1,220 @@
+{
+  "updated_at": "2026-11-22T08:02:02.381423+00:00",
+  "kind": "legends",
+  "project_id": "gen-lang-client-0965932809",
+  "location": "global",
+  "gen_model": "gemini-nano-banana-2.1",
+  "qa_model": "gemini-3-flash-preview",
+  "concurrency": 1,
+  "style_refs": [
+    "v5_43_sword_06.png",
+    "claude.png"
+  ],
+  "global_budget_cap_usd": 1.65,
+  "global_spent_usd": 0.537939,
+  "global_remaining_usd": 1.112061,
+  "task_gen_cost_usd": 0.289848,
+  "task_qa_cost_usd": 0.012757,
+  "task_total_cost_usd": 0.302605,
+  "stopped_reason": "",
+  "total_target": 4,
+  "generated": 4,
+  "results": [
+    {
+      "id": "legend_chariot",
+      "code": "legend_chariot",
+      "title": "战车·正位 (The Chariot)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v8_传说牌与木刻精修\\raw\\legend_chariot.png",
+      "bytes": 1991062,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072941,
+      "qa_cost_usd": 0.00279,
+      "total_cost_usd": 0.075731,
+      "errors": [],
+      "elapsed_s": 31.99,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1991062,
+          "gen_usage": {
+            "prompt_tokens": 2866,
+            "thoughts_tokens": 1436,
+            "cost_usd": 0.072941
+          },
+          "qa_usage": {
+            "prompt_tokens": 1542,
+            "candidates_tokens": 177,
+            "thoughts_tokens": 496,
+            "cost_usd": 0.00279
+          },
+          "qa": {
+            "is_dark_gothic_painterly_not_anime": true,
+            "has_border_or_corner_filigree": false,
+            "has_text_or_roman_numeral": false,
+            "is_dominant_closeup_not_distant_tiny": true,
+            "top_headroom_unclipped": true,
+            "matches_scene_no_extra_crowd_or_limbs": true,
+            "passed": true,
+            "reason": "The illustration perfectly follows the prompt: it is a dark gothic painterly close-up of the Chariot tarot card with no borders, text, or numerals. The compositions includes the specified obsidian and silver sphinxes, gold reins, spear, and starry canopy without any clipping or extraneous elements."
+          }
+        }
+      ]
+    },
+    {
+      "id": "legend_death",
+      "code": "legend_death",
+      "title": "死神·正位 (Death)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v8_传说牌与木刻精修\\raw\\legend_death.png",
+      "bytes": 1845851,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.070991,
+      "qa_cost_usd": 0.003037,
+      "total_cost_usd": 0.074028,
+      "errors": [],
+      "elapsed_s": 33.28,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1845851,
+          "gen_usage": {
+            "prompt_tokens": 2909,
+            "thoughts_tokens": 779,
+            "cost_usd": 0.070991
+          },
+          "qa_usage": {
+            "prompt_tokens": 1557,
+            "candidates_tokens": 173,
+            "thoughts_tokens": 580,
+            "cost_usd": 0.003037
+          },
+          "qa": {
+            "is_dark_gothic_painterly_not_anime": true,
+            "has_border_or_corner_filigree": false,
+            "has_text_or_roman_numeral": false,
+            "is_dominant_closeup_not_distant_tiny": true,
+            "top_headroom_unclipped": true,
+            "matches_scene_no_extra_crowd_or_limbs": true,
+            "passed": true,
+            "reason": "The illustration successfully captures the requested dark gothic painterly style with a strong medium close-up focus on the knight and horse. It strictly adheres to the scene requirements, excluding all forbidden elements like borders, text, and extra background characters, while keeping the top finial intact."
+          }
+        }
+      ]
+    },
+    {
+      "id": "legend_emperor",
+      "code": "legend_emperor",
+      "title": "皇帝·正位 (The Emperor)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v8_传说牌与木刻精修\\raw\\legend_emperor.png",
+      "bytes": 2009278,
+      "attempts": 1,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073038,
+      "qa_cost_usd": 0.003383,
+      "total_cost_usd": 0.076421,
+      "errors": [
+        "429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-"
+      ],
+      "elapsed_s": 72.27,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 2009278,
+          "gen_usage": {
+            "prompt_tokens": 2880,
+            "thoughts_tokens": 1466,
+            "cost_usd": 0.073038
+          },
+          "qa_usage": {
+            "prompt_tokens": 1545,
+            "candidates_tokens": 177,
+            "thoughts_tokens": 693,
+            "cost_usd": 0.003383
+          },
+          "qa": {
+            "is_dark_gothic_painterly_not_anime": true,
+            "has_border_or_corner_filigree": false,
+            "has_text_or_roman_numeral": false,
+            "is_dominant_closeup_not_distant_tiny": true,
+            "top_headroom_unclipped": true,
+            "matches_scene_no_extra_crowd_or_limbs": true,
+            "passed": true,
+            "reason": "The image perfectly matches the requested dark gothic painterly style with no borders, text, or flourishes. The Emperor is the dominant foreground subject with unclipped headroom, and all specific items like the Ankh scepter, orb, and ram-head throne are present with no extra limbs or people."
+          }
+        }
+      ]
+    },
+    {
+      "id": "legend_tower",
+      "code": "legend_tower",
+      "title": "高塔·正位 (The Tower)",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v8_传说牌与木刻精修\\raw\\legend_tower.png",
+      "bytes": 1853601,
+      "attempts": 1,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072878,
+      "qa_cost_usd": 0.003547,
+      "total_cost_usd": 0.076425,
+      "errors": [
+        "429: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-"
+      ],
+      "elapsed_s": 66.88,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_43_sword_06.png",
+            "claude.png"
+          ],
+          "bytes": 1853601,
+          "gen_usage": {
+            "prompt_tokens": 2848,
+            "thoughts_tokens": 1418,
+            "cost_usd": 0.072878
+          },
+          "qa_usage": {
+            "prompt_tokens": 1526,
+            "candidates_tokens": 170,
+            "thoughts_tokens": 758,
+            "cost_usd": 0.003547
+          },
+          "qa": {
+            "is_dark_gothic_painterly_not_anime": true,
+            "has_border_or_corner_filigree": false,
+            "has_text_or_roman_numeral": false,
+            "is_dominant_closeup_not_distant_tiny": true,
+            "top_headroom_unclipped": true,
+            "matches_scene_no_extra_crowd_or_limbs": true,
+            "passed": true,
+            "reason": "The illustration perfectly adheres to all criteria: it features a dominant close-up of a stone tower split by lightning with a flying crown, matches the dark gothic painterly aesthetic without being anime, and contains no borders, text, or extra figures like falling people."
+          }
+        }
+      ]
+    }
+  ]
+}

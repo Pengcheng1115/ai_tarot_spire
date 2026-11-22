@@ -1,0 +1,659 @@
+[
+  {
+    "id": "evt_act1_unclosed_ledger",
+    "name": "未合上的遗嘱",
+    "act": [1],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "街角石桌上摊着一叠早已泛黄的契约，墨迹却像刚写下般湿润。守桌的幽影低声叹息，说这一页若不划上句点，便永远翻不过去。",
+    "options": [
+      {
+        "label": "收下桌角的旅费",
+        "result_text": "你将散落的星尘拢入怀中，旧纸终于安稳地合拢。",
+        "outcomes": [
+          { "op": "gain_gold", "n": 40 }
+        ]
+      },
+      {
+        "label": "抄录一页基础技法",
+        "result_text": "你挑出最朴实的一页折好收起，指尖沾了一丝微凉的风。",
+        "outcomes": [
+          { "op": "add_card", "pool": "public", "rarity": "common" }
+        ]
+      },
+      {
+        "label": "为破损的封面修补一笔",
+        "result_text": "你在空白处点亮微光，牌组里一张旧牌也随之焕然一新。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 1, "random": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act1_withered_spring",
+    "name": "停流的浅泉",
+    "act": [1],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "枯枝掩映的泉眼不再向外涌水，水面像一面凝固的青铜镜，倒映着逆转的星轨。几枚失去光泽的星石沉在浅底，等待旅人唤醒。",
+    "options": [
+      {
+        "label": "掬一捧静水润喉",
+        "result_text": "微凉的泉水滑过喉间，旅途的疲惫消散了不少。",
+        "outcomes": [
+          { "op": "heal", "n": 14 }
+        ]
+      },
+      {
+        "label": "打捞泉底的符石",
+        "result_text": "你伸手探入浅泉，指尖触到一枚尚有余温的占星符石。",
+        "outcomes": [
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "绕泉而行",
+        "result_text": "你不愿惊动这片静止的水面，悄然离开。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_act1_dusty_tarot_stall",
+    "name": "褪色牌摊",
+    "act": [1],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "雾气尽头摆着一张铺着深蓝绒布的木桌，摊主只留下一张字条：「无人问卜已久，若你愿带走一样物件，便算它重新启程。」",
+    "options": [
+      {
+        "label": "花 35 星尘买下一枚旧铜章",
+        "result_text": "你放下星尘，从绒布角落拾起一枚刻痕清晰的星盘铭章。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 35 },
+          { "op": "add_relic", "rarity": "common" }
+        ]
+      },
+      {
+        "label": "抽取一张罕见小阿卡纳",
+        "result_text": "一张边缘闪着金光的牌自动滑入你掌心。",
+        "outcomes": [
+          { "op": "add_card", "pool": "public", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "留下 1 张多余的牌作伴",
+        "result_text": "你将手头一张累赘的牌压在镇纸下，行囊轻快了许多。",
+        "outcomes": [
+          { "op": "remove_card" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act1_scavenger_bell",
+    "name": "不肯敲响的丧钟",
+    "act": [1],
+    "kind": "reversed",
+    "cameo": null,
+    "main_only": null,
+    "text": "废墟钟楼里悬着一口无舌铜钟，阴影缠绕着钟绳，拒绝任何事物迎向终结。只要强行拉响它，凝固在钟壁上的宝物便会震落，但反震也会伤及血肉。",
+    "options": [
+      {
+        "label": "强行拉动钟绳（失去 8 点生命，获得 1 个罕见铭章）",
+        "result_text": "沉闷的嗡鸣震得你虎口发麻，一块黑金铭章从钟顶震落。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 8 },
+          { "op": "add_relic", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "刮下钟壁的星金屑（失去 5 点生命，获得 65 星尘）",
+        "result_text": "冰冷的暗刺划破掌心，你却抓住了满满一把闪耀的星尘。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 5 },
+          { "op": "gain_gold", "n": 65 }
+        ]
+      },
+      {
+        "label": "退回台阶之下",
+        "result_text": "你松开手，让铜钟继续悬在无声的停滞之中。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_act2_leaning_spire",
+    "name": "倾斜的石阶",
+    "act": [2],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "半空中的螺旋石阶悬在风里，每一级石砖都只剩一半嵌在墙中。阶顶的壁龛里放着旅人遗落的补给，在整座高塔再度下沉前，你还有一次取舍的机会。",
+    "options": [
+      {
+        "label": "攀至壁龛取走秘药与符石",
+        "result_text": "你稳住呼吸跃上高处，恢复了些许体力，并带走了一枚符石。",
+        "outcomes": [
+          { "op": "heal", "n": 10 },
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "临摹壁龛旁的星象刻纹",
+        "result_text": "火光映出古旧的纹路，你借此锤炼了手中的卡牌。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 1, "random": false }
+        ]
+      },
+      {
+        "label": "搜寻台阶缝隙的星尘",
+        "result_text": "你在摇晃的砖缝间拾起一袋沉甸甸的星尘。",
+        "outcomes": [
+          { "op": "gain_gold", "n": 55 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act2_suspended_brazier",
+    "name": "悬火长廊",
+    "act": [2],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "长廊两侧的青铜火盆悬停在半空，火苗既不熄灭也不蔓延，仿佛被无形之手按住了崩塌的瞬间。微温的余烬正安静地等待献出旧物的人。",
+    "options": [
+      {
+        "label": "投入 1 张牌作为薪柴",
+        "result_text": "旧牌化作一缕青烟消散，你的牌组更加纯粹凝练。",
+        "outcomes": [
+          { "op": "remove_card" }
+        ]
+      },
+      {
+        "label": "花 55 星尘淬炼两张牌",
+        "result_text": "星尘洒入火盆，跃起的蓝焰随机强化了你牌组中的两张牌。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 55 },
+          { "op": "upgrade_card", "n": 2, "random": true }
+        ]
+      },
+      {
+        "label": "借火光小憩片刻",
+        "result_text": "暖意烘去了一身寒气，伤口渐渐愈合。",
+        "outcomes": [
+          { "op": "heal", "n": 18 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act2_cracked_scaffold",
+    "name": "待塌的脚手架",
+    "act": [2],
+    "kind": "reversed",
+    "cameo": null,
+    "main_only": null,
+    "text": "一根承重石梁发出令人牙酸的咯吱声，下面压着一只闪着星彩的秘匣。高塔总是把崩塌推迟到下一秒，但没人知道下一秒是不是现在。",
+    "options": [
+      {
+        "label": "冒着落石强取秘匣（失去 12 点生命，获得 1 张稀有公共牌）",
+        "result_text": "碎石擦过肩头砸落，你紧抱着完好无损的秘匣滚出烟尘。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 12 },
+          { "op": "add_card", "pool": "public", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "撬下梁上的黑金铜章（失去 6 点最大生命，获得 1 个罕见铭章）",
+        "result_text": "脚手架在你身后轰然倾斜，沉重的压迫感留在了胸口，但铜章已入手中。",
+        "outcomes": [
+          { "op": "max_hp", "n": -6 },
+          { "op": "add_relic", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "远离危墙",
+        "result_text": "你转身离开，几息之后身后传来碎砖坠落的巨响。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_act2_sealed_ember",
+    "name": "封存的劫灰",
+    "act": [2],
+    "kind": "reversed",
+    "cameo": null,
+    "main_only": null,
+    "text": "一尊未曾落成的高塔模型被封在黑曜石罩里，里面锁着炽热而混乱的执念。打碎石罩就能夺取其中的星辉重宝，却也会被残存的负念缠身。",
+    "options": [
+      {
+        "label": "击碎石罩夺取星盘铭章（获得 1 个稀有铭章，加入诅咒「执念」）",
+        "result_text": "黑曜石应声裂开，华贵的铭章落入掌心，一缕沉重的执念也攀上了牌背。",
+        "outcomes": [
+          { "op": "add_relic", "rarity": "rare" },
+          { "op": "add_curse", "card_id": "curse_obsession" }
+        ]
+      },
+      {
+        "label": "只取罩座边缘的星尘（获得 75 星尘，加入诅咒「迷惘」）",
+        "result_text": "你剥下底座厚实的星金，耳边却响起散不去的低语。",
+        "outcomes": [
+          { "op": "gain_gold", "n": 75 },
+          { "op": "add_curse", "card_id": "curse_confusion" }
+        ]
+      },
+      {
+        "label": "保持石罩完整",
+        "result_text": "你按捺住好奇，绕过黑曜石罩继续前行。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_act3_unfinished_circle",
+    "name": "差一笔的星环",
+    "act": [3],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "地面上刻着一座巨大的黄金星环，唯独最后一道弧线始终无法闭合，像所有走到终点前便戛然而止的旅途。星环中心静静浮着几件等待托付的礼物。",
+    "options": [
+      {
+        "label": "献上 70 星尘补全弧线",
+        "result_text": "星尘填满缺口，光环刹那亮起，为你铸出一枚稀有的星盘铭章。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 70 },
+          { "op": "add_relic", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "在星环内擦去一张多余之牌",
+        "result_text": "光环吞没了那张不再需要的牌，你的步履从未如此轻盈。",
+        "outcomes": [
+          { "op": "remove_card" }
+        ]
+      },
+      {
+        "label": "汲取环中残余的星辉",
+        "result_text": "温暖的光流包裹全身，伤势平复，体魄也更加坚韧。",
+        "outcomes": [
+          { "op": "heal", "n": 20 },
+          { "op": "max_hp", "n": 4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act3_echo_corridor",
+    "name": "重演长廊",
+    "act": [3],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "两侧的水晶柱不断重放着你一路走来的片段，每当画面接近终点便又倒回开端。你看着从前的自己，忽然看清了牌组中尚未发挥的潜能。",
+    "options": [
+      {
+        "label": "重温初途，锤炼两张牌",
+        "result_text": "过往的战斗在眼前闪回，两张牌在共鸣中升华为更强的形态。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 2, "random": false }
+        ]
+      },
+      {
+        "label": "从回响中拾起主命的稀有牌",
+        "result_text": "长廊尽头亮起熟悉的星色，一张稀有的主命专属牌映入眼帘。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "带走两枚应急符石",
+        "result_text": "水晶柱旁整整齐齐地放着两枚闪光的符石，你顺手收入托盘。",
+        "outcomes": [
+          { "op": "add_rune" },
+          { "op": "add_rune" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_act3_zero_milestone",
+    "name": "第零号界碑",
+    "act": [3],
+    "kind": "upright",
+    "cameo": null,
+    "main_only": null,
+    "text": "狂风尽头立着一块无字石碑，正面刻着「XXI」，背面却是一枚淡淡的「0」。原来终点与起点本就相接，只是还差最后一次正位的翻转。",
+    "options": [
+      {
+        "label": "抚平界碑上的裂纹",
+        "result_text": "微光从你掌心透入石碑，你感到生命上限得到了拓宽，伤势也大为好转。",
+        "outcomes": [
+          { "op": "max_hp", "n": 8 },
+          { "op": "heal", "n": 16 }
+        ]
+      },
+      {
+        "label": "花 80 星尘换取一枚罕见铭章与符石",
+        "result_text": "界碑底座悄然弹开暗格，里面的黑金铭章与符石正合你意。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 80 },
+          { "op": "add_relic", "rarity": "uncommon" },
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "独自静立片刻",
+        "result_text": "你在碑前整理思绪，随即迈向最后的决战。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_act3_looping_hourglass",
+    "name": "逆转终局的沙漏",
+    "act": [3],
+    "kind": "reversed",
+    "cameo": null,
+    "main_only": null,
+    "text": "一座倒悬的巨型沙漏正在将落尽的星沙强行吸回顶端，阻止一切真正抵达圆满。若想在终幕前再进一步，就必须向这枚执拗的沙漏支付代价。",
+    "options": [
+      {
+        "label": "以精血为引，换取稀有铭章（失去 16 点生命，获得 1 个稀有铭章）",
+        "result_text": "沙漏吞下你的血珠后暂缓了倒流，一枚罕见的稀有铭章落入盘中。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 16 },
+          { "op": "add_relic", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "以过往记忆作质，重整牌组（失去 8 点最大生命，删 1 张牌并获 100 星尘）",
+        "result_text": "一段记忆随星沙消散，你删去了冗杂的牌，并收获了丰厚的星尘。",
+        "outcomes": [
+          { "op": "max_hp", "n": -8 },
+          { "op": "remove_card" },
+          { "op": "gain_gold", "n": 100 }
+        ]
+      },
+      {
+        "label": "任由沙漏自转",
+        "result_text": "你不愿被卷入无止境的循环，果断转身离去。",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_main_gemini",
+    "name": "双影镜前",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "gemini",
+    "text": "镜廊里并排立着两面银框长镜，蓝紫猫耳的少女歪着头，粉金异色的双瞳在镜光里笑得狡黠。她把两柄风剑轻轻一碰：「别总想着选哪一边嘛——要是两份心意一起出手，岂不是更痛快？」",
+    "options": [
+      {
+        "label": "「我要两份风声一起响起」",
+        "result_text": "Gemini 笑着拍手，替你寻来一张契合连击节奏的主命罕见牌。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "「把现有的剑刃磨得更快」",
+        "result_text": "双剑交错擦出星火，你牌组中随机两张牌得到了升级。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 2, "random": true }
+        ]
+      },
+      {
+        "label": "「先在镜前歇一口气」",
+        "result_text": "她收起剑刃坐在桌沿陪你喘息，风拂过时伤口也愈合了些。",
+        "outcomes": [
+          { "op": "heal", "n": 15 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_glm",
+    "name": "无偏之秤",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "glm",
+    "text": "审讯庭旧址中央悬着一架黄铜天平，智谱 GLM 站在一侧，指尖正把刻满细密法印的卷宗理得齐齐整整。她抬头看向你：「凡事讲究分量对等。你若想让剑锋落得更准，得先决定把哪一端放上去。」",
+    "options": [
+      {
+        "label": "在秤盘放上 40 星尘，求一枚印章",
+        "result_text": "天平两边缓缓持平，GLM 颔首，将一枚罕见星盘铭章递给你。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 40 },
+          { "op": "add_relic", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "裁去牌组里失衡的冗余",
+        "result_text": "剑光利落地划过，一张不合章法的牌被从牌组中剔除。",
+        "outcomes": [
+          { "op": "remove_card" }
+        ]
+      },
+      {
+        "label": "受领一张裁决秘卷",
+        "result_text": "她把一份署好印记的罕见角色牌交到你手中。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_kimi",
+    "name": "月湾潮信",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "kimi",
+    "text": "雾气笼罩的浅湾静谧无声，一轮银月正从水面缓缓升起。Kimi 赤足站在微凉的浅滩上，捧着盛满月光的银杯轻声说道：「不必急着一次倒尽所有水。等潮汐一寸寸涨满，水面自然会替你回应。」",
+    "options": [
+      {
+        "label": "随月色静候第一波满潮",
+        "result_text": "银潮漫过脚踝又缓缓退去，留下一张闪着水光的罕见角色牌。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "借月光洗涤旧伤并拾取符石",
+        "result_text": "清凉的潮水裹住伤口，你的生命恢复，手边还多了一枚水色符石。",
+        "outcomes": [
+          { "op": "heal", "n": 12 },
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "让月辉浸润一张手牌",
+        "result_text": "圣杯里的清辉倾注在牌面上，你选中的 1 张牌获得了升级。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 1, "random": false }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_deepseek",
+    "name": "星井清漪",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "deepseek",
+    "text": "荒原上一口不起眼的小石井却清澈见底，倒映着整片夜空的星辰。娇小的 DeepSeek 坐在井沿晃着双腿，手里端着一只小小的银杯：「水不在深，流得通畅就好。空出来的杯子，才装得下新的星光呀。」",
+    "options": [
+      {
+        "label": "腾空冗牌，让水流顺畅",
+        "result_text": "她轻轻一点水面，替你洗去 1 张多余的牌，井底还泛起些许星尘。",
+        "outcomes": [
+          { "op": "remove_card" },
+          { "op": "gain_gold", "n": 25 }
+        ]
+      },
+      {
+        "label": "打捞井中凝结的星露",
+        "result_text": "小 DeepSeek 垫脚递给你一枚澄澈的符石，并补全了你的体力。",
+        "outcomes": [
+          { "op": "add_rune" },
+          { "op": "heal", "n": 10 }
+        ]
+      },
+      {
+        "label": "掬一捧星水映出新牌",
+        "result_text": "星辰在水波里聚拢成牌影，你获得了一张罕见的角色牌。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_chatgpt",
+    "name": "万象案台",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "chatgpt",
+    "text": "帷幕后的黑胡桃木长桌上摆齐了宝剑、圣杯、权杖与星币四件法器。ChatGPT 手持点燃的星木权杖，朝你行了一个游刃有余的礼：「万般花色本出同源。只要起手的那一笔点对了火，后面什么阵势都能接得上。」",
+    "options": [
+      {
+        "label": "领受一套完整的法器祝祷",
+        "result_text": "四件法器同时泛起微光，一张稀有的魔术师角色牌悄然落入牌组。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "请她微调你的牌组结构",
+        "result_text": "权杖轻点牌面，你选中的 1 张牌获得升级，还附带一枚占星符石。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 1, "random": false },
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "取走桌面备用的星尘",
+        "result_text": "她笑着把桌上几枚备用的星金币推到你面前。",
+        "outcomes": [
+          { "op": "gain_gold", "n": 50 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_claude",
+    "name": "驯火之手",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "claude",
+    "text": "炉火旁，一团躁动的赤焰正低伏在 Claude 掌心下，被她温和而坚定地安抚下来。她抬头对你柔和一笑：「真正的力量从不急于一时烧尽。留在手里细细打磨，到该出手的那一刻，它会比任何火焰都稳。」",
+    "options": [
+      {
+        "label": "潜心锤炼手头最关键的一张牌",
+        "result_text": "温润的火光久久不散，你挑选的 1 张牌得到了扎实升级，疲惫也消去大半。",
+        "outcomes": [
+          { "op": "upgrade_card", "n": 1, "random": false },
+          { "op": "heal", "n": 10 }
+        ]
+      },
+      {
+        "label": "承接一份沉稳蓄势的秘传",
+        "result_text": "她将火种仔细封入卡背，你获得了一张罕见的角色牌。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" }
+        ]
+      },
+      {
+        "label": "静坐调息，固本培元",
+        "result_text": "炉火驱散了寒意，你的生命上限小幅提高，精神饱满。",
+        "outcomes": [
+          { "op": "max_hp", "n": 5 },
+          { "op": "heal", "n": 12 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_main_grok",
+    "name": "金链与暗契",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "grok",
+    "text": "暗红的烛火摇曳不定，Grok 懒洋洋地把一串冰凉的金链绕在指尖转圈，眼神里带着几分挑衅：「规规矩矩攒到结局多无聊？敢不敢划破一点皮肉，现在就从我这儿把好东西直接拿走？」",
+    "options": [
+      {
+        "label": "「成交，拿最狠的那张牌来」（失去 10 点生命，获 1 张稀有角色牌）",
+        "result_text": "指尖渗出的血珠点亮了星币纹章，Grok 吹了声口哨，把一张稀有角色牌甩给你。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 10 },
+          { "op": "add_card", "pool": "character", "rarity": "rare" }
+        ]
+      },
+      {
+        "label": "「换一枚压阵的铁章」（失去 8 点生命，获 1 个罕见铭章与 35 星尘）",
+        "result_text": "疼痛换来了实打实的筹码，你收起了铭章与沉甸甸的星尘。",
+        "outcomes": [
+          { "op": "lose_hp", "n": 8 },
+          { "op": "add_relic", "rarity": "uncommon" },
+          { "op": "gain_gold", "n": 35 }
+        ]
+      },
+      {
+        "label": "「今天不想签契约」",
+        "result_text": "Grok 耸耸肩收起金链：「胆小鬼，下次别错过了。」",
+        "outcomes": []
+      }
+    ]
+  },
+  {
+    "id": "evt_main_qwen",
+    "name": "转轮占台",
+    "act": [1, 2, 3],
+    "kind": "main_only",
+    "cameo": null,
+    "main_only": "qwen",
+    "text": "一座镶满星币刻度的黄金轮盘正伴着清脆的机括声缓缓转动。千问 Qwen 立在轮盘旁，随手抛接一枚亮闪闪的星金币：「轮盘转到哪一格并非全凭运气——提前看清接下来的牌序，每一枚星币都会落在对的位置。」",
+    "options": [
+      {
+        "label": "随轮盘停驻，领走一张运势牌",
+        "result_text": "指针恰好停在星币位，你获得了一张罕见的角色牌与些许星尘。",
+        "outcomes": [
+          { "op": "add_card", "pool": "character", "rarity": "uncommon" },
+          { "op": "gain_gold", "n": 25 }
+        ]
+      },
+      {
+        "label": "花 30 星尘转动秘轮",
+        "result_text": "轮盘吐出一枚精巧的罕见星盘铭章，还附赠了一枚占星符石。",
+        "outcomes": [
+          { "op": "lose_gold", "n": 30 },
+          { "op": "add_relic", "rarity": "uncommon" },
+          { "op": "add_rune" }
+        ]
+      },
+      {
+        "label": "直接取走轮盘积攒的筹码",
+        "result_text": "她笑着拨下一小堆星币，足够你在下个商店大展拳脚。",
+        "outcomes": [
+          { "op": "gain_gold", "n": 65 }
+        ]
+      }
+    ]
+  }
+]

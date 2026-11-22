@@ -1,0 +1,3154 @@
+{
+  "viewport": "1600x960",
+  "batches": {
+    "B2": {
+      "cards_verified": 15,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B2_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B2_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "宝剑王牌·破晓初锋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_01"
+        },
+        {
+          "idx": 1,
+          "name": "宝剑二·双刃守势",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_02"
+        },
+        {
+          "idx": 2,
+          "name": "宝剑三·裂风",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_03"
+        },
+        {
+          "idx": 3,
+          "name": "宝剑四·静息之鞘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_04"
+        },
+        {
+          "idx": 4,
+          "name": "宝剑五·夺胜",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_05"
+        },
+        {
+          "idx": 5,
+          "name": "宝剑六·渡风",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_06"
+        },
+        {
+          "idx": 0,
+          "name": "宝剑七·隐锋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_07"
+        },
+        {
+          "idx": 1,
+          "name": "宝剑八·破缚之舞",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_08"
+        },
+        {
+          "idx": 2,
+          "name": "宝剑九·梦魇低语",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_09"
+        },
+        {
+          "idx": 3,
+          "name": "宝剑十·终裁",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_10"
+        },
+        {
+          "idx": 4,
+          "name": "宝剑侍从·风讯追击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_page.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_page"
+        },
+        {
+          "idx": 5,
+          "name": "宝剑骑士·疾驰审断",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_knight.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_knight"
+        },
+        {
+          "idx": 0,
+          "name": "宝剑王后·空明之锋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_queen.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_queen"
+        },
+        {
+          "idx": 1,
+          "name": "宝剑国王·万钧法度",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_king.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "sword_king"
+        },
+        {
+          "idx": 2,
+          "name": "希望满溢",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "deepseek_c08"
+        }
+      ]
+    },
+    "B3": {
+      "cards_verified": 30,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B3_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B3_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "圣杯二·双潮交映",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_02"
+        },
+        {
+          "idx": 1,
+          "name": "圣杯四·静水微澜",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_04"
+        },
+        {
+          "idx": 2,
+          "name": "圣杯六·旧泉回甘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_06"
+        },
+        {
+          "idx": 3,
+          "name": "圣杯七·雾镜幻潮",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_07"
+        },
+        {
+          "idx": 4,
+          "name": "圣杯八·退潮独行",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_08"
+        },
+        {
+          "idx": 5,
+          "name": "圣杯九·满月祈愿",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_09"
+        },
+        {
+          "idx": 0,
+          "name": "圣杯十·汇海奔流",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_10"
+        },
+        {
+          "idx": 1,
+          "name": "圣杯侍从·观潮使",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_page.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_page"
+        },
+        {
+          "idx": 2,
+          "name": "圣杯骑士·逐浪使",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_knight.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_knight"
+        },
+        {
+          "idx": 3,
+          "name": "圣杯国王·渊海之主",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_king.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "cup_king"
+        },
+        {
+          "idx": 4,
+          "name": "权杖二·持盈",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_02"
+        },
+        {
+          "idx": 5,
+          "name": "权杖四·火帐",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_04"
+        },
+        {
+          "idx": 0,
+          "name": "权杖五·乱斗",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_05"
+        },
+        {
+          "idx": 1,
+          "name": "权杖七·高地",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_07"
+        },
+        {
+          "idx": 2,
+          "name": "权杖八·疾行",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_08"
+        },
+        {
+          "idx": 3,
+          "name": "权杖九·守望",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_09"
+        },
+        {
+          "idx": 4,
+          "name": "权杖十·负重",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_10"
+        },
+        {
+          "idx": 5,
+          "name": "权杖侍从·薪火传讯",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_page.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_page"
+        },
+        {
+          "idx": 0,
+          "name": "权杖骑士·奔焰突进",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_knight.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_knight"
+        },
+        {
+          "idx": 1,
+          "name": "权杖国王·不动圣焰",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_king.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "wand_king"
+        },
+        {
+          "idx": 2,
+          "name": "星币二·血铸刃",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_02"
+        },
+        {
+          "idx": 3,
+          "name": "星币四·固守金契",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_04"
+        },
+        {
+          "idx": 4,
+          "name": "星币五·拾星小兆",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_05"
+        },
+        {
+          "idx": 5,
+          "name": "星币六·血偿追击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_06"
+        },
+        {
+          "idx": 0,
+          "name": "星币七·重砝压顶",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_07"
+        },
+        {
+          "idx": 1,
+          "name": "星币九·众星齐掷",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_09"
+        },
+        {
+          "idx": 2,
+          "name": "星币十·苦修金律",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_10"
+        },
+        {
+          "idx": 3,
+          "name": "星币侍从·典当契书",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_page.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_page"
+        },
+        {
+          "idx": 4,
+          "name": "星币骑士·吉兆巡礼",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_knight.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_knight"
+        },
+        {
+          "idx": 5,
+          "name": "星币王后·血金王座",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_queen.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "coin_queen"
+        }
+      ]
+    },
+    "B4": {
+      "cards_verified": 14,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B4_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B4_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "四象天幕",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "chatgpt_c14"
+        },
+        {
+          "idx": 1,
+          "name": "万象归潮",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "claude_c14"
+        },
+        {
+          "idx": 2,
+          "name": "星河循环",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "deepseek_c14"
+        },
+        {
+          "idx": 3,
+          "name": "双星合璧",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": true,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "gemini_c14"
+        },
+        {
+          "idx": 4,
+          "name": "终审判决",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "glm_c08"
+        },
+        {
+          "idx": 5,
+          "name": "法典终校",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "glm_c14"
+        },
+        {
+          "idx": 0,
+          "name": "魔鬼终约",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "grok_c08"
+        },
+        {
+          "idx": 1,
+          "name": "乱世掀桌",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "grok_c14"
+        },
+        {
+          "idx": 2,
+          "name": "苍蓝月蚀",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "kimi_c08"
+        },
+        {
+          "idx": 3,
+          "name": "渊海归寂",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "kimi_c14"
+        },
+        {
+          "idx": 4,
+          "name": "天旋地转",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c08.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "qwen_c08"
+        },
+        {
+          "idx": 5,
+          "name": "四象归元",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": true,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c14.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "qwen_c14"
+        },
+        {
+          "idx": 0,
+          "name": "皇帝·正位",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_legend_emperor.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "legend_emperor"
+        },
+        {
+          "idx": 1,
+          "name": "高塔·正位",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_legend_tower.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "legend_tower"
+        }
+      ]
+    },
+    "B5": {
+      "cards_verified": 30,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B5_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B5_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "魔杖弹幕",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c02"
+        },
+        {
+          "idx": 1,
+          "name": "星芒护幕",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c03"
+        },
+        {
+          "idx": 2,
+          "name": "炽焰飞弹",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c04"
+        },
+        {
+          "idx": 3,
+          "name": "云端壁垒",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c05"
+        },
+        {
+          "idx": 4,
+          "name": "魔力回响",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c06"
+        },
+        {
+          "idx": 5,
+          "name": "星焰齐鸣",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c07"
+        },
+        {
+          "idx": 0,
+          "name": "星云占匣",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c09"
+        },
+        {
+          "idx": 1,
+          "name": "戏法飞币",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c10"
+        },
+        {
+          "idx": 2,
+          "name": "万相调律",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c11"
+        },
+        {
+          "idx": 3,
+          "name": "破妄幻戏",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c12"
+        },
+        {
+          "idx": 4,
+          "name": "蓝云百宝袋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c13"
+        },
+        {
+          "idx": 5,
+          "name": "沉笔还击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c02"
+        },
+        {
+          "idx": 0,
+          "name": "柔韧卸力",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c03"
+        },
+        {
+          "idx": 1,
+          "name": "厚积一击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c04"
+        },
+        {
+          "idx": 2,
+          "name": "守极必反",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c05"
+        },
+        {
+          "idx": 3,
+          "name": "静守之道",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c06"
+        },
+        {
+          "idx": 4,
+          "name": "千钧落墨",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c07"
+        },
+        {
+          "idx": 5,
+          "name": "薪火映潮",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c09"
+        },
+        {
+          "idx": 0,
+          "name": "借潮挥杖",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c10"
+        },
+        {
+          "idx": 1,
+          "name": "水火相济",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c11"
+        },
+        {
+          "idx": 2,
+          "name": "温澜静涌",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c12"
+        },
+        {
+          "idx": 3,
+          "name": "润物之火",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_claude_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "claude_c13"
+        },
+        {
+          "idx": 4,
+          "name": "掌心水滴",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c02"
+        },
+        {
+          "idx": 5,
+          "name": "澄波洗刷",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c03"
+        },
+        {
+          "idx": 0,
+          "name": "星泉补给",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c04"
+        },
+        {
+          "idx": 1,
+          "name": "轻快整理",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c05"
+        },
+        {
+          "idx": 2,
+          "name": "微光涟漪",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c06"
+        },
+        {
+          "idx": 3,
+          "name": "星露永动",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c07"
+        },
+        {
+          "idx": 4,
+          "name": "星盘拭尘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c09"
+        },
+        {
+          "idx": 5,
+          "name": "落星飞溅",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c10"
+        }
+      ]
+    },
+    "B6": {
+      "cards_verified": 29,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B6_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B6_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "祈愿灵泉",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c11"
+        },
+        {
+          "idx": 1,
+          "name": "星砂齐鸣",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c13"
+        },
+        {
+          "idx": 2,
+          "name": "猫影步",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c02"
+        },
+        {
+          "idx": 3,
+          "name": "比翼双斩",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c03"
+        },
+        {
+          "idx": 4,
+          "name": "星羽乱舞",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c04"
+        },
+        {
+          "idx": 5,
+          "name": "双子幻步",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c05"
+        },
+        {
+          "idx": 0,
+          "name": "异瞳疾闪",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c06"
+        },
+        {
+          "idx": 1,
+          "name": "双弦共鸣",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c07"
+        },
+        {
+          "idx": 2,
+          "name": "水风交错",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c09"
+        },
+        {
+          "idx": 3,
+          "name": "双影择一",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c10"
+        },
+        {
+          "idx": 4,
+          "name": "镜面转调",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c11"
+        },
+        {
+          "idx": 5,
+          "name": "双生轮舞",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c12"
+        },
+        {
+          "idx": 0,
+          "name": "恋人的抉择",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_gemini_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "gemini_c13"
+        },
+        {
+          "idx": 1,
+          "name": "举证",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c01"
+        },
+        {
+          "idx": 2,
+          "name": "量刑",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c02"
+        },
+        {
+          "idx": 3,
+          "name": "归档",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c03"
+        },
+        {
+          "idx": 4,
+          "name": "批注",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c04"
+        },
+        {
+          "idx": 5,
+          "name": "群审",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c05"
+        },
+        {
+          "idx": 0,
+          "name": "追诉",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c06"
+        },
+        {
+          "idx": 1,
+          "name": "判例汇编",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c07"
+        },
+        {
+          "idx": 2,
+          "name": "封存案卷",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c09"
+        },
+        {
+          "idx": 3,
+          "name": "悬衡一击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c10"
+        },
+        {
+          "idx": 4,
+          "name": "跨卷索引",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c11"
+        },
+        {
+          "idx": 5,
+          "name": "因果勘误",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c12"
+        },
+        {
+          "idx": 0,
+          "name": "正义的天平",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_glm_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "glm_c13"
+        },
+        {
+          "idx": 1,
+          "name": "违禁护符",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c02"
+        },
+        {
+          "idx": 2,
+          "name": "痛觉回扣",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c03"
+        },
+        {
+          "idx": 3,
+          "name": "预支代价",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c04"
+        },
+        {
+          "idx": 4,
+          "name": "嘴硬心狠",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c05"
+        }
+      ]
+    },
+    "B7": {
+      "cards_verified": 29,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B7_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B7_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "拆台焚约",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c06"
+        },
+        {
+          "idx": 1,
+          "name": "放纵盛宴",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c07"
+        },
+        {
+          "idx": 2,
+          "name": "狂斧二连",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c09"
+        },
+        {
+          "idx": 3,
+          "name": "越界交锋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c10"
+        },
+        {
+          "idx": 4,
+          "name": "趁乱打劫",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c11"
+        },
+        {
+          "idx": 5,
+          "name": "破戒乱舞",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c12"
+        },
+        {
+          "idx": 0,
+          "name": "跨界赃款",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c13"
+        },
+        {
+          "idx": 1,
+          "name": "深蓝帷幕",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c02"
+        },
+        {
+          "idx": 2,
+          "name": "暗流涌动",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c03"
+        },
+        {
+          "idx": 3,
+          "name": "弦月微澜",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c04"
+        },
+        {
+          "idx": 4,
+          "name": "沉眠潮声",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c05"
+        },
+        {
+          "idx": 5,
+          "name": "银白朔望",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c06"
+        },
+        {
+          "idx": 0,
+          "name": "月盈汐律",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c07"
+        },
+        {
+          "idx": 1,
+          "name": "静湖潜锋",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c09"
+        },
+        {
+          "idx": 2,
+          "name": "镜月守望",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c10"
+        },
+        {
+          "idx": 3,
+          "name": "渡津之水",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c11"
+        },
+        {
+          "idx": 4,
+          "name": "无声汐斩",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c12"
+        },
+        {
+          "idx": 5,
+          "name": "晦月澄明",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c13"
+        },
+        {
+          "idx": 0,
+          "name": "问卦定盘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c02.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c02"
+        },
+        {
+          "idx": 1,
+          "name": "铜钱掷意",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c03.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c03"
+        },
+        {
+          "idx": 2,
+          "name": "袖藏百宝",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c04.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c04"
+        },
+        {
+          "idx": 3,
+          "name": "观星卜吉",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c05.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c05"
+        },
+        {
+          "idx": 4,
+          "name": "借势转运",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c06.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c06"
+        },
+        {
+          "idx": 5,
+          "name": "摇扇招财",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c07.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c07"
+        },
+        {
+          "idx": 0,
+          "name": "顺水推舟",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c09.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c09"
+        },
+        {
+          "idx": 1,
+          "name": "巧手换牌",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c10.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c10"
+        },
+        {
+          "idx": 2,
+          "name": "借花献佛",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c11.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c11"
+        },
+        {
+          "idx": 3,
+          "name": "八面玲珑",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c12.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c12"
+        },
+        {
+          "idx": 4,
+          "name": "因果轮转",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_qwen_c13.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "qwen_c13"
+        }
+      ]
+    },
+    "B8": {
+      "cards_verified": 25,
+      "sheet_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\B8_实机手牌图.png",
+      "table_strip_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\_B8_table_strip.png",
+      "records": [
+        {
+          "idx": 0,
+          "name": "宝剑斩击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_basic_sword_strike.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "basic_sword_strike"
+        },
+        {
+          "idx": 1,
+          "name": "权杖击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_basic_wand_strike.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "basic_wand_strike"
+        },
+        {
+          "idx": 2,
+          "name": "圣杯守护",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_basic_cup_guard.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "basic_cup_guard"
+        },
+        {
+          "idx": 3,
+          "name": "星币守护",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_basic_coin_guard.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "basic_coin_guard"
+        },
+        {
+          "idx": 4,
+          "name": "迷雾",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_mist.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_mist"
+        },
+        {
+          "idx": 5,
+          "name": "灼痕",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_scorch.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_scorch"
+        },
+        {
+          "idx": 0,
+          "name": "锈蚀",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_rust.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_rust"
+        },
+        {
+          "idx": 1,
+          "name": "裂隙",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_crack.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_crack"
+        },
+        {
+          "idx": 2,
+          "name": "寒意",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_chills.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_chills"
+        },
+        {
+          "idx": 3,
+          "name": "倒刺",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_status_splinter.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "status_splinter"
+        },
+        {
+          "idx": 4,
+          "name": "迷惘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_confusion.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_confusion"
+        },
+        {
+          "idx": 5,
+          "name": "执念",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_obsession.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_obsession"
+        },
+        {
+          "idx": 0,
+          "name": "遗忘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_oblivion.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_oblivion"
+        },
+        {
+          "idx": 1,
+          "name": "宿缚",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_fetter.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_fetter"
+        },
+        {
+          "idx": 2,
+          "name": "枯萎",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_decay.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_decay"
+        },
+        {
+          "idx": 3,
+          "name": "厄兆",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_curse_omen.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "curse_omen"
+        },
+        {
+          "idx": 4,
+          "name": "星币",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_coin_token.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "coin_token"
+        },
+        {
+          "idx": 5,
+          "name": "风刃",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_sword_token.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "sword_token"
+        },
+        {
+          "idx": 0,
+          "name": "月露",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_cup_token.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "cup_token"
+        },
+        {
+          "idx": 1,
+          "name": "星火",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_wand_token.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "wand_token"
+        },
+        {
+          "idx": 2,
+          "name": "空白牌",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_blank_token.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": true,
+          "holoNodes": 3,
+          "card_id": "blank_token"
+        },
+        {
+          "idx": 3,
+          "name": "恶魔斩斧",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_grok_c01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "grok_c01"
+        },
+        {
+          "idx": 4,
+          "name": "鲸尾拍水",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_deepseek_c01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "deepseek_c01"
+        },
+        {
+          "idx": 5,
+          "name": "燃星法印",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_chatgpt_c01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "chatgpt_c01"
+        },
+        {
+          "idx": 0,
+          "name": "月影涟漪",
+          "offsetW": 150,
+          "offsetH": 214,
+          "artFrameH": 98,
+          "descFontPx": 10,
+          "nameOverflow": false,
+          "descOverflow": false,
+          "src": "./assets/cards_v5_43/v5_43_kimi_c01.webp",
+          "naturalSize": [
+            480,
+            360
+          ],
+          "isSpecialHolo": false,
+          "holoNodes": 0,
+          "card_id": "kimi_c01"
+        }
+      ]
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "summary_sheet": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\captures\\Plan3_全量实机手牌汇总图.png"
+}

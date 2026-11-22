@@ -1,0 +1,352 @@
+{
+  "round": "round1_after",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "screens": {
+    "01_title": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 1,
+      "brokenImgs": []
+    },
+    "02_select_main": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 6,
+      "brokenImgs": []
+    },
+    "03_map": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 94,
+      "brokenImgs": []
+    },
+    "04_combat_act1": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 34,
+      "brokenImgs": [],
+      "foolRect": {
+        "x": 208,
+        "y": 483,
+        "w": 216,
+        "h": 216,
+        "right": 424
+      },
+      "foolGapPx": 683,
+      "arenaSpanRatio": 0.356,
+      "spirits": [
+        {
+          "actor": "comp-0",
+          "rect": {
+            "x": 148,
+            "y": 547,
+            "w": 94,
+            "h": 126,
+            "right": 242
+          },
+          "zIndex": "1",
+          "opacity": 0.42,
+          "filter": "blur(1.2px) saturate(0.76)",
+          "isBehindFoolX": true
+        },
+        {
+          "actor": "main",
+          "rect": {
+            "x": 191,
+            "y": 451,
+            "w": 130,
+            "h": 174,
+            "right": 321
+          },
+          "zIndex": "2",
+          "opacity": 0.56,
+          "filter": "blur(0.8px) saturate(0.84) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.38) 0px 0px 14px)",
+          "isBehindFoolX": true
+        }
+      ],
+      "enemies": [
+        {
+          "uid": "6",
+          "left": 1107,
+          "right": 1311,
+          "top": 464,
+          "bottom": 798,
+          "w": 204,
+          "h": 334
+        },
+        {
+          "uid": "7",
+          "left": 1345,
+          "right": 1584,
+          "top": 464,
+          "bottom": 798,
+          "w": 239,
+          "h": 334
+        },
+        {
+          "uid": "8",
+          "left": 1618,
+          "right": 1822,
+          "top": 464,
+          "bottom": 798,
+          "w": 204,
+          "h": 334
+        }
+      ],
+      "bottomDeckH": 164,
+      "handScale": 0.82,
+      "handRenderedH": 184,
+      "handDescClipped": false,
+      "vitalsToHandGapPx": 79,
+      "inspectOverlapEnemy": 0
+    },
+    "09_reward": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 12,
+      "brokenImgs": []
+    },
+    "05_combat_act3_multi": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 39,
+      "brokenImgs": [],
+      "foolRect": {
+        "x": 208,
+        "y": 478,
+        "w": 215,
+        "h": 219,
+        "right": 423
+      },
+      "foolGapPx": 964,
+      "arenaSpanRatio": 0.502,
+      "spirits": [
+        {
+          "actor": "comp-0",
+          "rect": {
+            "x": 148,
+            "y": 547,
+            "w": 94,
+            "h": 126,
+            "right": 242
+          },
+          "zIndex": "1",
+          "opacity": 0.42,
+          "filter": "blur(1.2px) saturate(0.76)",
+          "isBehindFoolX": true
+        },
+        {
+          "actor": "comp-1",
+          "rect": {
+            "x": 251,
+            "y": 457,
+            "w": 95,
+            "h": 127,
+            "right": 346
+          },
+          "zIndex": "1",
+          "opacity": 0.42,
+          "filter": "blur(1.2px) saturate(0.76)",
+          "isBehindFoolX": true
+        },
+        {
+          "actor": "main",
+          "rect": {
+            "x": 191,
+            "y": 454,
+            "w": 129,
+            "h": 172,
+            "right": 320
+          },
+          "zIndex": "2",
+          "opacity": 0.56,
+          "filter": "blur(0.8px) saturate(0.84) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.38) 0px 0px 14px)",
+          "isBehindFoolX": true
+        }
+      ],
+      "enemies": [
+        {
+          "uid": "6",
+          "left": 1387,
+          "right": 1644,
+          "top": 444,
+          "bottom": 798,
+          "w": 257,
+          "h": 354
+        }
+      ],
+      "bottomDeckH": 164,
+      "handScale": 0.82,
+      "handRenderedH": 186,
+      "handDescClipped": false,
+      "vitalsToHandGapPx": 7,
+      "inspectOverlapEnemy": 0
+    },
+    "06_combat_hover": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 39,
+      "brokenImgs": [],
+      "foolRect": {
+        "x": 208,
+        "y": 483,
+        "w": 216,
+        "h": 216,
+        "right": 424
+      },
+      "foolGapPx": 963,
+      "arenaSpanRatio": 0.502,
+      "spirits": [
+        {
+          "actor": "comp-0",
+          "rect": {
+            "x": 148,
+            "y": 547,
+            "w": 94,
+            "h": 126,
+            "right": 242
+          },
+          "zIndex": "1",
+          "opacity": 0.42,
+          "filter": "blur(1.2px) saturate(0.76)",
+          "isBehindFoolX": true
+        },
+        {
+          "actor": "comp-1",
+          "rect": {
+            "x": 251,
+            "y": 458,
+            "w": 95,
+            "h": 127,
+            "right": 346
+          },
+          "zIndex": "1",
+          "opacity": 0.42,
+          "filter": "blur(1.2px) saturate(0.76)",
+          "isBehindFoolX": true
+        },
+        {
+          "actor": "main",
+          "rect": {
+            "x": 190,
+            "y": 448,
+            "w": 131,
+            "h": 176,
+            "right": 321
+          },
+          "zIndex": "2",
+          "opacity": 0.56,
+          "filter": "blur(0.8px) saturate(0.84) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.38) 0px 0px 14px)",
+          "isBehindFoolX": true
+        }
+      ],
+      "enemies": [
+        {
+          "uid": "6",
+          "left": 1387,
+          "right": 1644,
+          "top": 444,
+          "bottom": 798,
+          "w": 257,
+          "h": 354
+        }
+      ],
+      "bottomDeckH": 164,
+      "handScale": 1.04,
+      "handRenderedH": 223,
+      "handDescClipped": false,
+      "vitalsToHandGapPx": 7,
+      "inspectOverlapEnemy": 0
+    },
+    "07_event": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 4,
+      "brokenImgs": []
+    },
+    "08_shop": {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "scrollW": 1920,
+      "clientW": 1920,
+      "scrollH": 1080,
+      "clientH": 1080,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 17,
+      "brokenImgs": []
+    }
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpErrors": []
+}

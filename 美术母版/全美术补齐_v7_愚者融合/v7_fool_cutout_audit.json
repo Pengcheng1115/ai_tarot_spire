@@ -1,0 +1,153 @@
+{
+  "updated_at": "2026-11-22T06:32:37.954917+00:00",
+  "best_selected": "cand1",
+  "deployed_to_production": true,
+  "production_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\player\\fool_idle.webp",
+  "backup_v6_webp": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\fool_idle_v6_backup.webp",
+  "backup_v6_png": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\fool_idle_v6_backup.png",
+  "contact_sheet": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\2026-11-22_愚者日系融合_全卡同框自检总览.png",
+  "failures": [],
+  "records": {
+    "v5_backup": {
+      "id": "v5_backup",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 50460,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2251,
+      "occupancy_pct": 22.51,
+      "edge_mean_luma": 15.95,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v6_愚者\\fool_idle_v5_backup.webp"
+    },
+    "v6_backup": {
+      "id": "v6_backup",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 67614,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3802,
+      "occupancy_pct": 38.02,
+      "edge_mean_luma": 15.91,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\fool_idle_v6_backup.webp"
+    },
+    "cand1": {
+      "id": "fool_v7_cand1",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 49760,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2447,
+      "occupancy_pct": 24.47,
+      "specks_removed": 0,
+      "holes_pixels": 7601,
+      "edge_mean_luma": 30.31,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\cutout_webp\\fool_v7_cand1.webp",
+      "cand_id": "cand1",
+      "title": "v7 Cand1 · 挺拔三四分微迈步+燕尾星轨披风",
+      "halo_preclean_px": 3156
+    },
+    "cand2": {
+      "id": "fool_v7_cand2",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 63182,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3627,
+      "occupancy_pct": 36.27,
+      "specks_removed": 2,
+      "holes_pixels": 20876,
+      "edge_mean_luma": 27.82,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\cutout_webp\\fool_v7_cand2.webp",
+      "cand_id": "cand2",
+      "title": "v7 Cand2 · 微侧身蓄势+新月风扬披风+微前指法杖",
+      "halo_preclean_px": 385
+    },
+    "cand3": {
+      "id": "fool_v7_cand3",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 59672,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.3454,
+      "occupancy_pct": 34.54,
+      "specks_removed": 0,
+      "holes_pixels": 7168,
+      "edge_mean_luma": 28.04,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\全美术补齐_v7_愚者融合\\cutout_webp\\fool_v7_cand3.webp",
+      "cand_id": "cand3",
+      "title": "v7 Cand3 · 从容披风负杖侧立+发丝领巾轻扬",
+      "halo_preclean_px": 5290
+    },
+    "fool_idle_prod": {
+      "id": "fool_idle_prod",
+      "subgroup": "player",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 49760,
+      "corners_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "occupancy": 0.2447,
+      "occupancy_pct": 24.47,
+      "edge_mean_luma": 30.31,
+      "white_edge_ratio": 0.0,
+      "webp_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\prototype\\public\\assets\\player\\fool_idle.webp"
+    }
+  }
+}

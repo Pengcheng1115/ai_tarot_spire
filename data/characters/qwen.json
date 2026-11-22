@@ -1,0 +1,930 @@
+{
+  "id": "qwen",
+  "name": "千问 Qwen",
+  "arcana": "X 命运之轮",
+  "suit": "coin",
+  "axis": "coinB",
+  "look": "蓝紫长发、中式裙装、折扇（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "轮转天机",
+    "text": "每回合开始时，占卜 1。每回合第 1 次连打达到 2 张时，将 1 张「星币」加入手牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 1
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "chain_reached:2",
+        "effects": [
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ],
+    "special": null
+  },
+  "companion_passive": {
+    "name": "袖底藏卦",
+    "text": "每回合开始时，占卜 2。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 2
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "每回合开始时，占卜 3。每回合第 1 次打出星币牌时，将 1 张「星币」加入手牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 3
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "suit_played:coin",
+        "effects": [
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "星轮聚宝：占卜理顺牌顶，大量生成并打出星币。",
+    "乙": "八面周转：混搭圣杯回流过牌，转接圣杯花色去净化。"
+  },
+  "cards": [
+    {
+      "id": "qwen_c01",
+      "name": "折扇点吉",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 3 点伤害。将 1 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 3,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 5 点伤害。将 1 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 5,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "紫檀骨水墨折扇轻点星盘，金线扇面透出轮转微光",
+      "notes": "主命起始牌 1/2。"
+    },
+    {
+      "id": "qwen_c02",
+      "name": "问卦定盘",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。占卜 1。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "scry",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 7 点格挡。占卜 2。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "scry",
+            "n": 2
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "悬于蓝紫星雾间的黄铜罗盘与三枚古铜星币",
+      "notes": "主命起始牌 2/2。"
+    },
+    {
+      "id": "qwen_c03",
+      "name": "铜钱掷意",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 0,
+      "keywords": [],
+      "text": "造成 5 点伤害。占卜 2。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "scry",
+          "n": 2
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "造成 7 点伤害。占卜 3。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "scry",
+            "n": 3
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "三枚缠红绳的星纹铜钱凌空落向深蓝占卜绒布",
+      "notes": "流派甲普通 1/3：0 费接星币连打。"
+    },
+    {
+      "id": "qwen_c04",
+      "name": "袖藏百宝",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "将 3 张「星币」加入手牌。抽 1 张牌。",
+      "effects": [
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 3,
+          "to": "hand"
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "将 4 张「星币」加入手牌。抽 1 张牌。",
+        "effects": [
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 4,
+            "to": "hand"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "绣金云纹的中式宽袖轻拂，散出数枚发光古星币",
+      "notes": "流派甲普通 2/3。"
+    },
+    {
+      "id": "qwen_c05",
+      "name": "观星卜吉",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 9 点格挡。若当前连打至少 2 张，将 1 张「星币」加入手牌并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 9
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 2
+          },
+          "then": [
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 1,
+              "to": "hand"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 12 点格挡。若当前连打至少 2 张，将 1 张「星币」加入手牌并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 12
+          },
+          {
+            "op": "if",
+            "cond": {
+              "chain_gte": 2
+            },
+            "then": [
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 1,
+                "to": "hand"
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "半合的紫金折扇映出连珠星芒，扇坠悬着一颗铜星币",
+      "notes": "流派甲普通 3/3：奖励维持连打。"
+    },
+    {
+      "id": "qwen_c06",
+      "name": "借势转运",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [],
+      "text": "对所有敌人造成 13 点伤害。本回合每打出过 1 张其他牌，伤害 +2。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 13,
+          "hits": 1,
+          "target": "all",
+          "plus_per": {
+            "source": "cards_played_this_turn",
+            "k": 2
+          }
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "对所有敌人造成 17 点伤害。本回合每打出过 1 张其他牌，伤害 +2。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 17,
+            "hits": 1,
+            "target": "all",
+            "plus_per": {
+              "source": "cards_played_this_turn",
+              "k": 2
+            }
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "金铜命运轮盘疾转，无数星币随轮辐化作流光倾泻",
+      "notes": "流派甲罕见 1/2：计数不含本牌。审校：升级系数 3→2，只升一项。"
+    },
+    {
+      "id": "qwen_c07",
+      "name": "摇扇招财",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每当有牌被消耗，对随机敌人造成 5 点伤害。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "exhausted",
+          "effects": [
+            {
+              "op": "damage",
+              "value": 5,
+              "hits": 1,
+              "target": "random"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每当有牌被消耗，对随机敌人造成 5 点伤害。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "exhausted",
+            "effects": [
+              {
+                "op": "damage",
+                "value": 5,
+                "hits": 1,
+                "target": "random"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "悬空的金边折扇轻摇，扇风卷起细碎星金流沙",
+      "notes": "流派甲罕见 2/2：每张星币额外 5 点随机伤害。"
+    },
+    {
+      "id": "qwen_c08",
+      "name": "天旋地转",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每回合开始时，将 3 张「星币」加入手牌。每回合打出第 5 张牌时，获得 1 点能量并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 3,
+              "to": "hand"
+            }
+          ]
+        },
+        {
+          "op": "hook",
+          "trigger": "card_played",
+          "cond": {
+            "cards_played_this_turn_gte": 5
+          },
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合开始时，将 3 张「星币」加入手牌。每回合打出第 5 张牌时，获得 1 点能量并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 3,
+                "to": "hand"
+              }
+            ]
+          },
+          {
+            "op": "hook",
+            "trigger": "card_played",
+            "cond": {
+              "cards_played_this_turn_gte": 5
+            },
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "千问星魂立绘：蓝紫长发飞扬，玄紫中式长裙立于巨大星金命运之轮前，手持折扇从容点拨星轨",
+      "notes": "流派甲稀有终点。审校：删去与主命重复的每回合占卜 2。"
+    },
+    {
+      "id": "qwen_c09",
+      "name": "顺水推舟",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。获得 6 点格挡。若本回合打出过圣杯牌，再获得 5 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 6
+        },
+        {
+          "op": "if",
+          "cond": {
+            "suit_played_this_turn": {
+              "suit": "cup",
+              "n": 1
+            }
+          },
+          "then": [
+            {
+              "op": "block",
+              "value": 5
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。获得 9 点格挡。若本回合打出过圣杯牌，再获得 5 点格挡。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 9
+          },
+          {
+            "op": "if",
+            "cond": {
+              "suit_played_this_turn": {
+                "suit": "cup",
+                "n": 1
+              }
+            },
+            "then": [
+              {
+                "op": "block",
+                "value": 5
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "折扇轻点碧波星影，水纹托起一枚古铜星币流向对岸",
+      "notes": "流派乙普通 1/3：混搭圣杯 B 回流。审校：删无条件净化进度 +1，改为奖励切圣杯。"
+    },
+    {
+      "id": "qwen_c10",
+      "name": "巧手换牌",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。获得 3 点格挡。弃置 1 张手牌，抽 1 张牌。占卜 1。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 3
+        },
+        {
+          "op": "discard",
+          "n": 1,
+          "choose": true
+        },
+        {
+          "op": "draw",
+          "n": 1
+        },
+        {
+          "op": "scry",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "回流。获得 5 点格挡。弃置 1 张手牌，抽 1 张牌。占卜 3。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          },
+          {
+            "op": "discard",
+            "n": 1,
+            "choose": true
+          },
+          {
+            "op": "draw",
+            "n": 1
+          },
+          {
+            "op": "scry",
+            "n": 3
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "白皙指尖轻翻两张背向牌面，暗蓝星辉绕腕轮转",
+      "notes": "流派乙普通 2/3：找齐目标花色。审校：升级版抽 2 改占卜 3，避免 0 费净赚手牌。"
+    },
+    {
+      "id": "qwen_c11",
+      "name": "借花献佛",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 9 点伤害。若本回合已净化过敌人，再造成 4 点伤害并获得 1 点能量。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 9,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 4,
+              "hits": 1,
+              "target": "enemy"
+            },
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 12 点伤害。若本回合已净化过敌人，再造成 4 点伤害并获得 1 点能量。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 12,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 1,
+                "target": "enemy"
+              },
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "银边折扇挑起四色星芒，凝成金印破空而下",
+      "notes": "流派乙普通 3/3：先净化再回主花色输出。"
+    },
+    {
+      "id": "qwen_c12",
+      "name": "八面玲珑",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。获得 8 点格挡。将连打花色设为圣杯（保留当前计数）。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "chain_set",
+          "suit": "cup"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。获得 11 点格挡。将连打花色设为圣杯（保留当前计数）。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 11
+          },
+          {
+            "op": "chain_set",
+            "suit": "cup"
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "折扇展开八瓣星纹，中央倒映出圣杯与星币交叠的徽记",
+      "notes": "流派乙罕见 1/2：星币连打转接圣杯。审校：删净化进度 +1；升级由 0 费改为加格挡。"
+    },
+    {
+      "id": "qwen_c13",
+      "name": "因果轮转",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 13 点伤害。若本回合已净化过敌人，抽 2 张牌并将 1 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 13,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 2
+            },
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 1,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "回流。造成 17 点伤害。若本回合已净化过敌人，抽 2 张牌并将 1 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 17,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 2
+              },
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 1,
+                "to": "hand"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "金轮倒映水中圣杯，水波激荡起星币光刃席卷前路",
+      "notes": "流派乙罕见 2/2：净化后补牌。"
+    },
+    {
+      "id": "qwen_c14",
+      "name": "四象归元",
+      "pool": "character",
+      "owner": "qwen",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每回合首次净化敌人时，获得 1 点能量并将 2 张「星币」加入手牌。每回合首张圣杯牌对全敌造成 5 伤害。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 2,
+              "to": "hand"
+            }
+          ],
+          "limit_per_turn": 1
+        },
+        {
+          "op": "hook",
+          "trigger": "suit_played:cup",
+          "effects": [
+            {
+              "op": "damage",
+              "value": 5,
+              "hits": 1,
+              "target": "all"
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合首次净化敌人时，获得 1 点能量并将 2 张「星币」加入手牌。每回合首张圣杯牌对全敌造成 5 伤害。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 2,
+                "to": "hand"
+              }
+            ],
+            "limit_per_turn": 1
+          },
+          {
+            "op": "hook",
+            "trigger": "suit_played:cup",
+            "effects": [
+              {
+                "op": "damage",
+                "value": 5,
+                "hits": 1,
+                "target": "all"
+              }
+            ],
+            "limit_per_turn": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "千问星魂立绘：蓝紫长发垂落腰际，中式玄紫裙装衣袂飘摇，轻展折扇引动四色星环与古铜星轮共鸣",
+      "notes": "流派乙稀有终点。审校：净化奖励删抽 2（与 ChatGPT 终点牌区分），圣杯群伤 6→5。"
+    }
+  ]
+}

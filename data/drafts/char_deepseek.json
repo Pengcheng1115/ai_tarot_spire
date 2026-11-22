@@ -1,0 +1,932 @@
+{
+  "id": "deepseek",
+  "name": "小 DeepSeek",
+  "arcana": "XVII 星星",
+  "suit": "cup",
+  "axis": "cupB",
+  "look": "缩小版三头身蓝白女仆鲸鱼娘、鲸尾、掌心水滴（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "星泉不竭",
+    "text": "每回合首次在手牌不超过 3 张时打出圣杯牌，获得 1 点能量并抽 1 张牌。每净化 1 个敌人，回复 2 点生命并获得 4 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "suit_played:cup",
+        "cond": {
+          "hand_lte": 3
+        },
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "limit_per_turn": 1
+      },
+      {
+        "op": "hook",
+        "trigger": "purify",
+        "effects": [
+          {
+            "op": "heal",
+            "n": 2
+          },
+          {
+            "op": "block",
+            "value": 4
+          }
+        ]
+      }
+    ],
+    "special": null
+  },
+  "companion_passive": {
+    "name": "掌心澄露",
+    "text": "每场战斗开始时，回复 3 点生命并获得 6 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "heal",
+            "n": 3
+          },
+          {
+            "op": "block",
+            "value": 6
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "改为：每场战斗开始时，回复 5 点生命并获得 10 点格挡；每回合首次在手牌不超过 3 张时打出圣杯牌，抽 1 张牌并获得 4 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "heal",
+            "n": 5
+          },
+          {
+            "op": "block",
+            "value": 10
+          }
+        ]
+      },
+      {
+        "op": "hook",
+        "trigger": "suit_played:cup",
+        "cond": {
+          "hand_lte": 3
+        },
+        "effects": [
+          {
+            "op": "draw",
+            "n": 1
+          },
+          {
+            "op": "block",
+            "value": 4
+          }
+        ],
+        "limit_per_turn": 1
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "星泉回流流：靠主动控牌与低手牌触发回流，循环过牌、回费并将高频出牌转化为攻防收益。",
+    "乙": "星币净水混搭流：用圣杯牌搭配占卜与星币衍生牌切换花色，高频推进净化并从净化中获得能量与续航。"
+  },
+  "cards": [
+    {
+      "id": "deepseek_b01",
+      "name": "鲸尾拍水",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 6 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 9 点伤害。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 9,
+            "hits": 1,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "蓝白女仆鲸尾高高扬起拍出晶亮星光水花",
+      "notes": "主命起始牌 1：提供圣杯基础输出与低手牌过牌体验"
+    },
+    {
+      "id": "deepseek_b02",
+      "name": "掌心水滴",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。获得 3 点格挡。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 3
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "回流。获得 5 点格挡。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "娇小女仆双手捧起一颗映着星芒的清澈水滴",
+      "notes": "主命起始牌 2：0 费平滑降低手牌数以触发回流"
+    },
+    {
+      "id": "deepseek_c01",
+      "name": "澄波洗刷",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 7 点伤害。弃 1 张手牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 7,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "discard",
+          "n": 1,
+          "choose": true
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 10 点伤害。弃 1 张手牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 10,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "discard",
+            "n": 1,
+            "choose": true
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "挥舞绑着蓝白缎带的水晶拖把掀起清澈水浪",
+      "notes": "流派甲普通攻击：主动弃牌压缩手牌数，方便后续牌触发回流"
+    },
+    {
+      "id": "deepseek_c02",
+      "name": "星泉补给",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。获得 5 点格挡。若手牌不超过 3 张，获得 1 点能量。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "if",
+          "cond": {
+            "hand_lte": 3
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。获得 8 点格挡。若手牌不超过 3 张，获得 1 点能量。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 8
+          },
+          {
+            "op": "if",
+            "cond": {
+              "hand_lte": 3
+            },
+            "then": [
+              {
+                "op": "energy",
+                "n": 1
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "银质茶托上倾倒出闪烁星光的圣杯清泉",
+      "notes": "流派甲普通技能：低手牌时实现 0 净费过牌加防"
+    },
+    {
+      "id": "deepseek_c03",
+      "name": "轻快整理",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "抽 3 张牌，然后弃 1 张手牌。",
+      "effects": [
+        {
+          "op": "draw",
+          "n": 3
+        },
+        {
+          "op": "discard",
+          "n": 1,
+          "choose": true
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "抽 4 张牌，然后弃 1 张手牌。",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 4
+          },
+          {
+            "op": "discard",
+            "n": 1,
+            "choose": true
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "小鲸鱼女仆勤快地把散落星图塔罗牌理成一叠",
+      "notes": "流派甲普通技能：高质量滤抽并兼顾跨花色抓牌需求"
+    },
+    {
+      "id": "deepseek_c04",
+      "name": "微光涟漪",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。造成 5 点伤害，本回合每打出过 1 张牌伤害 +2。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy",
+          "plus_per": {
+            "source": "cards_played_this_turn",
+            "k": 2
+          }
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "回流。造成 7 点伤害，本回合每打出过 1 张牌伤害 +3。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 1,
+            "target": "enemy",
+            "plus_per": {
+              "source": "cards_played_this_turn",
+              "k": 3
+            }
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "掌心水滴坠落化作一圈圈扩散的蓝色星辉水刃",
+      "notes": "流派甲罕见攻击：把过牌回流带来的高频出牌转化为单点爆发"
+    },
+    {
+      "id": "deepseek_c05",
+      "name": "星露永动",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合首次连打达到 3 张时，获得 1 点能量并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "chain_reached:3",
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每回合首次连打达到 3 张时，获得 1 点能量并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "chain_reached:3",
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "悬浮旋转的双层星环圣杯，水流上下往复不息",
+      "notes": "流派甲罕见能力：鼓励连续打出圣杯牌以续航回流循环"
+    },
+    {
+      "id": "deepseek_c06",
+      "name": "希望满溢",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "cupB",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每当你打出一张牌且手牌不超过 3 张时，对随机敌人造成 4 点伤害并获得 4 点格挡（每回合限 4 次）。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "card_played",
+          "cond": {
+            "hand_lte": 3
+          },
+          "effects": [
+            {
+              "op": "damage",
+              "value": 4,
+              "hits": 1,
+              "target": "random"
+            },
+            {
+              "op": "block",
+              "value": 4
+            }
+          ],
+          "limit_per_turn": 4
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每当你打出一张牌且手牌不超过 3 张时，对随机敌人造成 4 点伤害并获得 4 点格挡（每回合限 4 次）。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "card_played",
+            "cond": {
+              "hand_lte": 3
+            },
+            "effects": [
+              {
+                "op": "damage",
+                "value": 4,
+                "hits": 1,
+                "target": "random"
+              },
+              {
+                "op": "block",
+                "value": 4
+              }
+            ],
+            "limit_per_turn": 4
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "星星大阿卡纳同款七星倾注进蔚蓝星海，女仆张开双臂迎向星雨",
+      "notes": "流派甲稀有终点：将低手牌回流循环直接转化为攻防输出"
+    },
+    {
+      "id": "deepseek_c07",
+      "name": "星盘拭尘",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 5 点格挡。占卜 2。将 1 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 5
+        },
+        {
+          "op": "scry",
+          "n": 2
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 7 点格挡。占卜 3。将 1 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 7
+          },
+          {
+            "op": "scry",
+            "n": 3
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "用蓝白手帕擦拭金色星币铜盘，盘面倒映出下几张命运牌",
+      "notes": "流派乙普通技能：兼顾防御、牌顶筛选与星币衍生，跨花色同样好用"
+    },
+    {
+      "id": "deepseek_c08",
+      "name": "落星飞溅",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 5 点伤害。给目标净化进度 +1。将 1 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 5,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "purify_progress",
+          "n": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 8 点伤害。给目标净化进度 +1。将 1 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 8,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "purify_progress",
+            "n": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "水花裹挟一枚闪亮星币飞向逆位牌面",
+      "notes": "流派乙普通攻击：直接推进任意花色敌人的净化并补充 0 费星币"
+    },
+    {
+      "id": "deepseek_c09",
+      "name": "祈愿灵泉",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "exhaust"
+      ],
+      "text": "占卜 3。回复 5 点生命。若本回合已净化过敌人，抽 2 张牌。消耗。",
+      "effects": [
+        {
+          "op": "scry",
+          "n": 3
+        },
+        {
+          "op": "heal",
+          "n": 5
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 2
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "占卜 4。回复 7 点生命。若本回合已净化过敌人，抽 2 张牌。消耗。",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 4
+          },
+          {
+            "op": "heal",
+            "n": 7
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "draw",
+                "n": 2
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": [
+          "exhaust"
+        ]
+      },
+      "art_hint": "投入星币后泛起金色涟漪的许愿喷泉",
+      "notes": "流派乙普通技能：体现疗愈牌义，带消耗防拖回合刷血，并奖励积极净化"
+    },
+    {
+      "id": "deepseek_c10",
+      "name": "银勺引流",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "reflux"
+      ],
+      "text": "回流。将 2 张「星币」加入手牌。将当前连打花色设为星币。",
+      "effects": [
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 2,
+          "to": "hand"
+        },
+        {
+          "op": "chain_set",
+          "suit": "coin"
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "回流。占卜 2。将 2 张「星币」加入手牌。将当前连打花色设为星币。",
+        "effects": [
+          {
+            "op": "scry",
+            "n": 2
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 2,
+            "to": "hand"
+          },
+          {
+            "op": "chain_set",
+            "suit": "coin"
+          }
+        ],
+        "keywords": [
+          "reflux"
+        ]
+      },
+      "art_hint": "用银色糖浆勺把水滴引向星币天平的轨道",
+      "notes": "流派乙罕见技能：把圣杯回合平滑转入星币连打与星币净化"
+    },
+    {
+      "id": "deepseek_c11",
+      "name": "星砂齐鸣",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [],
+      "text": "对所有敌人造成 10 点伤害。若本回合打出过至少 2 张星币牌，额外造成 6 点伤害并给所有敌人净化进度 +1。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 10,
+          "hits": 1,
+          "target": "all"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "suit_played_this_turn": {
+              "suit": "coin",
+              "n": 2
+            }
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 6,
+              "hits": 1,
+              "target": "all"
+            },
+            {
+              "op": "purify_progress",
+              "n": 1,
+              "target": "all"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "对所有敌人造成 13 点伤害。若本回合打出过至少 2 张星币牌，额外造成 8 点伤害并给所有敌人净化进度 +1。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 13,
+            "hits": 1,
+            "target": "all"
+          },
+          {
+            "op": "if",
+            "cond": {
+              "suit_played_this_turn": {
+                "suit": "coin",
+                "n": 2
+              }
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 8,
+                "hits": 1,
+                "target": "all"
+              },
+              {
+                "op": "purify_progress",
+                "n": 1,
+                "target": "all"
+              }
+            ],
+            "else": []
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "浪花托起万千金色星砂扫过整排逆位牌",
+      "notes": "流派乙罕见群攻：鼓励在同一回合混打星币牌并推进群体净化"
+    },
+    {
+      "id": "deepseek_c12",
+      "name": "星河循环",
+      "pool": "character",
+      "owner": "deepseek",
+      "suit": "cup",
+      "rank": "-",
+      "axis": "coinB",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每当你打出一张星币牌，获得 4 点格挡。每回合首次打出星币牌时，抽 1 张牌。每当你净化 1 个敌人，获得 1 点能量并将 2 张「星币」加入手牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "suit_played:coin",
+          "effects": [
+            {
+              "op": "block",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "op": "hook",
+          "trigger": "suit_played:coin",
+          "effects": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        },
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "create",
+              "card_id": "coin_token",
+              "n": 2,
+              "to": "hand"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每当你打出一张星币牌，获得 4 点格挡。每回合首次打出星币牌时，抽 1 张牌。每当你净化 1 个敌人，获得 1 点能量并将 2 张「星币」加入手牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "suit_played:coin",
+            "effects": [
+              {
+                "op": "block",
+                "value": 4
+              }
+            ]
+          },
+          {
+            "op": "hook",
+            "trigger": "suit_played:coin",
+            "effects": [
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          },
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "create",
+                "card_id": "coin_token",
+                "n": 2,
+                "to": "hand"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "蓝白女仆立于水光与星币环绕的星轨中心，双水壶倾泻星河",
+      "notes": "流派乙稀有终点：以星币衍生牌与净化循环驱动跨花色爆发"
+    }
+  ]
+}

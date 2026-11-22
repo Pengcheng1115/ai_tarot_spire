@@ -1,0 +1,710 @@
+[
+  {
+    "id": "wand_01",
+    "name": "权杖A·初火",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "A",
+    "axis": "wandA",
+    "rarity": "common",
+    "type": "power",
+    "cost": 1,
+    "keywords": [],
+    "text": "回合开始时，获得 3 点格挡。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_start",
+        "effects": [
+          {
+            "op": "block",
+            "value": 3
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "回合开始时，获得 4 点格挡。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "block",
+              "value": 4
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "黑金底色中一只虚握火炬的黑曜石权杖，杖端浮现初燃的星焰",
+    "notes": "跨花色通用牌：任何流派皆可抓的低费持续防御能力牌，同时能叠加本场能力牌计数以触发咏唱。"
+  },
+  {
+    "id": "wand_02",
+    "name": "权杖二·持盈",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "2",
+    "axis": "wandB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "charge"
+    ],
+    "text": "获得 5 点格挡。蓄势。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 5
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 7 点格挡。蓄势。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 7
+        }
+      ],
+      "keywords": [
+        "charge"
+        ]
+    },
+    "art_hint": "双杖立于石砌城垛两侧，中央悬着一枚旋转的星象地球仪",
+    "notes": "跨花色通用牌：带蓄势的 1 费成长护盾，适合保留至高压回合再打出。"
+  },
+  {
+    "id": "wand_03",
+    "name": "权杖三·远眺",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "3",
+    "axis": "wandA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "chant"
+    ],
+    "text": "获得 4 点格挡。抽 1 张牌。咏唱。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 4
+      },
+      {
+        "op": "draw",
+        "n": 1
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 6 点格挡。抽 1 张牌。咏唱。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 6
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "keywords": [
+        "chant"
+      ]
+    },
+    "art_hint": "三根镀金权杖插在海崖高处，金色星帆船正驶向远方星海",
+    "notes": "跨花色通用牌：兼具过牌与护盾，咏唱轴中后期可稳定提供高额防御。"
+  },
+  {
+    "id": "wand_04",
+    "name": "权杖四·火帐",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "4",
+    "axis": "wandB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 4 点格挡。抽 2 张牌，选择弃置 1 张手牌。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 4
+      },
+      {
+        "op": "draw",
+        "n": 2
+      },
+      {
+        "op": "discard",
+        "n": 1,
+        "choose": true
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 7 点格挡。抽 2 张牌，选择弃置 1 张手牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 7
+        },
+        {
+          "op": "draw",
+          "n": 2
+        },
+        {
+          "op": "discard",
+          "n": 1,
+          "choose": true
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "四根权杖撑起绘有金色星花的庆典华盖，花环垂挂其间",
+    "notes": "跨花色通用牌：滤抽并清理多余手牌，避免蓄势流手牌达到上限。"
+  },
+  {
+    "id": "wand_05",
+    "name": "权杖五·乱斗",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "5",
+    "axis": "wandA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [
+      "chant"
+    ],
+    "text": "对所有敌人造成 5 点伤害。咏唱。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 5,
+        "hits": 1,
+        "target": "all"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "对所有敌人造成 7 点伤害。咏唱。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 7,
+          "hits": 1,
+          "target": "all"
+        }
+      ],
+      "keywords": [
+        "chant"
+      ]
+    },
+    "art_hint": "五根星纹权杖在暗金背景下凌空交击，迸出零散火星",
+    "notes": "跨花色通用牌：1 费群体伤害，在咏唱加成下具备出色的清场能力。"
+  },
+  {
+    "id": "wand_06",
+    "name": "权杖六·凯旋",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "6",
+    "axis": "wandB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 1,
+    "keywords": [
+      "charge"
+    ],
+    "text": "造成 6 点伤害。蓄势。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 6,
+        "hits": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "造成 8 点伤害。蓄势。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 8,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "keywords": [
+        "charge"
+      ]
+    },
+    "art_hint": "系着金色月桂冠的权杖高擎于群杖之上，星光自桂叶间散落",
+    "notes": "跨花色通用牌：标准 1 费蓄势单体输出，留手成长后可作为爆发终结技。"
+  },
+  {
+    "id": "wand_07",
+    "name": "权杖七·高地",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "7",
+    "axis": "wandA",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [
+      "chant"
+    ],
+    "text": "造成 10 点伤害，施加 1 层易伤。咏唱。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 10,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "apply",
+        "status": "vulnerable",
+        "n": 1,
+        "target": "enemy"
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "造成 13 点伤害，施加 1 层易伤。咏唱。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 13,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "keywords": [
+        "chant"
+      ]
+    },
+    "art_hint": "悬崖石台上一根燃火长杖向下俯指，下方六根短杖仰攻而来",
+    "notes": "跨花色通用牌：提供稀有易伤覆盖并可享受咏唱伤害加成。"
+  },
+  {
+    "id": "wand_08",
+    "name": "权杖八·疾行",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "8",
+    "axis": "wandB",
+    "rarity": "common",
+    "type": "attack",
+    "cost": 0,
+    "keywords": [],
+    "text": "造成 4 点伤害。若当前连打计数不小于 2，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 4,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "chain_gte": 2
+        },
+        "then": [
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 0,
+      "text": "造成 6 点伤害。若当前连打计数不小于 2，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "chain_gte": 2
+          },
+          "then": [
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "八根尾端拖曳金焰的权杖斜贯黑夜天幕，呈平行疾飞之势",
+    "notes": "0 费补刀与接连打牌，连打计数达到 2 时顺带过牌不亏牌差。"
+  },
+  {
+    "id": "wand_09",
+    "name": "权杖九·守望",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "9",
+    "axis": "wandA",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [],
+    "text": "获得 7 点格挡。若本场打出过至少 1 张能力牌，对所有敌人施加 1 层虚弱。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 7
+      },
+      {
+        "op": "if",
+        "cond": {
+          "powers_played_gte": 1
+        },
+        "then": [
+          {
+            "op": "apply",
+            "status": "weak",
+            "n": 1,
+            "target": "all"
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 10 点格挡。若本场打出过至少 1 张能力牌，对所有敌人施加 1 层虚弱。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 10
+        },
+        {
+          "op": "if",
+          "cond": {
+            "powers_played_gte": 1
+          },
+          "then": [
+            {
+              "op": "apply",
+              "status": "weak",
+              "n": 1,
+              "target": "all"
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "九根权杖并立成环形木栅，杖身刻有经受焦灼后的金色裂纹",
+    "notes": "能力联动防御牌，打出任意能力牌后即可兼顾群控减伤。"
+  },
+  {
+    "id": "wand_10",
+    "name": "权杖十·负重",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "10",
+    "axis": "wandB",
+    "rarity": "common",
+    "type": "skill",
+    "cost": 2,
+    "keywords": [
+      "charge"
+    ],
+    "text": "获得 10 点格挡。蓄势。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 10
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "获得 13 点格挡。蓄势。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 13
+        }
+      ],
+      "keywords": [
+        "charge"
+      ]
+    },
+    "art_hint": "十根权杖被金铜星链捆束成一捆，压在倾斜的石座之上",
+    "notes": "跨花色通用牌：2 费高额蓄势护盾，用来抵挡精英与首领的爆发回合。"
+  },
+  {
+    "id": "wand_page",
+    "name": "权杖侍从·薪火传讯",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "page",
+    "axis": "wandA",
+    "rarity": "uncommon",
+    "type": "attack",
+    "cost": 2,
+    "keywords": [
+      "chant"
+    ],
+    "text": "造成 14 点伤害。若本场打出过至少 2 张能力牌，获得 1 点能量。咏唱。",
+    "effects": [
+      {
+        "op": "damage",
+        "value": 14,
+        "hits": 1,
+        "target": "enemy"
+      },
+      {
+        "op": "if",
+        "cond": {
+          "powers_played_gte": 2
+        },
+        "then": [
+          {
+            "op": "energy",
+            "n": 1
+          }
+        ],
+        "else": []
+      }
+    ],
+    "upgrade": {
+      "cost": 2,
+      "text": "造成 18 点伤害。若本场打出过至少 2 张能力牌，获得 1 点能量。咏唱。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 18,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "if",
+          "cond": {
+            "powers_played_gte": 2
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            }
+          ],
+          "else": []
+        }
+      ],
+      "keywords": [
+        "chant"
+      ]
+    },
+    "art_hint": "黑金徽记下的金穗长杖直立沙地，杖头跃动一簇信使火苗",
+    "notes": "咏唱流罕见中坚攻击牌，展开 2 张能力牌后等价 1 费打出高伤。"
+  },
+  {
+    "id": "wand_knight",
+    "name": "权杖骑士·奔焰突进",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "knight",
+    "axis": "wandB",
+    "rarity": "uncommon",
+    "type": "skill",
+    "cost": 1,
+    "keywords": [
+      "retain",
+      "exhaust"
+    ],
+    "text": "获得 6 点格挡。抽 2 张牌。保留。消耗。",
+    "effects": [
+      {
+        "op": "block",
+        "value": 6
+      },
+      {
+        "op": "draw",
+        "n": 2
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "获得 9 点格挡。抽 2 张牌。保留。消耗。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 9
+        },
+        {
+          "op": "draw",
+          "n": 2
+        }
+      ],
+      "keywords": [
+        "retain",
+        "exhaust"
+      ]
+    },
+    "art_hint": "燃烧马鞍与炽焰马蹄虚影旁，一根赤金纹饰的骑枪权杖向前平指",
+    "notes": "跨花色通用牌：可保留在手中的战术过牌盾，关键回合用于凑齐净化牌或寻找终结牌。"
+  },
+  {
+    "id": "wand_queen",
+    "name": "权杖王后·炽冠咏叹",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "queen",
+    "axis": "wandA",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "每当你打出一张能力牌，获得 5 点格挡和 2 层锋锐，抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "power_played",
+        "effects": [
+          {
+            "op": "block",
+            "value": 5
+          },
+          {
+            "op": "apply",
+            "status": "sharpness",
+            "n": 2,
+            "target": "self"
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "每当你打出一张能力牌，获得 5 点格挡和 2 层锋锐，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "power_played",
+          "effects": [
+            {
+              "op": "block",
+              "value": 5
+            },
+            {
+              "op": "apply",
+              "status": "sharpness",
+              "n": 2,
+              "target": "self"
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "王座扶手上的向日葵权杖与黑曜石猫首徽章，四周环绕火翼星环",
+    "notes": "咏唱轴稀有核心能力，使后续每一张能力牌兼具攻防与过牌收益。"
+  },
+  {
+    "id": "wand_king",
+    "name": "权杖国王·不动圣焰",
+    "pool": "public",
+    "owner": null,
+    "suit": "wand",
+    "rank": "king",
+    "axis": "wandB",
+    "rarity": "rare",
+    "type": "power",
+    "cost": 2,
+    "keywords": [],
+    "text": "回合结束时，获得 6 点格挡（本场每触发 1 次蓄势，额外 +2）。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "turn_end",
+        "effects": [
+          {
+            "op": "block",
+            "value": 6,
+            "plus_per": {
+              "source": "charge_stacks",
+              "k": 2
+            }
+          }
+        ]
+      }
+    ],
+    "upgrade": {
+      "cost": 1,
+      "text": "回合结束时，获得 6 点格挡（本场每触发 1 次蓄势，额外 +2）。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_end",
+          "effects": [
+            {
+              "op": "block",
+              "value": 6,
+              "plus_per": {
+                "source": "charge_stacks",
+                "k": 2
+              }
+            }
+          ]
+        }
+      ],
+      "keywords": []
+    },
+    "art_hint": "缠绕赤炎蜥蜴的金冠权杖置于黑石王座前，底座燃着恒定不灭的星火",
+    "notes": "蓄势轴稀有核心能力；其中 charge_stacks 按本场已触发蓄势成长的总次数结算。"
+  }
+]

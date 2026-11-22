@@ -1,0 +1,522 @@
+{
+  "viewport": "1600x960",
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "routes": {
+    "batch1_mix": [
+      {
+        "idx": 0,
+        "name": "圣杯王牌·初盈之泉",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_cup_01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "cup_01"
+      },
+      {
+        "idx": 1,
+        "name": "权杖王后·炽冠咏叹",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_wand_queen.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "wand_queen"
+      },
+      {
+        "idx": 2,
+        "name": "星币八·赎时典契",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_coin_08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "coin_08"
+      },
+      {
+        "idx": 3,
+        "name": "万象真言",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_chatgpt_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "chatgpt_c08"
+      },
+      {
+        "idx": 4,
+        "name": "终曲·双星落",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_gemini_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "gemini_c08"
+      },
+      {
+        "idx": 5,
+        "name": "死神·正位",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_legend_death.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "legend_death"
+      }
+    ],
+    "batch1_pub1": [
+      {
+        "idx": 0,
+        "name": "圣杯王牌·初盈之泉",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_cup_01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "cup_01"
+      },
+      {
+        "idx": 1,
+        "name": "圣杯五·余潮悲歌",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_cup_05.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "cup_05"
+      },
+      {
+        "idx": 2,
+        "name": "圣杯三·涟漪齐奏",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_cup_03.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "cup_03"
+      },
+      {
+        "idx": 3,
+        "name": "圣杯王后·潮汐女主",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_cup_queen.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "cup_queen"
+      },
+      {
+        "idx": 4,
+        "name": "权杖王牌·初火",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_wand_01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "wand_01"
+      },
+      {
+        "idx": 5,
+        "name": "权杖三·远眺",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_wand_03.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "wand_03"
+      }
+    ],
+    "batch1_pub2": [
+      {
+        "idx": 0,
+        "name": "权杖六·凯旋",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_wand_06.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "wand_06"
+      },
+      {
+        "idx": 1,
+        "name": "权杖王后·炽冠咏叹",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_wand_queen.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "wand_queen"
+      },
+      {
+        "idx": 2,
+        "name": "星币王牌·初铸之币",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_coin_01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "coin_01"
+      },
+      {
+        "idx": 3,
+        "name": "星币八·赎时典契",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_coin_08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "coin_08"
+      },
+      {
+        "idx": 4,
+        "name": "星币三·铸币飞掷",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_coin_03.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "coin_03"
+      },
+      {
+        "idx": 5,
+        "name": "星币国王·黄金律令",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_coin_king.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "coin_king"
+      }
+    ],
+    "batch1_spec": [
+      {
+        "idx": 0,
+        "name": "万象真言",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_chatgpt_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "chatgpt_c08"
+      },
+      {
+        "idx": 1,
+        "name": "千页壁垒",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_claude_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "claude_c08"
+      },
+      {
+        "idx": 2,
+        "name": "终曲·双星落",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_gemini_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "gemini_c08"
+      },
+      {
+        "idx": 3,
+        "name": "战车·正位",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_legend_chariot.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "legend_chariot"
+      },
+      {
+        "idx": 4,
+        "name": "死神·正位",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_legend_death.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "legend_death"
+      }
+    ],
+    "batch1_char": [
+      {
+        "idx": 0,
+        "name": "温厚守势",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_claude_c01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "claude_c01"
+      },
+      {
+        "idx": 1,
+        "name": "双芒轻刺",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_gemini_c01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "gemini_c01"
+      },
+      {
+        "idx": 2,
+        "name": "折扇点吉",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_qwen_c01.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": false,
+        "holoNodes": 0,
+        "card_id": "qwen_c01"
+      },
+      {
+        "idx": 3,
+        "name": "千页壁垒",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_claude_c08.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "claude_c08"
+      },
+      {
+        "idx": 4,
+        "name": "战车·正位",
+        "offsetW": 150,
+        "offsetH": 214,
+        "artFrameH": 98,
+        "descFontPx": 10,
+        "nameOverflow": false,
+        "descOverflow": false,
+        "src": "./assets/cards_v5_test/v5_legend_chariot.webp",
+        "naturalSize": [
+          480,
+          360
+        ],
+        "isSpecialHolo": true,
+        "holoNodes": 3,
+        "card_id": "legend_chariot"
+      }
+    ]
+  }
+}

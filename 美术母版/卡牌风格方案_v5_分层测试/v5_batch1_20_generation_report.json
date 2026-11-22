@@ -1,0 +1,1024 @@
+{
+  "generated_at": "2026-11-21T06:38:45.724671+00:00",
+  "project_id": "gen-lang-client-0965932809",
+  "location": "global",
+  "gen_model": "gemini-nano-banana-2.1",
+  "qa_model": "gemini-3-flash-preview",
+  "aspect_ratio": "4:3",
+  "image_size": "1K",
+  "concurrency": 1,
+  "retry_wait_429_sec": 30,
+  "max_attempts": 3,
+  "pricing_formula": {
+    "gen_image_usd": 0.0672,
+    "gen_input_per_1m_usd": 0.5,
+    "gen_thoughts_per_1m_usd": 3.0,
+    "qa_input_per_1m_usd": 0.5,
+    "qa_output_and_thoughts_per_1m_usd": 3.0
+  },
+  "cards_requested": 20,
+  "cards_processed_so_far": 20,
+  "cards_succeeded": 20,
+  "cards_failed": 0,
+  "total_gen_calls": 24,
+  "total_qa_calls": 22,
+  "total_429_events": 2,
+  "total_gen_cost_usd": 1.581752,
+  "total_qa_cost_usd": 0.07933,
+  "total_cost_usd": 1.661082,
+  "results": [
+    {
+      "card_id": "cup_01",
+      "name": "圣杯王牌·初盈之泉",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_cup_01.png",
+      "bytes": 1687197,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073305,
+      "qa_cost_usd": 0.002903,
+      "errors": [],
+      "elapsed_s": 32.53,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Cups01.png"
+          ],
+          "bytes": 1687197,
+          "prompt_tokens": 3805,
+          "candidates_tokens": 1170,
+          "thoughts_tokens": 1401,
+          "total_tokens": 6376,
+          "gen_cost_usd": 0.073305,
+          "qa_usage": {
+            "prompt_tokens": 1313,
+            "candidates_tokens": 133,
+            "thoughts_tokens": 616,
+            "cost_usd": 0.002903
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The artwork perfectly depicts a single ornate golden chalice being held by a hand emerging from clouds, with water flowing into a dark lotus pool. All criteria are met with no cropping or extra objects."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "cup_05",
+      "name": "圣杯五·余潮悲歌",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_cup_05.png",
+      "bytes": 1589240,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072139,
+      "qa_cost_usd": 0.002621,
+      "errors": [],
+      "elapsed_s": 25.53,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1589240,
+          "prompt_tokens": 2691,
+          "candidates_tokens": 1194,
+          "thoughts_tokens": 1198,
+          "total_tokens": 5083,
+          "gen_cost_usd": 0.072139,
+          "qa_usage": {
+            "prompt_tokens": 1329,
+            "candidates_tokens": 142,
+            "thoughts_tokens": 510,
+            "cost_usd": 0.002621
+          },
+          "qa": {
+            "physical_suit_count": 3,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image correctly depicts a sorrowful cloaked figure by a river with a bridge and castle. There are exactly 3 cups present: two spilled on the ground and one upright behind the figure, matching the allowed count and scene description perfectly."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "cup_03",
+      "name": "圣杯三·涟漪齐奏",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_cup_03.png",
+      "bytes": 1956059,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073437,
+      "qa_cost_usd": 0.00305,
+      "errors": [],
+      "elapsed_s": 84.77,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Cups03.png"
+          ],
+          "bytes": 1956059,
+          "prompt_tokens": 3774,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1450,
+          "total_tokens": 6344,
+          "gen_cost_usd": 0.073437,
+          "qa_usage": {
+            "prompt_tokens": 1317,
+            "candidates_tokens": 134,
+            "thoughts_tokens": 663,
+            "cost_usd": 0.00305
+          },
+          "qa": {
+            "physical_suit_count": 3,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image perfectly matches the requested scene with three maidens each holding a single cup in a dark harvest garden. The count is correct, there are no floating objects, and no cropping issues were detected."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "cup_queen",
+      "name": "圣杯王后·潮汐女主",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_cup_queen.png",
+      "bytes": 2179268,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073633,
+      "qa_cost_usd": 0.002382,
+      "errors": [],
+      "elapsed_s": 193.41,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Cups13.png"
+          ],
+          "bytes": 2179268,
+          "prompt_tokens": 3794,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1512,
+          "total_tokens": 6426,
+          "gen_cost_usd": 0.073633,
+          "qa_usage": {
+            "prompt_tokens": 1320,
+            "candidates_tokens": 147,
+            "thoughts_tokens": 427,
+            "cost_usd": 0.002382
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image perfectly matches the scene description: a serene queen holding a single winged, lidded cup on a shell-motif throne by the sea. There is no cropping of the head or crown, and the count of the suit object is exactly 1 as required."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "wand_01",
+      "name": "权杖王牌·初火",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_wand_01.png",
+      "bytes": 1537730,
+      "attempts": 3,
+      "retries_429": 0,
+      "rejected_attempts": 2,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.215284,
+      "qa_cost_usd": 0.014403,
+      "errors": [],
+      "elapsed_s": 369.2,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1936594,
+          "prompt_tokens": 2671,
+          "candidates_tokens": 1194,
+          "thoughts_tokens": 1096,
+          "total_tokens": 4961,
+          "gen_cost_usd": 0.071823,
+          "qa_usage": {
+            "prompt_tokens": 1318,
+            "candidates_tokens": 125,
+            "thoughts_tokens": 1567,
+            "cost_usd": 0.005735
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": false,
+            "passed": false,
+            "reason": "The image includes several detached floating leaf-like shapes near the staff, which violates the specific requirement of 'ZERO detached floating leaves' in the scene description."
+          }
+        },
+        {
+          "attempt": 2,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1933393,
+          "prompt_tokens": 2671,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1111,
+          "total_tokens": 4902,
+          "gen_cost_usd": 0.071869,
+          "qa_usage": {
+            "prompt_tokens": 1318,
+            "candidates_tokens": 146,
+            "thoughts_tokens": 1401,
+            "cost_usd": 0.0053
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": false,
+            "passed": false,
+            "reason": "The image fails the 'ZERO detached floating leaves' constraint as there is a small detached leaf/petal floating to the right of the staff's tip. Additionally, the tip features a prominent flame rather than a 'subtle glowing ember tip' as specified."
+          }
+        },
+        {
+          "attempt": 3,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1537730,
+          "prompt_tokens": 2671,
+          "candidates_tokens": 1168,
+          "thoughts_tokens": 1019,
+          "total_tokens": 4858,
+          "gen_cost_usd": 0.071592,
+          "qa_usage": {
+            "prompt_tokens": 1318,
+            "candidates_tokens": 139,
+            "thoughts_tokens": 764,
+            "cost_usd": 0.003368
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image perfectly matches the target scene with one gnarled staff held by a hand emerging from clouds. The leaves are all attached to the staff, the tip is glowing, and the subject is fully contained within the frame."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "wand_03",
+      "name": "权杖三·远眺",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_wand_03.png",
+      "bytes": 1762369,
+      "attempts": 2,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 1,
+      "gen_cost_usd": 0.072434,
+      "qa_cost_usd": 0.003217,
+      "errors": [
+        "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}"
+      ],
+      "elapsed_s": 130.34,
+      "attempt_logs": [
+        {
+          "attempt": 2,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1762369,
+          "prompt_tokens": 2663,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1301,
+          "total_tokens": 5084,
+          "gen_cost_usd": 0.072434,
+          "qa_usage": {
+            "prompt_tokens": 1323,
+            "candidates_tokens": 157,
+            "thoughts_tokens": 695,
+            "cost_usd": 0.003217
+          },
+          "qa": {
+            "physical_suit_count": 2,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image correctly depicts a cloaked traveler on a sea cliff looking at distant sails. There are exactly 2 staves (one held, one planted at an angle), which is within the allowed count [1, 2] for this specific prompt variation. No subjects are cropped, and the style is appropriate."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "wand_06",
+      "name": "权杖六·凯旋",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_wand_06.png",
+      "bytes": 2024989,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.074252,
+      "qa_cost_usd": 0.003536,
+      "errors": [],
+      "elapsed_s": 37.91,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 2024989,
+          "prompt_tokens": 2674,
+          "candidates_tokens": 1150,
+          "thoughts_tokens": 1905,
+          "total_tokens": 5729,
+          "gen_cost_usd": 0.074252,
+          "qa_usage": {
+            "prompt_tokens": 1329,
+            "candidates_tokens": 137,
+            "thoughts_tokens": 820,
+            "cost_usd": 0.003536
+          },
+          "qa": {
+            "physical_suit_count": 3,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image correctly depicts a victor on a white horse with two foot companions, each holding a wand, for a total of 3 wands. All subjects are fully within the frame and the style matches the requirements."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "wand_queen",
+      "name": "权杖王后·炽冠咏叹",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_wand_queen.png",
+      "bytes": 1856572,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.070797,
+      "qa_cost_usd": 0.003335,
+      "errors": [],
+      "elapsed_s": 32.33,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Wands13.png"
+          ],
+          "bytes": 1856572,
+          "prompt_tokens": 3793,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 567,
+          "total_tokens": 5480,
+          "gen_cost_usd": 0.070797,
+          "qa_usage": {
+            "prompt_tokens": 1319,
+            "candidates_tokens": 130,
+            "thoughts_tokens": 762,
+            "cost_usd": 0.003335
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image perfectly matches the requested scene with a queen holding a single wand and sunflower, accompanied by a black cat. No elements are cropped, and there is no text or border."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "coin_01",
+      "name": "星币王牌·初铸之币",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_coin_01.png",
+      "bytes": 2068789,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072257,
+      "qa_cost_usd": 0.002822,
+      "errors": [],
+      "elapsed_s": 38.08,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Pents01.png"
+          ],
+          "bytes": 2068789,
+          "prompt_tokens": 3760,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1059,
+          "total_tokens": 5939,
+          "gen_cost_usd": 0.072257,
+          "qa_usage": {
+            "prompt_tokens": 1319,
+            "candidates_tokens": 148,
+            "thoughts_tokens": 573,
+            "cost_usd": 0.002822
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image correctly depicts a single large engraved gold pentacle coin held by a hand emerging from clouds, positioned above a stone rose-arch, path, and lilies. There are no additional floating coins, no style violations, and all subjects are well-framed without cropping."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "coin_08",
+      "name": "星币八·赎时典契",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_coin_08.png",
+      "bytes": 1806925,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.070322,
+      "qa_cost_usd": 0.003999,
+      "errors": [],
+      "elapsed_s": 89.3,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1806925,
+          "prompt_tokens": 2669,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 596,
+          "total_tokens": 4385,
+          "gen_cost_usd": 0.070322,
+          "qa_usage": {
+            "prompt_tokens": 1331,
+            "candidates_tokens": 148,
+            "thoughts_tokens": 963,
+            "cost_usd": 0.003999
+          },
+          "qa": {
+            "physical_suit_count": 2,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image features an artisan working on a single pentacle coin with one additional finished coin resting on the table, totaling 2. This matches the target scene and count requirements perfectly. There are no vertical rows of hanging coins, and the head/tools are not cropped."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "coin_03",
+      "name": "星币三·铸币飞掷",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_coin_03.png",
+      "bytes": 2025731,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.072793,
+      "qa_cost_usd": 0.00457,
+      "errors": [],
+      "elapsed_s": 45.62,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Pents03.png"
+          ],
+          "bytes": 2025731,
+          "prompt_tokens": 3789,
+          "candidates_tokens": 1196,
+          "thoughts_tokens": 1233,
+          "total_tokens": 6218,
+          "gen_cost_usd": 0.072793,
+          "qa_usage": {
+            "prompt_tokens": 1323,
+            "candidates_tokens": 151,
+            "thoughts_tokens": 1152,
+            "cost_usd": 0.00457
+          },
+          "qa": {
+            "physical_suit_count": 3,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image perfectly matches the scene description. It shows a mason on a stool carving an archway, two patrons inspecting a blueprint, and three pentacles integrated into the stonework tracery. There are no floating coins, and no main subjects or suit objects are cropped at the edges."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "coin_king",
+      "name": "星币国王·黄金律令",
+      "category": "public_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_coin_king.png",
+      "bytes": 1897396,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.073745,
+      "qa_cost_usd": 0.003547,
+      "errors": [],
+      "elapsed_s": 35.02,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png",
+            "Pents14.png"
+          ],
+          "bytes": 1897396,
+          "prompt_tokens": 3784,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1551,
+          "total_tokens": 6455,
+          "gen_cost_usd": 0.073745,
+          "qa_usage": {
+            "prompt_tokens": 1323,
+            "candidates_tokens": 141,
+            "thoughts_tokens": 821,
+            "cost_usd": 0.003547
+          },
+          "qa": {
+            "physical_suit_count": 1,
+            "floating_or_array": false,
+            "oil_or_van_gogh_swirls": false,
+            "cropped_head_or_subject": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image accurately depicts the King in grapevine-embroidered robes seated on a bull-carved throne, resting his hand on a single gold pentacle coin. All subject elements are within the frame, and the suit count is correct."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "chatgpt_c08",
+      "name": "ChatGPT·万象真言",
+      "category": "anime_ult",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_chatgpt_c08.png",
+      "bytes": 1755249,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071252,
+      "qa_cost_usd": 0.00683,
+      "errors": [],
+      "elapsed_s": 99.83,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "ref_gpt.jpg"
+          ],
+          "bytes": 1755249,
+          "prompt_tokens": 1667,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1073,
+          "total_tokens": 3860,
+          "gen_cost_usd": 0.071252,
+          "qa_usage": {
+            "prompt_tokens": 2471,
+            "candidates_tokens": 176,
+            "thoughts_tokens": 1689,
+            "cost_usd": 0.00683
+          },
+          "qa": {
+            "matches_character_sheet": true,
+            "cropped_head_horns_ears_or_buns": false,
+            "copied_reference_layout_collage": false,
+            "has_baked_text_or_border": false,
+            "passed": true,
+            "reason": "Image 1 is an excellent match for the character reference sheet. It accurately depicts the white wavy hair with ahoge, two segmented horns, elf ears, lilac eyes, and the specific white Chinese-style gown with detached sleeves. The white dragon wings and tail are present and not clipped. The hairpin is correctly placed on the character's left side. The companion cloud spirit and the golden knot astrolabe are both included as requested, with the astrolabe following the interwoven knot theme seen on the outfit."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "claude_c08",
+      "name": "Claude·千页壁垒",
+      "category": "anime_ult",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_claude_c08.png",
+      "bytes": 1848197,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.071549,
+      "qa_cost_usd": 0.003923,
+      "errors": [],
+      "elapsed_s": 62.7,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "ref_claude.jpg"
+          ],
+          "bytes": 1848197,
+          "prompt_tokens": 1611,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1181,
+          "total_tokens": 3912,
+          "gen_cost_usd": 0.071549,
+          "qa_usage": {
+            "prompt_tokens": 2457,
+            "candidates_tokens": 145,
+            "thoughts_tokens": 753,
+            "cost_usd": 0.003923
+          },
+          "qa": {
+            "matches_character_sheet": true,
+            "cropped_head_horns_ears_or_buns": false,
+            "copied_reference_layout_collage": false,
+            "has_baked_text_or_border": false,
+            "passed": true,
+            "reason": "Image 1 accurately depicts Claude's character design from the reference sheet, including her copper-orange hair, amber-gold eyes, the sunburst daisy clip with ribbons on her left side, and her complex outfit. The illustration correctly shows her wielding magical tomes with the required sunburst tooling and golden magical effects in a single, high-quality artwork."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "gemini_c08",
+      "name": "Gemini·终曲双星落",
+      "category": "anime_ult",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_gemini_c08.png",
+      "bytes": 1855033,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.07022,
+      "qa_cost_usd": 0.004089,
+      "errors": [],
+      "elapsed_s": 103.38,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "ref_gemini.jpg"
+          ],
+          "bytes": 1855033,
+          "prompt_tokens": 1685,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 726,
+          "total_tokens": 3531,
+          "gen_cost_usd": 0.07022,
+          "qa_usage": {
+            "prompt_tokens": 2495,
+            "candidates_tokens": 139,
+            "thoughts_tokens": 808,
+            "cost_usd": 0.004089
+          },
+          "qa": {
+            "matches_character_sheet": true,
+            "cropped_head_horns_ears_or_buns": false,
+            "copied_reference_layout_collage": false,
+            "has_baked_text_or_border": false,
+            "passed": true,
+            "reason": "Image 1 accurately depicts the character's gradient hair, twin buns, cat ears, and star clip placement. The heterochromia matches the specification with the magenta-pink eye on the viewer's left and amber-gold on the right. Both sets of starlight blades are present, and no key features are cropped."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "legend_chariot",
+      "name": "战车·正位",
+      "category": "anime_legend",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_legend_chariot.png",
+      "bytes": 1871257,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.07164,
+      "qa_cost_usd": 0.002692,
+      "errors": [],
+      "elapsed_s": 45.48,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "07_Chariot.png"
+          ],
+          "bytes": 1871257,
+          "prompt_tokens": 1614,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1211,
+          "total_tokens": 3945,
+          "gen_cost_usd": 0.07164,
+          "qa_usage": {
+            "prompt_tokens": 1310,
+            "candidates_tokens": 155,
+            "thoughts_tokens": 524,
+            "cost_usd": 0.002692
+          },
+          "qa": {
+            "luminous_anime_fantasy_style": true,
+            "still_looks_like_old_1909_print": false,
+            "cropped_canopy_banner_or_subject": false,
+            "has_roman_numeral_or_title_text": false,
+            "has_gore": false,
+            "passed": true,
+            "reason": "The image perfectly meets all requirements: it is in a vibrant luminous anime style, features an armored golden-haired star-crowned charioteer in a starry canopy chariot, includes one black and one white sphinx, displays a distant glowing spire city, and has Art Nouveau gold corners with no text or cropping."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "legend_death",
+      "name": "死神·正位",
+      "category": "anime_legend",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_legend_death.png",
+      "bytes": 1669451,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.069761,
+      "qa_cost_usd": 0.002435,
+      "errors": [],
+      "elapsed_s": 24.31,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "13_Death.png"
+          ],
+          "bytes": 1669451,
+          "prompt_tokens": 1612,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 585,
+          "total_tokens": 3317,
+          "gen_cost_usd": 0.069761,
+          "qa_usage": {
+            "prompt_tokens": 1311,
+            "candidates_tokens": 147,
+            "thoughts_tokens": 446,
+            "cost_usd": 0.002435
+          },
+          "qa": {
+            "luminous_anime_fantasy_style": true,
+            "still_looks_like_old_1909_print": false,
+            "cropped_canopy_banner_or_subject": false,
+            "has_roman_numeral_or_title_text": false,
+            "has_gore": false,
+            "passed": true,
+            "reason": "The image successfully captures the luminous anime fantasy aesthetic. It features a dignified knight in obsidian-silver armor on a white horse, holding a black banner with a white rose. The background includes the required twin towers and golden dawn, and there is no gore or text present."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "claude_c01",
+      "name": "温厚守势",
+      "category": "char_common_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_claude_c01.png",
+      "bytes": 2242912,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.070974,
+      "qa_cost_usd": 0.003305,
+      "errors": [],
+      "elapsed_s": 28.55,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 2242912,
+          "prompt_tokens": 2653,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 816,
+          "total_tokens": 4589,
+          "gen_cost_usd": 0.070974,
+          "qa_usage": {
+            "prompt_tokens": 1271,
+            "candidates_tokens": 120,
+            "thoughts_tokens": 770,
+            "cost_usd": 0.003305
+          },
+          "qa": {
+            "has_human_or_face": false,
+            "bold_dark_woodcut_style": true,
+            "cropped_artifact": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The image successfully captures the woodcut artifact still-life aesthetic without any human elements. It includes all required components: the sunburst-embossed tome, the wand, and the circular barrier rings on a dark pedestal."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "gemini_c01",
+      "name": "双芒轻刺",
+      "category": "char_common_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_gemini_c01.png",
+      "bytes": 1998280,
+      "attempts": 2,
+      "retries_429": 1,
+      "rejected_attempts": 0,
+      "failed_attempts": 1,
+      "gen_cost_usd": 0.072153,
+      "qa_cost_usd": 0.00246,
+      "errors": [
+        "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.', 'status': 'RESOURCE_EXHAUSTED'}}"
+      ],
+      "elapsed_s": 65.38,
+      "attempt_logs": [
+        {
+          "attempt": 2,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1998280,
+          "prompt_tokens": 2658,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 1208,
+          "total_tokens": 4986,
+          "gen_cost_usd": 0.072153,
+          "qa_usage": {
+            "prompt_tokens": 1278,
+            "candidates_tokens": 123,
+            "thoughts_tokens": 484,
+            "cost_usd": 0.00246
+          },
+          "qa": {
+            "has_human_or_face": false,
+            "bold_dark_woodcut_style": true,
+            "cropped_artifact": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The artwork perfectly matches the woodcut style requirements with two distinctively tinted daggers (rose-copper and ice-blue), a faceted four-point star, and an obsidian rock base, all without any human elements or unwanted borders."
+          }
+        }
+      ]
+    },
+    {
+      "card_id": "qwen_c01",
+      "name": "折扇点吉",
+      "category": "char_common_woodcut",
+      "status": "generated",
+      "path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\卡牌风格方案_v5_分层测试\\raw\\v5_raw_qwen_c01.png",
+      "bytes": 1796152,
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "failed_attempts": 0,
+      "gen_cost_usd": 0.069805,
+      "qa_cost_usd": 0.003211,
+      "errors": [],
+      "elapsed_s": 119.98,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "refs": [
+            "v5_raw_sword_03.png",
+            "v5_raw_sword_06.png"
+          ],
+          "bytes": 1796152,
+          "prompt_tokens": 2667,
+          "candidates_tokens": 1120,
+          "thoughts_tokens": 424,
+          "total_tokens": 4211,
+          "gen_cost_usd": 0.069805,
+          "qa_usage": {
+            "prompt_tokens": 1286,
+            "candidates_tokens": 132,
+            "thoughts_tokens": 724,
+            "cost_usd": 0.003211
+          },
+          "qa": {
+            "has_human_or_face": false,
+            "bold_dark_woodcut_style": true,
+            "cropped_artifact": false,
+            "has_baked_text_or_border": false,
+            "scene_match": true,
+            "passed": true,
+            "reason": "The artwork perfectly adheres to the woodcut style without any human figures. It accurately depicts the dark-indigo folding fan with golden cloud patterns and the specific 3-petal star emblem, positioned next to a brass astrolabe and two copper coins on a dark table as specified."
+          }
+        }
+      ]
+    }
+  ]
+}

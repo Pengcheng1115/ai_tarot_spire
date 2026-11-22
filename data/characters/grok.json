@@ -1,0 +1,929 @@
+{
+  "id": "grok",
+  "name": "Grok",
+  "arcana": "XV 恶魔",
+  "suit": "coin",
+  "axis": "coinA",
+  "look": "金色双马尾、恶魔蝙蝠翼、黑红裙装、巨斧（@ZipZipPipe 原设）",
+  "main_passive": {
+    "name": "恶魔高利贷",
+    "text": "每回合第 1 次因自身效果（如契约）失去生命时，获得 1 层锋锐。在失去过生命的回合击败敌人时，回复 4 点生命。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "enemy_killed",
+        "cond": {
+          "hp_lost_this_turn": true
+        },
+        "effects": [
+          {
+            "op": "heal",
+            "n": 4
+          }
+        ]
+      }
+    ],
+    "special": "grok_contract_sharpness"
+  },
+  "companion_passive": {
+    "name": "恶魔定金",
+    "text": "每场战斗开始时，失去 1 点生命，获得 1 点能量并抽 1 张牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 1
+          },
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ]
+      }
+    ]
+  },
+  "resonance_upgrade": {
+    "text": "每场战斗开始时，失去 1 点生命，获得 1 点能量、抽 1 张牌，并将 2 张「星币」加入手牌。",
+    "effects": [
+      {
+        "op": "hook",
+        "trigger": "battle_start",
+        "effects": [
+          {
+            "op": "lose_hp",
+            "n": 1
+          },
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 2,
+            "to": "hand"
+          }
+        ]
+      }
+    ]
+  },
+  "archetypes": {
+    "甲": "血契狂赌：主动契约自损，换锋锐、过牌和爆发。",
+    "乙": "破戒狂斧：混搭宝剑多段攻击，切花色净化后连斩收割。"
+  },
+  "cards": [
+    {
+      "id": "grok_c01",
+      "name": "恶魔斩斧",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "basic",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。造成 2 点伤害。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 2,
+          "hits": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "契约 1。造成 4 点伤害。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 4,
+            "hits": 1,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "黑红裙装少女单手抡起巨大的暗金恶魔巨斧，斧刃溅起赤红火星",
+      "notes": "主命起始牌 1/2：开局稳定触发主命被动。"
+    },
+    {
+      "id": "grok_c02",
+      "name": "违禁护符",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "basic",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。获得 2 点格挡。抽 1 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 2
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "契约 1。获得 4 点格挡。抽 1 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 4
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "刻着羊角恶魔纹路的裂纹黑金星币，边缘渗出微弱红光",
+      "notes": "主命起始牌 2/2。审校：格挡 8→7（附带抽牌需下调）。"
+    },
+    {
+      "id": "grok_c03",
+      "name": "痛觉回扣",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 6 点伤害。本回合你每失去 1 点生命，伤害 +1。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 1,
+          "target": "enemy",
+          "plus_per": {
+            "source": "hp_lost_this_turn",
+            "k": 1
+          }
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 8 点伤害。本回合你每失去 1 点生命，伤害 +2。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 8,
+            "hits": 1,
+            "target": "enemy",
+            "plus_per": {
+              "source": "hp_lost_this_turn",
+              "k": 2
+            }
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "缠绕锯齿红芒的斧柄锁链，拉得越紧刃口越亮",
+      "notes": "流派甲普通 1/3：同回合契约后的收割。"
+    },
+    {
+      "id": "grok_c04",
+      "name": "预支代价",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "contract:1",
+        "exhaust"
+      ],
+      "text": "契约 1。获得 1 点能量，将 1 张「星币」加入手牌。消耗。",
+      "effects": [
+        {
+          "op": "energy",
+          "n": 1
+        },
+        {
+          "op": "create",
+          "card_id": "coin_token",
+          "n": 1,
+          "to": "hand"
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "契约 1。获得 1 点能量，抽 1 张牌，将 1 张「星币」加入手牌。消耗。",
+        "effects": [
+          {
+            "op": "energy",
+            "n": 1
+          },
+          {
+            "op": "draw",
+            "n": 1
+          },
+          {
+            "op": "create",
+            "card_id": "coin_token",
+            "n": 1,
+            "to": "hand"
+          }
+        ],
+        "keywords": [
+          "contract:1",
+          "exhaust"
+        ]
+      },
+      "art_hint": "推向桌心的金红筹码与一张盖着恶魔爪印的空白星币借据",
+      "notes": "流派甲普通 2/3。审校：原稿 0 费回 1 能量 + 抽 1 且不消耗，可循环提速，抽牌挪到升级版。"
+    },
+    {
+      "id": "grok_c05",
+      "name": "嘴硬心狠",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。获得 10 点格挡。给予目标 1 层易伤。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 10
+        },
+        {
+          "op": "apply",
+          "status": "vulnerable",
+          "n": 1,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "契约 1。获得 13 点格挡。给予目标 2 层易伤。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 13
+          },
+          {
+            "op": "apply",
+            "status": "vulnerable",
+            "n": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "恶魔蝙蝠翼合拢护在身前，金色双马尾少女偏头露出挑衅笑容",
+      "notes": "流派甲普通 3/3。审校：群体易伤改单体、格挡 9→8，普通牌不该带 1 费群易伤。"
+    },
+    {
+      "id": "grok_c06",
+      "name": "拆台焚约",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。造成 17 点伤害。消耗 1 张手牌，抽 1 张牌。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 17,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "exhaust_hand",
+          "n": 1,
+          "choose": true
+        },
+        {
+          "op": "draw",
+          "n": 1
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "契约 1。造成 22 点伤害。消耗 1 张手牌，抽 1 张牌。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 22,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "exhaust_hand",
+            "n": 1,
+            "choose": true
+          },
+          {
+            "op": "draw",
+            "n": 1
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "巨斧将一张旧卡牌当空劈成两半，断口燃起黑红火焰",
+      "notes": "流派甲罕见 1/2：烧掉状态 / 诅咒。审校：伤害 18/24→16/21。"
+    },
+    {
+      "id": "grok_c07",
+      "name": "放纵盛宴",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "uncommon",
+      "type": "power",
+      "cost": 1,
+      "keywords": [],
+      "text": "每回合开始时，失去 1 点生命，获得 4 点格挡并抽 1 张牌。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "turn_start",
+          "effects": [
+            {
+              "op": "lose_hp",
+              "n": 1
+            },
+            {
+              "op": "block",
+              "value": 4
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "每回合开始时，失去 1 点生命，获得 4 点格挡并抽 1 张牌。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "turn_start",
+            "effects": [
+              {
+                "op": "lose_hp",
+                "n": 1
+              },
+              {
+                "op": "block",
+                "value": 4
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "黑红蕾丝长桌上堆满散落星币与倾倒酒杯，蝙蝠翼在暗影中舒展",
+      "notes": "流派甲罕见 2/2：每回合稳定触发主命被动。"
+    },
+    {
+      "id": "grok_c08",
+      "name": "魔鬼终约",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "coinA",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每当你失去生命，获得 5 点格挡并抽 1 张牌（每回合最多 1 次）。失去过生命的回合结束时，回复 5 点生命。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "hp_lost",
+          "effects": [
+            {
+              "op": "block",
+              "value": 5
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        },
+        {
+          "op": "hook",
+          "trigger": "turn_end",
+          "cond": {
+            "hp_lost_this_turn": true
+          },
+          "effects": [
+            {
+              "op": "heal",
+              "n": 5
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每当你失去生命，获得 5 点格挡并抽 1 张牌（每回合最多 1 次）。失去过生命的回合结束时，回复 5 点生命。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "hp_lost",
+            "effects": [
+              {
+                "op": "block",
+                "value": 5
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          },
+          {
+            "op": "hook",
+            "trigger": "turn_end",
+            "cond": {
+              "hp_lost_this_turn": true
+            },
+            "effects": [
+              {
+                "op": "heal",
+                "n": 5
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "巨大的黑金恶魔契约在半空展开，少女挥动巨斧斩断上方锁链",
+      "notes": "流派甲稀有终点：自损转防御、过牌与续航。"
+    },
+    {
+      "id": "grok_c09",
+      "name": "狂斧二连",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。造成 6 点伤害 2 次。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 6,
+          "hits": 2,
+          "target": "enemy"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "契约 1。造成 7 点伤害 2 次。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 7,
+            "hits": 2,
+            "target": "enemy"
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "沉重巨斧左右回旋劈出两道交错的黑红裂风",
+      "notes": "流派乙普通 1/3：多段攻击吃满锋锐。"
+    },
+    {
+      "id": "grok_c10",
+      "name": "越界交锋",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "attack",
+      "cost": 1,
+      "keywords": [],
+      "text": "造成 7 点伤害，获得 4 点格挡。将连打花色设为宝剑（保留当前计数）。",
+      "effects": [
+        {
+          "op": "damage",
+          "value": 7,
+          "hits": 1,
+          "target": "enemy"
+        },
+        {
+          "op": "block",
+          "value": 4
+        },
+        {
+          "op": "chain_set",
+          "suit": "sword"
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "造成 10 点伤害，获得 6 点格挡。将连打花色设为宝剑（保留当前计数）。",
+        "effects": [
+          {
+            "op": "damage",
+            "value": 10,
+            "hits": 1,
+            "target": "enemy"
+          },
+          {
+            "op": "block",
+            "value": 6
+          },
+          {
+            "op": "chain_set",
+            "suit": "sword"
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "星币在巨斧刃口震碎，化作几缕掠向目标的青色剑风",
+      "notes": "流派乙普通 2/3：星币连打转接宝剑。审校：删掉净化进度 +1，原稿既保连打又推净化，两头都占。"
+    },
+    {
+      "id": "grok_c11",
+      "name": "趁乱打劫",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "common",
+      "type": "skill",
+      "cost": 1,
+      "keywords": [],
+      "text": "获得 8 点格挡。若本回合已净化过敌人，回复 3 点生命并抽 2 张牌。",
+      "effects": [
+        {
+          "op": "block",
+          "value": 8
+        },
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "heal",
+              "n": 3
+            },
+            {
+              "op": "draw",
+              "n": 2
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "获得 11 点格挡。若本回合已净化过敌人，回复 3 点生命并抽 2 张牌。",
+        "effects": [
+          {
+            "op": "block",
+            "value": 11
+          },
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "heal",
+                "n": 3
+              },
+              {
+                "op": "draw",
+                "n": 2
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "逆位牌翻正发亮的瞬间，黑红袖口顺势抓走桌边两张新牌",
+      "notes": "流派乙普通 3/3：净化回报。审校：格挡 7→6。"
+    },
+    {
+      "id": "grok_c12",
+      "name": "破戒乱舞",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "uncommon",
+      "type": "attack",
+      "cost": 2,
+      "keywords": [
+        "contract:1"
+      ],
+      "text": "契约 1。造成 7 点伤害 3 次。若本回合已净化过敌人，改为 4 次。",
+      "effects": [
+        {
+          "op": "if",
+          "cond": {
+            "purified_this_turn": true
+          },
+          "then": [
+            {
+              "op": "damage",
+              "value": 7,
+              "hits": 4,
+              "target": "enemy"
+            }
+          ],
+          "else": [
+            {
+              "op": "damage",
+              "value": 7,
+              "hits": 3,
+              "target": "enemy"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 2,
+        "text": "契约 1。造成 8 点伤害 3 次。若本回合已净化过敌人，改为 4 次。",
+        "effects": [
+          {
+            "op": "if",
+            "cond": {
+              "purified_this_turn": true
+            },
+            "then": [
+              {
+                "op": "damage",
+                "value": 8,
+                "hits": 4,
+                "target": "enemy"
+              }
+            ],
+            "else": [
+              {
+                "op": "damage",
+                "value": 8,
+                "hits": 3,
+                "target": "enemy"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "contract:1"
+        ]
+      },
+      "art_hint": "金色双马尾飞起，恶魔少女在半空连续劈出四道重叠斧影",
+      "notes": "流派乙罕见 1/2：先切花色净化再抡斧。"
+    },
+    {
+      "id": "grok_c13",
+      "name": "跨界赃款",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "uncommon",
+      "type": "skill",
+      "cost": 0,
+      "keywords": [
+        "exhaust"
+      ],
+      "text": "抽 1 张牌。若本回合打出过宝剑牌，获得 1 点能量、1 层锋锐并回复 3 点生命。消耗。",
+      "effects": [
+        {
+          "op": "draw",
+          "n": 1
+        },
+        {
+          "op": "if",
+          "cond": {
+            "suit_played_this_turn": {
+              "suit": "sword",
+              "n": 1
+            }
+          },
+          "then": [
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "apply",
+              "status": "sharpness",
+              "n": 1,
+              "target": "self"
+            },
+            {
+              "op": "heal",
+              "n": 3
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 0,
+        "text": "抽 2 张牌。若本回合打出过宝剑牌，获得 1 点能量、1 层锋锐并回复 3 点生命。消耗。",
+        "effects": [
+          {
+            "op": "draw",
+            "n": 2
+          },
+          {
+            "op": "if",
+            "cond": {
+              "suit_played_this_turn": {
+                "suit": "sword",
+                "n": 1
+              }
+            },
+            "then": [
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "apply",
+                "status": "sharpness",
+                "n": 1,
+                "target": "self"
+              },
+              {
+                "op": "heal",
+                "n": 3
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          "exhaust"
+        ]
+      },
+      "art_hint": "黑红裙摆下露出半截借来的星芒短剑与一捧闪亮星币",
+      "notes": "流派乙罕见 2/2。审校：0 费永久锋锐 2→1。"
+    },
+    {
+      "id": "grok_c14",
+      "name": "乱世掀桌",
+      "pool": "character",
+      "owner": "grok",
+      "suit": "coin",
+      "rank": "-",
+      "axis": "swordA",
+      "rarity": "rare",
+      "type": "power",
+      "cost": 2,
+      "keywords": [],
+      "text": "每回合首次净化敌人时，回复 5 点生命，获得 1 点能量并抽 1 张牌。每当你打出宝剑牌，对所有敌人造成 5 点伤害。",
+      "effects": [
+        {
+          "op": "hook",
+          "trigger": "purify",
+          "effects": [
+            {
+              "op": "heal",
+              "n": 5
+            },
+            {
+              "op": "energy",
+              "n": 1
+            },
+            {
+              "op": "draw",
+              "n": 1
+            }
+          ],
+          "limit_per_turn": 1
+        },
+        {
+          "op": "hook",
+          "trigger": "suit_played:sword",
+          "effects": [
+            {
+              "op": "damage",
+              "value": 5,
+              "hits": 1,
+              "target": "all"
+            }
+          ]
+        }
+      ],
+      "upgrade": {
+        "cost": 1,
+        "text": "每回合首次净化敌人时，回复 5 点生命，获得 1 点能量并抽 1 张牌。每当你打出宝剑牌，对所有敌人造成 5 点伤害。",
+        "effects": [
+          {
+            "op": "hook",
+            "trigger": "purify",
+            "effects": [
+              {
+                "op": "heal",
+                "n": 5
+              },
+              {
+                "op": "energy",
+                "n": 1
+              },
+              {
+                "op": "draw",
+                "n": 1
+              }
+            ],
+            "limit_per_turn": 1
+          },
+          {
+            "op": "hook",
+            "trigger": "suit_played:sword",
+            "effects": [
+              {
+                "op": "damage",
+                "value": 5,
+                "hits": 1,
+                "target": "all"
+              }
+            ]
+          }
+        ],
+        "keywords": []
+      },
+      "art_hint": "恶魔少女一脚踹翻占卜牌桌，星币与宝剑漫天飞舞，肩扛巨斧肆意大笑",
+      "notes": "流派乙稀有终点。审校：回血 4→3、宝剑群伤 4→3。"
+    }
+  ]
+}

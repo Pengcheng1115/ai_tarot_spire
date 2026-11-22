@@ -1,0 +1,1546 @@
+{
+  "sword_01": {
+    "roman": "王牌",
+    "shortName": "宝剑王牌",
+    "floatTag": "2 连击",
+    "upFloatTag": "2 连击",
+    "text1a": "造成 2 点伤害 2 次。",
+    "upText1a": "造成 3 点伤害 2 次。"
+  },
+  "sword_02": {
+    "roman": "II",
+    "shortName": "宝剑二",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，施加 2 层印记。",
+    "upText1a": "7 格挡，施加 3 层印记。"
+  },
+  "sword_03": {
+    "roman": "III",
+    "shortName": "宝剑三·裂风",
+    "floatTag": "2 连击",
+    "upFloatTag": "2 连击",
+    "text1a": "造成 4 点伤害 2 次。",
+    "upText1a": "造成 5 点伤害 2 次。"
+  },
+  "sword_04": {
+    "roman": "IV",
+    "shortName": "宝剑四",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 格挡，抽 1 牌；若已净化再抽 1 张。",
+    "upText1a": "获得 7 格挡，抽 1 牌；若已净化再抽 1 张。"
+  },
+  "sword_05": {
+    "roman": "V",
+    "shortName": "宝剑五·夺胜",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 8 伤；目标有印记再施加 2 层印记。",
+    "upText1a": "造成 10 伤；目标有印记再施加 3 层印记。"
+  },
+  "sword_06": {
+    "roman": "VI",
+    "shortName": "宝剑六·渡风",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "获得1层锋锐，抽1牌。",
+    "upText1a": "获得2层锋锐，抽1牌。"
+  },
+  "sword_07": {
+    "roman": "VII",
+    "shortName": "宝剑七·隐锋",
+    "floatTag": "限 2 次",
+    "upFloatTag": "限 2 次",
+    "text1a": "前 2 张宝剑：全敌施加 1 层印记。",
+    "upText1a": "前 2 张宝剑：全敌施加 1 层印记。"
+  },
+  "sword_08": {
+    "roman": "VIII",
+    "shortName": "宝剑八",
+    "floatTag": "3 连击",
+    "upFloatTag": "3 连击",
+    "text1a": "全敌 3 伤 3 次，施加 1 层虚弱。",
+    "upText1a": "全敌 4 伤 3 次，施加 1 层虚弱。"
+  },
+  "sword_09": {
+    "roman": "IX",
+    "shortName": "宝剑九",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "全敌+2印记、+1易伤。",
+    "upText1a": "全敌+3印记、+2易伤。"
+  },
+  "sword_10": {
+    "roman": "X",
+    "shortName": "宝剑十·终裁",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "10 点伤害，裁决目标。",
+    "upText1a": "13 点伤害，裁决目标。"
+  },
+  "sword_page": {
+    "roman": "侍从",
+    "shortName": "宝剑侍从",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "3 伤 2 次；连打≥2：再 3 伤，抽 1 牌。",
+    "upText1a": "4 伤 2 次；连打≥2：再 4 伤，抽 1 牌。"
+  },
+  "sword_knight": {
+    "roman": "骑士",
+    "shortName": "宝剑骑士",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，+3 印记；连打≥2：裁决目标。",
+    "upText1a": "7 格挡，+4 印记；连打≥2：裁决目标。"
+  },
+  "sword_queen": {
+    "roman": "王后",
+    "shortName": "宝剑王后",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "首次连打≥3：获得 1 锋锐，抽 1 牌。",
+    "upText1a": "首次连打≥3：获得 1 锋锐，抽 1 牌。"
+  },
+  "sword_king": {
+    "roman": "国王",
+    "shortName": "宝剑国王",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初全敌+2印记；攻击牌目标印记≥6裁决。",
+    "upText1a": "回合初全敌+2印记；攻击牌目标印记≥6裁决。"
+  },
+  "cup_01": {
+    "roman": "王牌",
+    "shortName": "圣杯王牌",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "4 格挡，抽 1 张牌。",
+    "upText1a": "6 格挡，抽 1 张牌。"
+  },
+  "cup_02": {
+    "roman": "II",
+    "shortName": "圣杯二",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，施加 2 潮汐。",
+    "upText1a": "7 格挡，施加 3 潮汐。"
+  },
+  "cup_03": {
+    "roman": "III",
+    "shortName": "圣杯三",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "全敌 4 伤，+2 潮汐。",
+    "upText1a": "全敌 5 伤，+3 潮汐。"
+  },
+  "cup_04": {
+    "roman": "IV",
+    "shortName": "圣杯四",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "获得 7 点格挡。",
+    "upText1a": "获得 9 点格挡。"
+  },
+  "cup_05": {
+    "roman": "V",
+    "shortName": "圣杯五",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 伤，每 1 潮汐 +2 伤。",
+    "upText1a": "7 伤，每 1 潮汐 +2 伤。"
+  },
+  "cup_06": {
+    "roman": "VI",
+    "shortName": "圣杯六",
+    "floatTag": "回流·消耗",
+    "upFloatTag": "回流·消耗",
+    "text1a": "回复 2 生命；本回合已净化再回 3 点。",
+    "upText1a": "回复 3 生命；本回合已净化再回 4 点。"
+  },
+  "cup_07": {
+    "roman": "VII",
+    "shortName": "圣杯七",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "施加 3 潮汐、1 虚弱。",
+    "upText1a": "施加 4 潮汐、2 虚弱。"
+  },
+  "cup_08": {
+    "roman": "VIII",
+    "shortName": "圣杯八",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "造成 6 伤，手牌≤3张获 1 能量。",
+    "upText1a": "造成 9 伤，手牌≤3张获 1 能量。"
+  },
+  "cup_09": {
+    "roman": "IX",
+    "shortName": "圣杯九",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "7 格挡(每 1 潮汐+2)，施加 2 潮汐。",
+    "upText1a": "10 格挡(每 1 潮汐+2)，施加 3 潮汐。"
+  },
+  "cup_10": {
+    "roman": "X",
+    "shortName": "圣杯十",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "10 点伤害，抽 1 张牌。",
+    "upText1a": "13 点伤害，抽 1 张牌。"
+  },
+  "cup_page": {
+    "roman": "侍从",
+    "shortName": "圣杯侍从",
+    "floatTag": "",
+    "upFloatTag": "固有",
+    "text1a": "回合初：全敌 +1 潮汐。",
+    "upText1a": "回合初：全敌 +1 潮汐。"
+  },
+  "cup_knight": {
+    "roman": "骑士",
+    "shortName": "圣杯骑士",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "抽 2 张；本回合圣杯达 3 张获 1 能量。",
+    "upText1a": "抽 3 张；本回合圣杯达 3 张获 1 能量。"
+  },
+  "cup_queen": {
+    "roman": "王后",
+    "shortName": "圣杯王后",
+    "floatTag": "限 3 次",
+    "upFloatTag": "限 3 次",
+    "text1a": "前3张圣杯：全敌+1潮汐。",
+    "upText1a": "前3张圣杯：全敌+1潮汐。"
+  },
+  "cup_king": {
+    "roman": "国王",
+    "shortName": "圣杯国王",
+    "floatTag": "限 3 次",
+    "upFloatTag": "限 3 次",
+    "text1a": "打 1 牌后手牌≤3张：获 3 格挡(限3次)",
+    "upText1a": "打 1 牌后手牌≤3张：获 3 格挡(限3次)"
+  },
+  "wand_01": {
+    "roman": "王牌",
+    "shortName": "权杖王牌·初火",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：+3 格挡。",
+    "upText1a": "回合初：+4 格挡。"
+  },
+  "wand_02": {
+    "roman": "II",
+    "shortName": "权杖二·持盈",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "获得 5 点格挡。",
+    "upText1a": "获得 7 点格挡。"
+  },
+  "wand_03": {
+    "roman": "III",
+    "shortName": "权杖三·远眺",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "获得 4 点格挡。抽 1 张牌。",
+    "upText1a": "获得 6 点格挡。抽 1 张牌。"
+  },
+  "wand_04": {
+    "roman": "IV",
+    "shortName": "权杖四·火帐",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 4 点格挡，抽 2 张牌，选弃 1 张。",
+    "upText1a": "获得 6 点格挡，抽 2 张牌，选弃 1 张。"
+  },
+  "wand_05": {
+    "roman": "V",
+    "shortName": "权杖五·乱斗",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "全敌造成 5 点伤害。",
+    "upText1a": "全敌造成 7 点伤害。"
+  },
+  "wand_06": {
+    "roman": "VI",
+    "shortName": "权杖六·凯旋",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 8 点伤害。"
+  },
+  "wand_07": {
+    "roman": "VII",
+    "shortName": "权杖七·高地",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "造成 10 点伤害，施加 1 层易伤。",
+    "upText1a": "造成 13 点伤害，施加 1 层易伤。"
+  },
+  "wand_08": {
+    "roman": "VIII",
+    "shortName": "权杖八·疾行",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "造成 3 点伤害。连打≥2：抽 1 张牌。",
+    "upText1a": "造成 5 点伤害。连打≥2：抽 1 张牌。"
+  },
+  "wand_09": {
+    "roman": "IX",
+    "shortName": "权杖九·守望",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获 6 格挡；本场打过能力：全敌 +1 虚弱。",
+    "upText1a": "获 9 格挡；本场打过能力：全敌 +1 虚弱。"
+  },
+  "wand_10": {
+    "roman": "X",
+    "shortName": "权杖十·负重",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "获得 10 点格挡。",
+    "upText1a": "获得 13 点格挡。"
+  },
+  "wand_page": {
+    "roman": "侍从",
+    "shortName": "权杖侍从",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "12 点伤害；本场打过≥2能力：+1 能量。",
+    "upText1a": "16 点伤害；本场打过≥2能力：+1 能量。"
+  },
+  "wand_knight": {
+    "roman": "骑士",
+    "shortName": "权杖骑士",
+    "floatTag": "保留·消耗",
+    "upFloatTag": "保留·消耗",
+    "text1a": "5 格挡，抽 2 张；本回合已净化：+1 能量。",
+    "upText1a": "8 格挡，抽 2 张；本回合已净化：+1 能量。"
+  },
+  "wand_queen": {
+    "roman": "王后",
+    "shortName": "权杖王后",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "每打出 1 能力：获得 4 格挡，抽 1 张牌。",
+    "upText1a": "每打出 1 能力：获得 4 格挡，抽 1 张牌。"
+  },
+  "wand_king": {
+    "roman": "国王",
+    "shortName": "权杖国王",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合末：+4 格挡；本场每蓄势成长 1 次+1。",
+    "upText1a": "回合末：+4 格挡；本场每蓄势成长 1 次+1。"
+  },
+  "coin_01": {
+    "roman": "王牌",
+    "shortName": "星币王牌",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 点格挡。占卜 2。",
+    "upText1a": "获得 7 点格挡。占卜 3。"
+  },
+  "coin_02": {
+    "roman": "II",
+    "shortName": "星币二·血铸刃",
+    "floatTag": "契约 3",
+    "upFloatTag": "契约 3",
+    "text1a": "造成 12 点伤害。",
+    "upText1a": "造成 15 点伤害。"
+  },
+  "coin_03": {
+    "roman": "III",
+    "shortName": "星币三",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 5 点伤害。将 1 张星币加入手牌。",
+    "upText1a": "造成 5 点伤害。将 2 张星币加入手牌。"
+  },
+  "coin_04": {
+    "roman": "IV",
+    "shortName": "星币四",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "获得 10 点格挡。",
+    "upText1a": "获得 13 点格挡。"
+  },
+  "coin_05": {
+    "roman": "V",
+    "shortName": "星币五",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "占卜 2，将 1 张星币入手，+8 星尘。",
+    "upText1a": "占卜 3，将 2 张星币入手，+8 星尘。"
+  },
+  "coin_06": {
+    "roman": "VI",
+    "shortName": "星币六",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 伤；本回合失血：再 4 伤抽 1 牌。",
+    "upText1a": "8 伤；本回合失血：再 5 伤抽 1 牌。"
+  },
+  "coin_07": {
+    "roman": "VII",
+    "shortName": "星币七",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "10 伤，+2 易伤，1 星币洗入抽牌堆。",
+    "upText1a": "13 伤，+2 易伤，1 星币洗入抽牌堆。"
+  },
+  "coin_08": {
+    "roman": "VIII",
+    "shortName": "星币八",
+    "floatTag": "契约 3·消耗",
+    "upFloatTag": "契约 3·消耗",
+    "text1a": "获得 1 点能量，抽 1 张牌。",
+    "upText1a": "获得 1 点能量，抽 2 张牌。"
+  },
+  "coin_09": {
+    "roman": "IX",
+    "shortName": "星币九",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 伤。本回合每打出 1 张牌，伤害 +2。",
+    "upText1a": "7 伤。本回合每打出 1 张牌，伤害 +2。"
+  },
+  "coin_10": {
+    "roman": "X",
+    "shortName": "星币十",
+    "floatTag": "",
+    "upFloatTag": "固有",
+    "text1a": "回合初：失去 1 点生命，抽 1 张牌。",
+    "upText1a": "回合初：失去 1 点生命，抽 1 张牌。"
+  },
+  "coin_page": {
+    "roman": "侍从",
+    "shortName": "星币侍从",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "选择消耗 1 手牌，7 格挡，抽 2 张牌。",
+    "upText1a": "选择消耗 1 手牌，10 格挡，抽 2 张牌。"
+  },
+  "coin_knight": {
+    "roman": "骑士",
+    "shortName": "星币骑士",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "占卜 3，抽 2 牌；本回合已净化：+1能量。",
+    "upText1a": "占卜 3，抽 3 牌；本回合已净化：+1能量。"
+  },
+  "coin_queen": {
+    "roman": "王后",
+    "shortName": "星币王后",
+    "floatTag": "限 3 次",
+    "upFloatTag": "限 3 次",
+    "text1a": "失去生命：全敌 5 伤(每回合限3次)",
+    "upText1a": "失去生命：全敌 7 伤(每回合限3次)"
+  },
+  "coin_king": {
+    "roman": "国王",
+    "shortName": "星币国王",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：占卜 3，将 1 张星币入手。",
+    "upText1a": "回合初：占卜 4，将 2 张星币入手。"
+  },
+  "basic_sword_strike": {
+    "roman": "基础",
+    "shortName": "宝剑斩击",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 9 点伤害。"
+  },
+  "basic_wand_strike": {
+    "roman": "基础",
+    "shortName": "权杖击",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 9 点伤害。"
+  },
+  "basic_cup_guard": {
+    "roman": "基础",
+    "shortName": "圣杯守护",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 点格挡。",
+    "upText1a": "获得 8 点格挡。"
+  },
+  "basic_coin_guard": {
+    "roman": "基础",
+    "shortName": "星币守护",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 点格挡。",
+    "upText1a": "获得 8 点格挡。"
+  },
+  "legend_chariot": {
+    "roman": "VII",
+    "shortName": "战车·正位",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "12 伤 2 次，抽 2 张牌。",
+    "upText1a": "16 伤 2 次，抽 2 张牌。"
+  },
+  "legend_emperor": {
+    "roman": "IV",
+    "shortName": "皇帝·正位",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：获得 5 格挡，抽 1 张牌。",
+    "upText1a": "回合初：获得 5 格挡，抽 1 张牌。"
+  },
+  "legend_death": {
+    "roman": "XIII",
+    "shortName": "死神·正位",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "全敌 +2 易伤、2 虚弱，净化进度 +1。",
+    "upText1a": "全敌 +2 易伤、2 虚弱，净化进度 +1。"
+  },
+  "legend_tower": {
+    "roman": "XVI",
+    "shortName": "高塔·正位",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "全敌 +2 易伤，再造成 22 点群伤。",
+    "upText1a": "全敌 +2 易伤，再造成 28 点群伤。"
+  },
+  "status_mist": {
+    "roman": "状态",
+    "shortName": "迷雾",
+    "floatTag": "虚无",
+    "upFloatTag": "虚无",
+    "text1a": "不可打出。",
+    "upText1a": "不可打出。"
+  },
+  "status_scorch": {
+    "roman": "状态",
+    "shortName": "灼痕",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。回合末在手：失 2 生命。",
+    "upText1a": "不可打出。回合末在手：失 2 生命。"
+  },
+  "status_rust": {
+    "roman": "状态",
+    "shortName": "锈蚀",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "无效果。",
+    "upText1a": "无效果。"
+  },
+  "status_crack": {
+    "roman": "状态",
+    "shortName": "裂隙",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。",
+    "upText1a": "不可打出。"
+  },
+  "status_chills": {
+    "roman": "状态",
+    "shortName": "寒意",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "回合末在手：+1 层虚弱。",
+    "upText1a": "回合末在手：+1 层虚弱。"
+  },
+  "status_splinter": {
+    "roman": "状态",
+    "shortName": "倒刺",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。在手每打 1 攻击牌失 1 生命。",
+    "upText1a": "不可打出。在手每打 1 攻击牌失 1 生命。"
+  },
+  "curse_confusion": {
+    "roman": "诅咒",
+    "shortName": "迷惘",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。",
+    "upText1a": "不可打出。"
+  },
+  "curse_obsession": {
+    "roman": "诅咒",
+    "shortName": "执念",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "不可打出。在手每回合第 1 张牌费 +1。",
+    "upText1a": "不可打出。在手每回合第 1 张牌费 +1。"
+  },
+  "curse_oblivion": {
+    "roman": "诅咒",
+    "shortName": "遗忘",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。抽到：随机弃 1 张手牌。",
+    "upText1a": "不可打出。抽到：随机弃 1 张手牌。"
+  },
+  "curse_fetter": {
+    "roman": "诅咒",
+    "shortName": "宿缚",
+    "floatTag": "固有",
+    "upFloatTag": "固有",
+    "text1a": "不可打出。",
+    "upText1a": "不可打出。"
+  },
+  "curse_decay": {
+    "roman": "诅咒",
+    "shortName": "枯萎",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "不可打出。回合末在手：获 1 层脆弱。",
+    "upText1a": "不可打出。回合末在手：获 1 层脆弱。"
+  },
+  "curse_omen": {
+    "roman": "诅咒",
+    "shortName": "厄兆",
+    "floatTag": "虚无",
+    "upFloatTag": "虚无",
+    "text1a": "不可打出。被消耗时：失去 3 生命。",
+    "upText1a": "不可打出。被消耗时：失去 3 生命。"
+  },
+  "coin_token": {
+    "roman": "衍生",
+    "shortName": "星币",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "造成 3 点伤害。",
+    "upText1a": "造成 3 点伤害。"
+  },
+  "sword_token": {
+    "roman": "衍生",
+    "shortName": "风刃",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "2 点伤，施加 1 层印记。",
+    "upText1a": "2 点伤，施加 1 层印记。"
+  },
+  "cup_token": {
+    "roman": "衍生",
+    "shortName": "月露",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "获得 3 点格挡。",
+    "upText1a": "获得 3 点格挡。"
+  },
+  "wand_token": {
+    "roman": "衍生",
+    "shortName": "星火",
+    "floatTag": "咏唱·消耗",
+    "upFloatTag": "咏唱·消耗",
+    "text1a": "造成 3 点伤害。",
+    "upText1a": "造成 3 点伤害。"
+  },
+  "blank_token": {
+    "roman": "衍生",
+    "shortName": "空白牌",
+    "floatTag": "保留·消耗",
+    "upFloatTag": "保留·消耗",
+    "text1a": "抽 1 张牌。",
+    "upText1a": "抽 1 张牌。"
+  },
+  "chatgpt_c01": {
+    "roman": "I",
+    "shortName": "燃星法印",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 1 层锋锐。",
+    "upText1a": "获得 2 层锋锐。"
+  },
+  "chatgpt_c02": {
+    "roman": "I",
+    "shortName": "魔杖弹幕",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 8 点伤害。"
+  },
+  "chatgpt_c03": {
+    "roman": "I",
+    "shortName": "星芒护幕",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "获得 3 点格挡。",
+    "upText1a": "获得 4 点格挡。"
+  },
+  "chatgpt_c04": {
+    "roman": "I",
+    "shortName": "炽焰飞弹",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "造成 5 伤；本场≥2 张能力：抽 1 牌",
+    "upText1a": "造成 7 伤；本场≥2 张能力：抽 1 牌"
+  },
+  "chatgpt_c05": {
+    "roman": "I",
+    "shortName": "云端壁垒",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：+3 格挡。",
+    "upText1a": "回合初：+3 格挡。"
+  },
+  "chatgpt_c06": {
+    "roman": "I",
+    "shortName": "魔力回响",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "每回合第1能力：+1 能量。",
+    "upText1a": "每回合第1能力：+1 能量。"
+  },
+  "chatgpt_c07": {
+    "roman": "I",
+    "shortName": "星焰齐鸣",
+    "floatTag": "咏唱",
+    "upFloatTag": "咏唱",
+    "text1a": "全敌 9 伤；本场能力≥2：全敌 +1 易伤",
+    "upText1a": "全敌 12 伤；本场能力≥2：全敌 +1 易伤"
+  },
+  "chatgpt_c08": {
+    "roman": "I",
+    "shortName": "万象真言",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "2 锋锐 2 坚毅；回合初 2 格挡(每 1 能力+2)",
+    "upText1a": "2 锋锐 2 坚毅；回合初 2 格挡(每 1 能力+2)"
+  },
+  "chatgpt_c09": {
+    "roman": "I",
+    "shortName": "星云占匣",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 点格挡；将 1 张「星币」加入手牌。",
+    "upText1a": "7 点格挡；将 1 张「星币」加入手牌。"
+  },
+  "chatgpt_c10": {
+    "roman": "I",
+    "shortName": "戏法飞币",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 伤；本回合打过星币：抽 1 牌。",
+    "upText1a": "造成 9 伤；本回合打过星币：抽 1 牌。"
+  },
+  "chatgpt_c11": {
+    "roman": "I",
+    "shortName": "万相调律",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "占卜 2，目标净化 +1。",
+    "upText1a": "占卜 3；目标净化进度 +1，施加 1 虚弱。"
+  },
+  "chatgpt_c12": {
+    "roman": "I",
+    "shortName": "破妄幻戏",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 伤；本回合净化过：加 2「星币」并抽 1 牌",
+    "upText1a": "9 伤；本回合净化过：加 2「星币」并抽 1 牌"
+  },
+  "chatgpt_c13": {
+    "roman": "I",
+    "shortName": "蓝云百宝袋",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "占卜 3；将 2 张「星币」加入手牌。",
+    "upText1a": "占卜 3；将 3 张「星币」加入手牌。"
+  },
+  "chatgpt_c14": {
+    "roman": "I",
+    "shortName": "四象天幕",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初占卜2加1「星币」；每净化+1能量抽2牌",
+    "upText1a": "回合初占卜2加1「星币」；每净化+1能量抽2牌"
+  },
+  "gemini_c01": {
+    "roman": "VI",
+    "shortName": "双芒轻刺",
+    "floatTag": "2 连击",
+    "upFloatTag": "2 连击",
+    "text1a": "造成 3 点伤害 2 次。",
+    "upText1a": "造成 4 点伤害 2 次。"
+  },
+  "gemini_c02": {
+    "roman": "VI",
+    "shortName": "猫影步",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "4 点格挡，抽 1 张牌。",
+    "upText1a": "6 点格挡，抽 1 张牌。"
+  },
+  "gemini_c03": {
+    "roman": "VI",
+    "shortName": "比翼双斩",
+    "floatTag": "2 连击",
+    "upFloatTag": "2 连击",
+    "text1a": "造成 2 点伤害 2 次。",
+    "upText1a": "造成 3 点伤害 2 次。"
+  },
+  "gemini_c04": {
+    "roman": "VI",
+    "shortName": "星羽乱舞",
+    "floatTag": "3 连击",
+    "upFloatTag": "3 连击",
+    "text1a": "随机敌人 2 伤 3 次。",
+    "upText1a": "随机敌人 3 伤 3 次。"
+  },
+  "gemini_c05": {
+    "roman": "VI",
+    "shortName": "双子幻步",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 格挡；连打≥2张：+1 锋锐。",
+    "upText1a": "获得 7 格挡；连打≥2张：+1 锋锐。"
+  },
+  "gemini_c06": {
+    "roman": "VI",
+    "shortName": "异瞳疾闪",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "3 伤 2 次；连打≥3 时改为 3 次",
+    "upText1a": "4 伤 2 次；连打≥3 时改为 3 次"
+  },
+  "gemini_c07": {
+    "roman": "VI",
+    "shortName": "双弦共鸣",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "首次连打第 3 张：+1 能量，抽 1 牌。",
+    "upText1a": "首次连打第 3 张：+1 能量，抽 1 牌。"
+  },
+  "gemini_c08": {
+    "roman": "VI",
+    "shortName": "终曲·双星落",
+    "floatTag": "4 连击",
+    "upFloatTag": "4 连击",
+    "text1a": "全敌 3 伤 4 次，+2 易伤。",
+    "upText1a": "全敌 4 伤 4 次，+2 易伤。"
+  },
+  "gemini_c09": {
+    "roman": "VI",
+    "shortName": "水风交错",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "造成 5 伤；本回合打过圣杯改 9 点。",
+    "upText1a": "造成 6 伤；本回合打过圣杯改 11 点。"
+  },
+  "gemini_c10": {
+    "roman": "VI",
+    "shortName": "双影择一",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "抽 1 张，弃 1 张。",
+    "upText1a": "抽 2 张，弃 1 张。"
+  },
+  "gemini_c11": {
+    "roman": "VI",
+    "shortName": "镜面转调",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5盾；连打改圣杯(不计数)；已净化+1能量。",
+    "upText1a": "8盾；连打改圣杯(不计数)；已净化+1能量。"
+  },
+  "gemini_c12": {
+    "roman": "VI",
+    "shortName": "双生轮舞",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "3伤2次；本回合净化：改3伤3次+1虚弱。",
+    "upText1a": "4伤2次；本回合净化：改4伤3次+2虚弱。"
+  },
+  "gemini_c13": {
+    "roman": "VI",
+    "shortName": "恋人的抉择",
+    "floatTag": "限 2 次",
+    "upFloatTag": "限 2 次",
+    "text1a": "净化1敌：抽1牌+1能量；前2张圣杯+3盾。",
+    "upText1a": "净化1敌：抽1牌+1能量；前2张圣杯+3盾。"
+  },
+  "gemini_c14": {
+    "roman": "VI",
+    "shortName": "双星合璧",
+    "floatTag": "回流·消耗",
+    "upFloatTag": "回流·消耗",
+    "text1a": "8盾(每打1牌+2)；净化+1；已净化抽2牌+2能。",
+    "upText1a": "8盾(每打1牌+2)；净化+1；已净化抽2牌+2能。"
+  },
+  "claude_c01": {
+    "roman": "VIII",
+    "shortName": "温厚守势",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "获得 5 点格挡。",
+    "upText1a": "获得 7 点格挡。"
+  },
+  "claude_c02": {
+    "roman": "VIII",
+    "shortName": "沉笔还击",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 8 点伤害。"
+  },
+  "claude_c03": {
+    "roman": "VIII",
+    "shortName": "柔韧卸力",
+    "floatTag": "保留",
+    "upFloatTag": "保留",
+    "text1a": "5 格挡，予目标 1 虚弱。",
+    "upText1a": "7 格挡，予目标 1 虚弱。"
+  },
+  "claude_c04": {
+    "roman": "VIII",
+    "shortName": "厚积一击",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "造成 10 点伤害。",
+    "upText1a": "造成 13 点伤害。"
+  },
+  "claude_c05": {
+    "roman": "VIII",
+    "shortName": "守极必反",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成当前格挡值的伤害。",
+    "upText1a": "造成当前格挡值的伤害。"
+  },
+  "claude_c06": {
+    "roman": "VIII",
+    "shortName": "静守之道",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合末：+4 格挡。",
+    "upText1a": "回合末：+6 格挡。"
+  },
+  "claude_c07": {
+    "roman": "VIII",
+    "shortName": "千钧落墨",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "全敌 7 伤，每蓄势成长 1 次伤 +2。",
+    "upText1a": "全敌 10 伤，每蓄势成长 1 次伤 +2。"
+  },
+  "claude_c08": {
+    "roman": "VIII",
+    "shortName": "千页壁垒",
+    "floatTag": "保留·消耗",
+    "upFloatTag": "保留·消耗",
+    "text1a": "8 点格挡，当前格挡翻倍。",
+    "upText1a": "8 点格挡，当前格挡翻倍。"
+  },
+  "claude_c09": {
+    "roman": "VIII",
+    "shortName": "薪火映潮",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，予目标 2 潮汐。",
+    "upText1a": "7 格挡，予目标 3 潮汐。"
+  },
+  "claude_c10": {
+    "roman": "VIII",
+    "shortName": "借潮挥杖",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "4 点伤害，目标每 1 层潮汐伤 +1。",
+    "upText1a": "6 点伤害，目标每 1 层潮汐伤 +1。"
+  },
+  "claude_c11": {
+    "roman": "VIII",
+    "shortName": "水火相济",
+    "floatTag": "保留",
+    "upFloatTag": "保留",
+    "text1a": "3 盾；本回合打过圣杯：净化+1 抽 1 牌。",
+    "upText1a": "5 盾；本回合打过圣杯：净化+1 抽 1 牌。"
+  },
+  "claude_c12": {
+    "roman": "VIII",
+    "shortName": "温澜静涌",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6伤+2潮汐；已净化：全敌+2潮汐+1能",
+    "upText1a": "8伤+3潮汐；已净化：全敌+2潮汐+1能"
+  },
+  "claude_c13": {
+    "roman": "VIII",
+    "shortName": "润物之火",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "打出圣杯：获得 3 格挡，全敌 +1 潮汐。",
+    "upText1a": "打出圣杯：获得 3 格挡，全敌 +1 潮汐。"
+  },
+  "claude_c14": {
+    "roman": "VIII",
+    "shortName": "万象归潮",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "12伤，目标每 1 层潮汐伤 +2；再+3潮汐。",
+    "upText1a": "15伤，目标每 1 层潮汐伤 +2；再+4潮汐。"
+  },
+  "qwen_c01": {
+    "roman": "X",
+    "shortName": "折扇点吉",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 5 点伤害，手牌 +1「星币」。",
+    "upText1a": "造成 7 点伤害，手牌 +1「星币」。"
+  },
+  "qwen_c02": {
+    "roman": "X",
+    "shortName": "问卦定盘",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 点格挡，占卜 2。",
+    "upText1a": "7 点格挡，占卜 2。"
+  },
+  "qwen_c03": {
+    "roman": "X",
+    "shortName": "铜钱掷意",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "3 点伤害，占卜 2。",
+    "upText1a": "4 点伤害，占卜 3。"
+  },
+  "qwen_c04": {
+    "roman": "X",
+    "shortName": "袖藏百宝",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "手牌+2「星币」，抽 1 牌。",
+    "upText1a": "手牌+3「星币」，抽 1 牌。"
+  },
+  "qwen_c05": {
+    "roman": "X",
+    "shortName": "观星卜吉",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 点格挡；连打≥2张：+1「星币」抽 1 牌",
+    "upText1a": "8 点格挡；连打≥2张：+1「星币」抽 1 牌"
+  },
+  "qwen_c06": {
+    "roman": "X",
+    "shortName": "借势转运",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "10 点伤害；本回合每打 1 其他牌 +2 伤",
+    "upText1a": "13 点伤害；本回合每打 1 其他牌 +2 伤"
+  },
+  "qwen_c07": {
+    "roman": "X",
+    "shortName": "摇扇招财",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "每有牌被消耗：随机敌 3 点伤害。",
+    "upText1a": "每有牌被消耗：随机敌 3 点伤害。"
+  },
+  "qwen_c08": {
+    "roman": "X",
+    "shortName": "天旋地转",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初+2「星币」；每回合第6张+1能抽1",
+    "upText1a": "回合初+2「星币」；每回合第6张+1能抽1"
+  },
+  "qwen_c09": {
+    "roman": "X",
+    "shortName": "顺水推舟",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "5 点格挡；本回合打过圣杯 +4 格挡",
+    "upText1a": "7 点格挡；本回合打过圣杯 +4 格挡"
+  },
+  "qwen_c10": {
+    "roman": "X",
+    "shortName": "巧手换牌",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "弃 1 抽 1 牌，占卜 1。",
+    "upText1a": "弃 1 抽 1 牌，占卜 3。"
+  },
+  "qwen_c11": {
+    "roman": "X",
+    "shortName": "借花献佛",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "6 点伤害；本回合净化过：+4 伤+1能量",
+    "upText1a": "8 点伤害；本回合净化过：+4 伤+1能量"
+  },
+  "qwen_c12": {
+    "roman": "X",
+    "shortName": "八面玲珑",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "6 点格挡；连打花色设为圣杯(保留计数)",
+    "upText1a": "9 点格挡；连打花色设为圣杯(保留计数)"
+  },
+  "qwen_c13": {
+    "roman": "X",
+    "shortName": "因果轮转",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "11 点伤害；本回合净化：抽2牌+1「星币」",
+    "upText1a": "14 点伤害；本回合净化：抽2牌+1「星币」"
+  },
+  "qwen_c14": {
+    "roman": "X",
+    "shortName": "四象归元",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "净化：+1能量+2「星币」；第1次圣杯全敌5伤",
+    "upText1a": "净化：+1能量+2「星币」；第1次圣杯全敌5伤"
+  },
+  "glm_c01": {
+    "roman": "XI",
+    "shortName": "举证",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，施加 2 层印记。",
+    "upText1a": "7 格挡，施加 3 层印记。"
+  },
+  "glm_c02": {
+    "roman": "XI",
+    "shortName": "量刑",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 点伤害。裁决目标。",
+    "upText1a": "7 点伤害。裁决目标。"
+  },
+  "glm_c03": {
+    "roman": "XI",
+    "shortName": "归档",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "施加 2 层印记，抽 1 牌。",
+    "upText1a": "施加 3 层印记，抽 1 牌。"
+  },
+  "glm_c04": {
+    "roman": "XI",
+    "shortName": "批注",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 伤；目标印记≥3层改 10 伤。",
+    "upText1a": "造成 8 伤；目标印记≥3层改 12 伤。"
+  },
+  "glm_c05": {
+    "roman": "XI",
+    "shortName": "群审",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 5 点格挡。全敌 +2 层印记。",
+    "upText1a": "获得 7 点格挡。全敌 +3 层印记。"
+  },
+  "glm_c06": {
+    "roman": "XI",
+    "shortName": "追诉",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 5 伤。目标每 1 层印记伤害 +2。",
+    "upText1a": "造成 8 伤。目标每 1 层印记伤害 +2。"
+  },
+  "glm_c07": {
+    "roman": "XI",
+    "shortName": "判例汇编",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：全敌 +2 印记。",
+    "upText1a": "回合初：全敌 +2 印记。"
+  },
+  "glm_c08": {
+    "roman": "XI",
+    "shortName": "终审判决",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "全敌 8 伤，+2 印记并裁决全敌(每层4点)。",
+    "upText1a": "全敌 11 伤，+3 印记并裁决全敌(每层4点)。"
+  },
+  "glm_c09": {
+    "roman": "XI",
+    "shortName": "封存案卷",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "获得 5 点格挡；本回合已净化则抽 1 牌。",
+    "upText1a": "获得 7 点格挡；本回合已净化则抽 1 牌。"
+  },
+  "glm_c10": {
+    "roman": "XI",
+    "shortName": "悬衡一击",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "5 点伤害，施加 1 印记。",
+    "upText1a": "7 点伤害，施加 2 印记。"
+  },
+  "glm_c11": {
+    "roman": "XI",
+    "shortName": "跨卷索引",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "5 点格挡。目标净化进度 +1，抽 1 张牌。",
+    "upText1a": "8 点格挡。目标净化进度 +1，抽 1 张牌。"
+  },
+  "glm_c12": {
+    "roman": "XI",
+    "shortName": "因果勘误",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "施加 2 易伤 2 虚弱；本回合净化 +3 印记。",
+    "upText1a": "施加 3 易伤 3 虚弱；本回合净化 +3 印记。"
+  },
+  "glm_c13": {
+    "roman": "XI",
+    "shortName": "正义的天平",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "每净化 1 敌：获 6 格挡，全敌 +2 印记。",
+    "upText1a": "每净化 1 敌：获 9 格挡，全敌 +3 印记。"
+  },
+  "glm_c14": {
+    "roman": "XI",
+    "shortName": "法典终校",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "14 伤并裁决目标；本回合已净化 +1 能量。",
+    "upText1a": "18 伤并裁决目标；本回合已净化 +1 能量。"
+  },
+  "grok_c01": {
+    "roman": "XV",
+    "shortName": "恶魔斩斧",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "造成 10 点伤害。",
+    "upText1a": "造成 13 点伤害。"
+  },
+  "grok_c02": {
+    "roman": "XV",
+    "shortName": "违禁护符",
+    "floatTag": "契约 1",
+    "upFloatTag": "契约 1",
+    "text1a": "获得 7 点格挡，抽 1 张牌。",
+    "upText1a": "获得 9 点格挡，抽 1 张牌。"
+  },
+  "grok_c03": {
+    "roman": "XV",
+    "shortName": "痛觉回扣",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 点伤害，本回合每失 1 生命 +2。",
+    "upText1a": "造成 6 点伤害，本回合每失 1 生命 +3。"
+  },
+  "grok_c04": {
+    "roman": "XV",
+    "shortName": "预支代价",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "获得 1 点能量。",
+    "upText1a": "获得 1 点能量，抽 1 张牌。"
+  },
+  "grok_c05": {
+    "roman": "XV",
+    "shortName": "嘴硬心狠",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "8 点格挡，施加 1 易伤。",
+    "upText1a": "获得 11 点格挡，给予 1 层易伤。"
+  },
+  "grok_c06": {
+    "roman": "XV",
+    "shortName": "拆台焚约",
+    "floatTag": "契约 3",
+    "upFloatTag": "契约 3",
+    "text1a": "16 点伤害，消耗 1 手牌，抽 1 张牌。",
+    "upText1a": "21 点伤害，消耗 1 手牌，抽 1 张牌。"
+  },
+  "grok_c07": {
+    "roman": "XV",
+    "shortName": "放纵盛宴",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：失去 1 生命，抽 1 张牌。",
+    "upText1a": "回合初：失去 1 生命，抽 1 张牌。"
+  },
+  "grok_c08": {
+    "roman": "XV",
+    "shortName": "魔鬼终约",
+    "floatTag": "限 2 次",
+    "upFloatTag": "限 2 次",
+    "text1a": "失血：4盾+抽1(限2次)；失血回合末回2血",
+    "upText1a": "失血：4盾+抽1(限2次)；失血回合末回2血"
+  },
+  "grok_c09": {
+    "roman": "XV",
+    "shortName": "狂斧二连",
+    "floatTag": "契约 1",
+    "upFloatTag": "契约 1",
+    "text1a": "造成 4 点伤害 2 次。",
+    "upText1a": "造成 5 点伤害 2 次。"
+  },
+  "grok_c10": {
+    "roman": "XV",
+    "shortName": "越界交锋",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 点伤害，连打花色设为宝剑(保留计数)。",
+    "upText1a": "9 点伤害，连打花色设为宝剑(保留计数)。"
+  },
+  "grok_c11": {
+    "roman": "XV",
+    "shortName": "趁乱打劫",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 点格挡；本回合已净化敌人，抽 2 张牌。",
+    "upText1a": "9 点格挡；本回合已净化敌人，抽 2 张牌。"
+  },
+  "grok_c12": {
+    "roman": "XV",
+    "shortName": "破戒乱舞",
+    "floatTag": "契约 2",
+    "upFloatTag": "契约 2",
+    "text1a": "5 伤 3 次；本回合已净化敌人改为 4 次。",
+    "upText1a": "6 伤 3 次；本回合已净化敌人改为 4 次。"
+  },
+  "grok_c13": {
+    "roman": "XV",
+    "shortName": "跨界赃款",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "抽 1 牌；本回合打过宝剑：+1能量+1锋锐。",
+    "upText1a": "抽 2 牌；本回合打过宝剑：+1能量+1锋锐。"
+  },
+  "grok_c14": {
+    "roman": "XV",
+    "shortName": "乱世掀桌",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "净化：回3血+1能量抽2；打宝剑：全敌3伤。",
+    "upText1a": "净化：回3血+1能量抽2；打宝剑：全敌3伤。"
+  },
+  "deepseek_c01": {
+    "roman": "XVII",
+    "shortName": "鲸尾拍水",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "造成 6 点伤害。",
+    "upText1a": "造成 8 点伤害。"
+  },
+  "deepseek_c02": {
+    "roman": "XVII",
+    "shortName": "掌心水滴",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "获得 3 点格挡。",
+    "upText1a": "获得 5 点格挡。"
+  },
+  "deepseek_c03": {
+    "roman": "XVII",
+    "shortName": "澄波洗刷",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "造成 7 点伤害。弃 1 张牌。",
+    "upText1a": "造成 9 点伤害。弃 1 张牌。"
+  },
+  "deepseek_c04": {
+    "roman": "XVII",
+    "shortName": "星泉补给",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "获得 4 格挡；手牌≤2张：+1 能量。",
+    "upText1a": "获得 7 格挡；手牌≤2张：+1 能量。"
+  },
+  "deepseek_c05": {
+    "roman": "XVII",
+    "shortName": "轻快整理",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "抽 3 张牌，弃 1 张牌。",
+    "upText1a": "抽 4 张牌，弃 1 张牌。"
+  },
+  "deepseek_c06": {
+    "roman": "XVII",
+    "shortName": "微光涟漪",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "造成 5 伤；本回合每打 1 张牌伤害 +2。",
+    "upText1a": "造成 7 伤；本回合每打 1 张牌伤害 +2。"
+  },
+  "deepseek_c07": {
+    "roman": "XVII",
+    "shortName": "星露永动",
+    "floatTag": "限 1 次",
+    "upFloatTag": "限 1 次",
+    "text1a": "打牌后手牌为空：抽 2 张牌(限1次)",
+    "upText1a": "打牌后手牌为空：抽 2 张牌(限1次)"
+  },
+  "deepseek_c08": {
+    "roman": "XVII",
+    "shortName": "希望满溢",
+    "floatTag": "限 4 次",
+    "upFloatTag": "限 4 次",
+    "text1a": "打牌手牌≤3张：随机3伤+3盾(限4次)",
+    "upText1a": "打牌手牌≤3张：随机3伤+3盾(限4次)"
+  },
+  "deepseek_c09": {
+    "roman": "XVII",
+    "shortName": "星盘拭尘",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "获得 4 格挡。占卜 2。手牌 +1「星币」。",
+    "upText1a": "获得 6 格挡。占卜 3。手牌 +1「星币」。"
+  },
+  "deepseek_c10": {
+    "roman": "XVII",
+    "shortName": "落星飞溅",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 6 点伤害。手牌 +1「星币」。",
+    "upText1a": "造成 9 点伤害。手牌 +1「星币」。"
+  },
+  "deepseek_c11": {
+    "roman": "XVII",
+    "shortName": "祈愿灵泉",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "占卜3。回4血；本回合已净化敌人：抽2牌。",
+    "upText1a": "占卜4。回5血；本回合已净化敌人：抽2牌。"
+  },
+  "deepseek_c12": {
+    "roman": "XVII",
+    "shortName": "银勺引流",
+    "floatTag": "回流",
+    "upFloatTag": "回流",
+    "text1a": "手牌 +2「星币」。连打花色改星币(不计数)",
+    "upText1a": "占卜2，手牌+2「星币」；连打改星币(不计数)"
+  },
+  "deepseek_c13": {
+    "roman": "XVII",
+    "shortName": "星砂齐鸣",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "全敌10伤；本回合打出≥2张星币牌改15伤。",
+    "upText1a": "全敌13伤；本回合打出≥2张星币牌改19伤。"
+  },
+  "deepseek_c14": {
+    "roman": "XVII",
+    "shortName": "星河循环",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初加1「星币」；出星币+3盾。",
+    "upText1a": "回合初加1「星币」；出星币+3盾。"
+  },
+  "kimi_c01": {
+    "roman": "XVIII",
+    "shortName": "月影涟漪",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "6 点伤害，施加 1 潮汐。",
+    "upText1a": "8 点伤害，施加 2 潮汐。"
+  },
+  "kimi_c02": {
+    "roman": "XVIII",
+    "shortName": "深蓝帷幕",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 格挡，全敌 +1 层潮汐。",
+    "upText1a": "7 格挡，全敌 +2 层潮汐。"
+  },
+  "kimi_c03": {
+    "roman": "XVIII",
+    "shortName": "暗流涌动",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "造成 5 点伤害，每 1 层潮汐伤害 +2。",
+    "upText1a": "造成 8 点伤害，每 1 层潮汐伤害 +2。"
+  },
+  "kimi_c04": {
+    "roman": "XVIII",
+    "shortName": "弦月微澜",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "施加 2 层潮汐；连打≥2张抽 1 张牌。",
+    "upText1a": "施加 3 层潮汐；连打≥2张抽 1 张牌。"
+  },
+  "kimi_c05": {
+    "roman": "XVIII",
+    "shortName": "沉眠潮声",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "5 盾；目标≥3潮汐：+1虚弱，+2潮汐。",
+    "upText1a": "7 盾；目标≥3潮汐：+1虚弱，+3潮汐。"
+  },
+  "kimi_c06": {
+    "roman": "XVIII",
+    "shortName": "银白朔望",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "全敌造成 8 点伤害，施加 3 层潮汐。",
+    "upText1a": "全敌造成 11 点伤害，施加 4 层潮汐。"
+  },
+  "kimi_c07": {
+    "roman": "XVIII",
+    "shortName": "月盈汐律",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "回合初：全敌 +1 潮汐。",
+    "upText1a": "回合初：全敌 +1 潮汐。"
+  },
+  "kimi_c08": {
+    "roman": "XVIII",
+    "shortName": "苍蓝月蚀",
+    "floatTag": "消耗",
+    "upFloatTag": "消耗",
+    "text1a": "获得 12 点格挡；全敌 +4 潮汐、2 易伤。",
+    "upText1a": "获得 12 点格挡；全敌 +4 潮汐、2 易伤。"
+  },
+  "kimi_c09": {
+    "roman": "XVIII",
+    "shortName": "静湖潜锋",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "5 点伤害；本回合已净化敌人：+1 能量。",
+    "upText1a": "8 点伤害；本回合已净化敌人：+1 能量。"
+  },
+  "kimi_c10": {
+    "roman": "XVIII",
+    "shortName": "镜月守望",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "获得 4 点格挡。占卜 1。",
+    "upText1a": "获得 7 点格挡。占卜 2。"
+  },
+  "kimi_c11": {
+    "roman": "XVIII",
+    "shortName": "渡津之水",
+    "floatTag": "保留·消耗",
+    "upFloatTag": "保留·消耗",
+    "text1a": "5 点格挡；目标净化进度 +1，抽 1 张牌。",
+    "upText1a": "8 点格挡；目标净化进度 +1，抽 1 张牌。"
+  },
+  "kimi_c12": {
+    "roman": "XVIII",
+    "shortName": "无声汐斩",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "12 点伤害；本回合已净化：6 盾、+2 潮汐。",
+    "upText1a": "15 点伤害；本回合已净化：8 盾、+3 潮汐。"
+  },
+  "kimi_c13": {
+    "roman": "XVIII",
+    "shortName": "晦月澄明",
+    "floatTag": "",
+    "upFloatTag": "",
+    "text1a": "每净化 1 敌：6 盾，全敌 +2 潮汐。",
+    "upText1a": "每净化 1 敌：8 盾，全敌 +2 潮汐，抽 1 牌"
+  },
+  "kimi_c14": {
+    "roman": "XVIII",
+    "shortName": "渊海归寂",
+    "floatTag": "蓄势",
+    "upFloatTag": "蓄势",
+    "text1a": "13 盾；本回合已净化：全敌 +3 潮汐，抽 2 牌",
+    "upText1a": "16 盾；本回合已净化：全敌 +3 潮汐，抽 2 牌"
+  }
+}

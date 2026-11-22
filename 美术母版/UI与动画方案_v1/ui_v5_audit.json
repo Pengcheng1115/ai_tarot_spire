@@ -1,0 +1,731 @@
+{
+  "desktop_1600": {
+    "title": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 1,
+      "brokenImgs": []
+    },
+    "select_main": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 6,
+      "brokenImgs": []
+    },
+    "map": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 96,
+      "brokenImgs": [],
+      "hasStarChartBg": true,
+      "bgOpacity": 0.9,
+      "shopNodesCount": 3,
+      "foolTokens": [
+        {
+          "src": "./assets/hud/hud_fool_token.webp",
+          "ok": true
+        }
+      ],
+      "bossCrest": "BOSS · 第 1 幕 · XIII",
+      "hasCenterBtn": true,
+      "emptySeals": [
+        {
+          "src": "./assets/hud/hud_empty_companion_seal.webp",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/hud_empty_companion_seal.webp",
+          "ok": true
+        }
+      ],
+      "mapScrollHorizFit": true,
+      "bezierPaths": 135,
+      "availPaths": 6,
+      "previewCheck": {
+        "previewPaths": 8,
+        "previewNodes": 6,
+        "inspectorSub": "第 4 层 · 逆位小阿卡纳"
+      },
+      "scrolledTopAfterCenter": 741
+    },
+    "shop": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 18,
+      "brokenImgs": [],
+      "shopBgOk": true,
+      "shelves": 4,
+      "saleTags": [
+        "半价特惠"
+      ],
+      "hasDeckBtn": true,
+      "stardustBadge": "持有星尘 420",
+      "sfxMutePersistence": {
+        "ls": "1",
+        "cls": true,
+        "text": "静音"
+      },
+      "purchasedDiscounted": true
+    },
+    "altar": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 8,
+      "brokenImgs": [],
+      "hasOldFreeText": false,
+      "hasTradeBtn": true,
+      "buyBtns": [
+        "购买 · 120 星尘",
+        "购买 · 150 星尘",
+        "购买 · 180 星尘"
+      ],
+      "panelScrollH": 759
+    },
+    "combat_act3_spirits_7statuses": {
+      "viewportW": 1600,
+      "viewportH": 960,
+      "scrollW": 1600,
+      "clientW": 1600,
+      "scrollH": 960,
+      "clientH": 960,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 39,
+      "brokenImgs": [],
+      "arenaBgOk": true,
+      "arenaBgSrc": "./assets/arenas/act3_arena.webp",
+      "bottomDeckH": 152,
+      "foolPresent": true,
+      "foolHeightPx": 215,
+      "foolFacesRight": true,
+      "foolGapPx": 471,
+      "foolCutout": {
+        "src": "./assets/player/fool_idle.webp",
+        "naturalSize": [
+          512,
+          512
+        ],
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outerBorderMax": 0
+      },
+      "mainSpiritPresent": true,
+      "mainSpiritCutout": {
+        "src": "./assets/chars_cutout/qwen.webp",
+        "naturalSize": [
+          448,
+          600
+        ],
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outerBorderMax": 0
+      },
+      "compActors": [
+        {
+          "idx": 0,
+          "present": true,
+          "renderedSize": [
+            81,
+            108
+          ],
+          "cutout": {
+            "src": "./assets/chars_cutout/claude.webp",
+            "naturalSize": [
+              448,
+              600
+            ],
+            "corners": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "outerBorderMax": 0
+          }
+        },
+        {
+          "idx": 1,
+          "present": true,
+          "renderedSize": [
+            80,
+            107
+          ],
+          "cutout": {
+            "src": "./assets/chars_cutout/gemini.webp",
+            "naturalSize": [
+              448,
+              600
+            ],
+            "corners": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "outerBorderMax": 0
+          }
+        }
+      ],
+      "hudSrcsPresent": [
+        "./assets/arenas/act3_arena.webp",
+        "./assets/hud/hud_stardust.webp",
+        "./assets/relics/relic_wind_feather.webp",
+        "./assets/relics/relic_stone_shield.webp",
+        "./assets/relics/relic_whetstone_edge.webp",
+        "./assets/relics/relic_mist_bell.webp",
+        "./assets/relics/relic_tide_conch.webp",
+        "./assets/relics/relic_verdict_seal.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/runes/rune_star_prism.webp",
+        "./assets/runes/rune_wax_sword.webp",
+        "./assets/chars/qwen.png",
+        "./assets/chars/claude.png",
+        "./assets/chars/gemini.png",
+        "./assets/chars_cutout/claude.webp",
+        "./assets/chars_cutout/gemini.webp",
+        "./assets/chars_cutout/qwen.webp",
+        "./assets/player/fool_idle.webp",
+        "./assets/hud/hud_fool_token.webp",
+        "./assets/hud/hud_shield.webp",
+        "./assets/hud/hud_hp_heart.webp",
+        "./assets/hud/status_frail.webp",
+        "./assets/hud/status_sharpness.webp",
+        "./assets/hud/status_resolve.webp",
+        "./assets/enemies/act3_elite_emperor.webp",
+        "./assets/hud/hud_shield.webp",
+        "./assets/hud/status_vulnerable.webp",
+        "./assets/hud/status_weak.webp",
+        "./assets/hud/status_mark.webp",
+        "./assets/hud/status_tide.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/hud/hud_energy_core.webp",
+        "./assets/cards/wand_02.webp",
+        "./assets/cards/sword_03.webp",
+        "./assets/cards/cup_02.webp",
+        "./assets/cards/sword_02.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/cards/sword_02.webp"
+      ],
+      "statusImgs": [
+        {
+          "src": "./assets/hud/status_frail.webp",
+          "alt": "脆弱",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_sharpness.webp",
+          "alt": "锋锐",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_resolve.webp",
+          "alt": "坚毅",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_vulnerable.webp",
+          "alt": "易伤",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_weak.webp",
+          "alt": "虚弱",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_mark.webp",
+          "alt": "印记",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_tide.webp",
+          "alt": "潮汐",
+          "ok": true
+        }
+      ],
+      "handCards": [
+        {
+          "uid": "4",
+          "name": "权杖二·持盈",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.76,
+          "top": 772,
+          "bottom": 941,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "3",
+          "name": "宝剑三·裂风",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.76,
+          "top": 772,
+          "bottom": 937,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "1",
+          "name": "圣杯二·双潮交映",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.76,
+          "top": 772,
+          "bottom": 937,
+          "descClippedBottom": false,
+          "buffedCount": 0,
+          "nerfedCount": 1
+        },
+        {
+          "uid": "2",
+          "name": "宝剑二·双刃守势",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.76,
+          "top": 772,
+          "bottom": 941,
+          "descClippedBottom": false,
+          "buffedCount": 0,
+          "nerfedCount": 0
+        }
+      ],
+      "scaleMax": 0.76,
+      "scaleMin": 0.76,
+      "vitalsToHandGapPx": 98,
+      "topBarNoOverlap": true,
+      "topBarGapPx": 351,
+      "enemies": [
+        {
+          "uid": "6",
+          "name": "逆位皇帝·暴政",
+          "left": 984,
+          "bottom": 674,
+          "vitalsBottom": 674,
+          "imgOk": true
+        }
+      ],
+      "livePreviewBadges": {
+        "buffed": [
+          "6",
+          "9"
+        ],
+        "nerfed": [
+          "4"
+        ]
+      },
+      "compactHover": {
+        "open": true,
+        "isCompact": true,
+        "zoomedHidden": true,
+        "hasLoreTip": true,
+        "kwRect": {
+          "left": 518,
+          "top": 482,
+          "width": 452,
+          "height": 193
+        },
+        "enemyOverlapArea": 0,
+        "sourceOpacity": 1
+      },
+      "hotkeyEndTurnVerified": true
+    },
+    "interactivity_and_purify": {
+      "hotkey1RightClickCancel": true,
+      "dragRightClickCancel": true,
+      "impactVfx": {
+        "seenClasses": {
+          "vfx-kinetic-trail": 1,
+          "vfx-transient": 27,
+          "vfx-flying-card": 1,
+          "vfx-celestial-toast": 1,
+          "vfx-fx-overlay": 4,
+          "vfx-shield-ripple": 4,
+          "vfx-ward-svg": 4,
+          "vfx-ward-shimmer-wrap": 2,
+          "vfx-ward-shimmer": 2,
+          "vfx-dmg-popup": 6,
+          "vfx-slash-svg": 4
+        },
+        "dmgPopups": [
+          "+2 格挡",
+          "+2 格挡",
+          "-6",
+          "-6",
+          "-6",
+          "-6"
+        ],
+        "statusPills": []
+      },
+      "purifiedTag": [
+        {
+          "uid": "16",
+          "suit": "coin",
+          "name": "逆位星币二",
+          "seal": "正位 · 已净化",
+          "isPurified": true,
+          "tagText": "-35%"
+        }
+      ],
+      "reward": {
+        "viewportW": 1600,
+        "viewportH": 960,
+        "scrollW": 1600,
+        "clientW": 1600,
+        "scrollH": 960,
+        "clientH": 960,
+        "horizOverflow": false,
+        "vertOverflow": false,
+        "imgCount": 11,
+        "brokenImgs": [],
+        "hasOverlayModal": false,
+        "autoGoldText": "已自动收入 +18 星尘",
+        "inlineCardCount": 3,
+        "notes": [
+          "奖励中出现角色牌"
+        ],
+        "hasContinueBtn": true
+      },
+      "purifiedRewardNotes": [
+        "净化 1 敌（35% 命中）：奖励中出现正位牌「星币二·血铸刃」"
+      ]
+    }
+  },
+  "compact_1280": {
+    "title": {
+      "viewportW": 1280,
+      "viewportH": 720,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "scrollH": 720,
+      "clientH": 720,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 1,
+      "brokenImgs": []
+    },
+    "select_main": {
+      "viewportW": 1280,
+      "viewportH": 720,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "scrollH": 720,
+      "clientH": 720,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 6,
+      "brokenImgs": []
+    },
+    "map": {
+      "viewportW": 1280,
+      "viewportH": 720,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "scrollH": 720,
+      "clientH": 720,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 96,
+      "brokenImgs": [],
+      "hasStarChartBg": true,
+      "bgOpacity": 0.9,
+      "shopNodesCount": 3,
+      "foolTokens": [
+        {
+          "src": "./assets/hud/hud_fool_token.webp",
+          "ok": true
+        }
+      ],
+      "bossCrest": "BOSS · 第 1 幕 · XIII",
+      "hasCenterBtn": true,
+      "emptySeals": [
+        {
+          "src": "./assets/hud/hud_empty_companion_seal.webp",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/hud_empty_companion_seal.webp",
+          "ok": true
+        }
+      ],
+      "mapScrollHorizFit": true,
+      "bezierPaths": 134,
+      "availPaths": 5,
+      "previewCheck": {
+        "previewPaths": 10,
+        "previewNodes": 7,
+        "inspectorSub": "第 4 层 · III 皇后"
+      },
+      "scrolledTopAfterCenter": 934
+    },
+    "shop": {
+      "viewportW": 1280,
+      "viewportH": 720,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "scrollH": 720,
+      "clientH": 720,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 18,
+      "brokenImgs": []
+    },
+    "combat": {
+      "viewportW": 1280,
+      "viewportH": 720,
+      "scrollW": 1280,
+      "clientW": 1280,
+      "scrollH": 720,
+      "clientH": 720,
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "imgCount": 33,
+      "brokenImgs": [],
+      "arenaBgOk": true,
+      "arenaBgSrc": "./assets/arenas/act2_arena.webp",
+      "bottomDeckH": 136,
+      "foolPresent": true,
+      "foolHeightPx": 179,
+      "foolFacesRight": true,
+      "foolGapPx": 399,
+      "foolCutout": {
+        "src": "./assets/player/fool_idle.webp",
+        "naturalSize": [
+          512,
+          512
+        ],
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outerBorderMax": 0
+      },
+      "mainSpiritPresent": true,
+      "mainSpiritCutout": {
+        "src": "./assets/chars_cutout/qwen.webp",
+        "naturalSize": [
+          448,
+          600
+        ],
+        "corners": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "outerBorderMax": 0
+      },
+      "compActors": [
+        {
+          "idx": 0,
+          "present": true,
+          "renderedSize": [
+            69,
+            92
+          ],
+          "cutout": {
+            "src": "./assets/chars_cutout/claude.webp",
+            "naturalSize": [
+              448,
+              600
+            ],
+            "corners": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "outerBorderMax": 0
+          }
+        }
+      ],
+      "hudSrcsPresent": [
+        "./assets/arenas/act2_arena.webp",
+        "./assets/hud/hud_stardust.webp",
+        "./assets/relics/relic_silver_moon.webp",
+        "./assets/relics/relic_wind_feather.webp",
+        "./assets/relics/relic_stone_shield.webp",
+        "./assets/relics/relic_whetstone_edge.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/runes/rune_reverse_hourglass.webp",
+        "./assets/runes/rune_star_prism.webp",
+        "./assets/runes/rune_wax_sword.webp",
+        "./assets/chars/qwen.png",
+        "./assets/chars/claude.png",
+        "./assets/hud/hud_empty_companion_seal.webp",
+        "./assets/chars_cutout/claude.webp",
+        "./assets/chars_cutout/qwen.webp",
+        "./assets/player/fool_idle.webp",
+        "./assets/hud/hud_fool_token.webp",
+        "./assets/hud/hud_shield.webp",
+        "./assets/hud/hud_hp_heart.webp",
+        "./assets/hud/status_sharpness.webp",
+        "./assets/hud/status_resolve.webp",
+        "./assets/enemies/act2_norm_cup.webp",
+        "./assets/hud/status_vulnerable.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/hud/hud_energy_core.webp",
+        "./assets/cards/qwen_c02.webp",
+        "./assets/cards/basic_coin_guard.webp",
+        "./assets/cards/basic_wand_strike.webp",
+        "./assets/cards/qwen_c01.webp",
+        "./assets/cards/basic_sword_strike.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/hud/hud_deck_back.webp",
+        "./assets/cards/basic_sword_strike.webp"
+      ],
+      "statusImgs": [
+        {
+          "src": "./assets/hud/status_sharpness.webp",
+          "alt": "锋锐",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_resolve.webp",
+          "alt": "坚毅",
+          "ok": true
+        },
+        {
+          "src": "./assets/hud/status_vulnerable.webp",
+          "alt": "易伤",
+          "ok": true
+        }
+      ],
+      "handCards": [
+        {
+          "uid": "10",
+          "name": "问卦定盘",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.68,
+          "top": 557,
+          "bottom": 710,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "7",
+          "name": "星币守护",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.68,
+          "top": 557,
+          "bottom": 706,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "3",
+          "name": "权杖击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.68,
+          "top": 558,
+          "bottom": 704,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "9",
+          "name": "折扇点吉",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.68,
+          "top": 557,
+          "bottom": 706,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        },
+        {
+          "uid": "2",
+          "name": "宝剑斩击",
+          "offsetW": 150,
+          "offsetH": 214,
+          "scale": 0.68,
+          "top": 557,
+          "bottom": 710,
+          "descClippedBottom": false,
+          "buffedCount": 1,
+          "nerfedCount": 0
+        }
+      ],
+      "scaleMax": 0.68,
+      "scaleMin": 0.68,
+      "vitalsToHandGapPx": 117,
+      "topBarNoOverlap": true,
+      "topBarGapPx": 138,
+      "enemies": [
+        {
+          "uid": "11",
+          "name": "逆位圣杯五",
+          "left": 828,
+          "bottom": 440,
+          "vitalsBottom": 440,
+          "imgOk": true
+        }
+      ],
+      "compactHover": {
+        "open": true,
+        "isCompact": true,
+        "zoomedHidden": true,
+        "hasLoreTip": true,
+        "kwRect": {
+          "left": 362,
+          "top": 246,
+          "width": 452,
+          "height": 193
+        },
+        "enemyOverlapArea": 0,
+        "sourceOpacity": 1
+      }
+    }
+  }
+}
