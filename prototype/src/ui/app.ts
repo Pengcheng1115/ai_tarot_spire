@@ -100,6 +100,10 @@ let globalInputBound = false;
 
 const ascUnlocked = () => (localStorage.getItem(LS_ALL) === '1' ? 10 : Number(localStorage.getItem(LS_ASC) ?? 0));
 
+function isDevQuery(): boolean {
+  return new URLSearchParams(window.location.search).get('dev') === '1';
+}
+
 function hudIconImg(src: string, cls = 'hud-ico-img', size = 16, alt = ''): HTMLElement {
   return h('img', {
     class: cls,
@@ -317,7 +321,273 @@ export function start() {
       return;
     }
   }
+  const devScreen = isDevQuery() ? params.get('screen') : null;
+  if (devScreen && bootDevScreen(devScreen, params)) {
+    return;
+  }
   render();
+}
+
+function bootDevScreen(screenParam: string, params: URLSearchParams): boolean {
+  isPreviewMode = false;
+  setPreviewModeInspect(false);
+  hoveredAimEnemyUid = null;
+  cleanupVfx();
+  setCardInspectSuppressed(false);
+
+  const asc = Math.max(0, Math.min(10, Number(params.get('asc') ?? 0) || 0));
+  const reqMain = params.get('main');
+  const mainId = reqMain && db.charById.has(reqMain) ? reqMain : 'deepseek';
+  const m = RunManager.newRun(db, 20261123, asc, mainId);
+  m.ensureRuneSlots();
+
+  const advancePathToFloor = (targetFloor: number) => {
+    let cur = m.r.nodes.find((n) => n.floor === 1 && n.next.length > 0) ?? m.r.nodes.find((n) => n.floor === 1);
+    while (cur && cur.floor < targetFloor) {
+      cur.visited = true;
+      m.r.currentNodeId = cur.id;
+      const nextId = cur.next[0];
+      cur = nextId ? m.node(nextId) : undefined;
+    }
+    if (cur) {
+      cur.visited = true;
+      m.r.currentNodeId = cur.id;
+    }
+  };
+
+  const setupActAndPath = (act: number, floor: number) => {
+    m.r.act = act;
+    m.generateMap();
+    advancePathToFloor(floor);
+  };
+
+  const launchCombat = (encId: string, tier: 'normal' | 'elite' | 'boss', customHandIds?: string[]) => {
+    const enc = db.encounterById.get(encId)!;
+    const c = Combat.create(db, m.combatContext(), {
+      deck: m.r.deck.map((d) => ({ id: d.id, up: d.up, suit: d.suit ?? null })),
+      hp: m.r.hp,
+      maxHp: m.r.maxHp,
+      enemyIds: enc.enemies,
+      seed: 20261123,
+      runes: m.r.runes,
+    });
+    c.recordEvents = false;
+    m.sync();
+    S.combat = c;
+    S.meta = { tier, ambush: false, encId };
+    S.targeting = null;
+    S.chatgptSuitPick = 'auto';
+    S.screen = 'combat';
+    render();
+    void runCombatAction(c, () => c.start()).then(() => {
+      if (S.combat !== c) return;
+      if (customHandIds && customHandIds.length) {
+        c.s.hand = customHandIds
+          .filter((id) => db.cards.has(id))
+          .map((id, idx) => ({
+            uid: ++c.s.uidSeq,
+            id,
+            up: idx === 1,
+            charge: 0,
+            suit: null,
+          }));
+        c.s.player.energy = Math.max(c.s.player.energy, 3);
+        render();
+      }
+    });
+  };
+
+  S.m = m;
+  S.combat = null;
+  S.meta = null;
+  S.reward = null;
+  S.rewardTaken = { card: false, extras: new Set(), rune: false, bossRelic: false };
+  S.bossTrue = false;
+  S.shop = null;
+  S.altar = null;
+  S.sun = null;
+  S.eventId = null;
+  S.eventDone = null;
+  S.mystery = null;
+  S.forgedCards = [];
+  S.forgedAnimatePending = false;
+  S.nodeDone = false;
+
+  switch (screenParam) {
+    case 'map': {
+      setupActAndPath(1, 3);
+      m.addCompanion('gemini');
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_wind_feather');
+      m.addRune('rune_star_prism');
+      m.addRune('rune_sealing_amber');
+      S.screen = 'map';
+      render();
+      return true;
+    }
+    case 'combat_normal': {
+      setupActAndPath(1, 2);
+      m.addCompanion('gemini');
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_wind_feather');
+      m.addRune('rune_star_prism');
+      m.addRune('rune_sealing_amber');
+      const enc = db.encounterById.get('enc_act1_cup_two') ?? db.encountersFor(1, 'normal')[0];
+      launchCombat(enc.id, 'normal', ['deepseek_c09', 'deepseek_c08', 'deepseek_c01', 'basic_cup_guard', 'basic_sword_strike']);
+      return true;
+    }
+    case 'combat_elite': {
+      setupActAndPath(2, 6);
+      m.addCompanion('gemini');
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_wind_feather');
+      m.addRelic('relic_whetstone_edge');
+      m.addRune('rune_star_prism');
+      m.addRune('rune_sealing_amber');
+      const enc = db.encounterById.get('enc_act2_elite_emperor') ?? db.encountersFor(2, 'elite')[0];
+      launchCombat(enc.id, 'elite', ['deepseek_c08', 'deepseek_c09', 'deepseek_c03', 'basic_cup_guard', 'basic_sword_strike']);
+      return true;
+    }
+    case 'combat_boss': {
+      setupActAndPath(3, 13);
+      m.r.hp = 58;
+      m.addCompanion('gemini');
+      m.addCompanion(params.get('comp2') === 'kimi' ? 'kimi' : 'claude');
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_wind_feather');
+      m.addRelic('relic_stone_shield');
+      m.addRelic('relic_whetstone_edge');
+      m.addRune('rune_star_prism');
+      m.addRune('rune_sealing_amber');
+      const enc = db.encounterById.get('enc_act3_boss_world') ?? db.encountersFor(3, 'boss')[0];
+      launchCombat(enc.id, 'boss', ['deepseek_c08', 'deepseek_c14', 'deepseek_c09', 'basic_cup_guard', 'basic_sword_strike']);
+      return true;
+    }
+    case 'reward': {
+      setupActAndPath(2, 6);
+      m.addRelic('relic_silver_moon');
+      const enc = db.encounterById.get('enc_act2_elite_chariot') ?? db.encountersFor(2, 'elite')[0];
+      S.meta = { tier: 'elite', ambush: false, encId: enc.id };
+      const sum = [{ defId: 'act2_elite_chariot', tier: 'elite' as const, purified: true, latePurified: false, phase: 1, reward: 'cup_06', special: null, killedTurn: 2, alive: false }];
+      const bundle = m.combatRewards(sum, 'elite', false);
+      if (!bundle.rune && db.runes.length) bundle.rune = db.runes[0].id;
+      if (!bundle.extraCards.length) {
+        const uc = db.publicCards('uncommon')[0];
+        if (uc) bundle.extraCards = [uc.id];
+      }
+      if (!bundle.relic) {
+        const rel = db.relics.find((r) => !m.r.relics.includes(r.id));
+        if (rel) bundle.relic = rel.id;
+      }
+      S.reward = bundle;
+      S.screen = 'reward';
+      render();
+      return true;
+    }
+    case 'shop': {
+      setupActAndPath(1, 5);
+      m.r.gold = 360;
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_wind_feather');
+      m.addRune(db.runes[0].id);
+      S.shop = m.makeShop();
+      S.screen = 'shop';
+      render();
+      return true;
+    }
+    case 'campfire': {
+      setupActAndPath(1, 4);
+      m.r.hp = 48;
+      S.screen = 'campfire';
+      render();
+      return true;
+    }
+    case 'mystery': {
+      setupActAndPath(1, 3);
+      S.mystery = params.get('mystery') === 'reversed' ? 'reversed' : 'upright';
+      S.screen = 'mystery';
+      render();
+      return true;
+    }
+    case 'event': {
+      setupActAndPath(1, 4);
+      const ev = db.events.find((e) => e.options.length >= 3) ?? db.events[0];
+      S.eventId = ev.id;
+      S.eventDone = null;
+      S.screen = 'event';
+      render();
+      return true;
+    }
+    case 'sun': {
+      setupActAndPath(1, 7);
+      S.sun = m.sunReward();
+      if (S.sun.relic) m.addRelic(S.sun.relic);
+      m.r.gold += S.sun.gold;
+      S.screen = 'sun';
+      render();
+      return true;
+    }
+    case 'temperance': {
+      setupActAndPath(2, 5);
+      S.screen = 'temperance';
+      render();
+      return true;
+    }
+    case 'judgment': {
+      setupActAndPath(2, 8);
+      S.screen = 'judgment';
+      render();
+      return true;
+    }
+    case 'hanged': {
+      setupActAndPath(2, 6);
+      m.r.hp = 60;
+      S.screen = 'hanged';
+      render();
+      return true;
+    }
+    case 'altar': {
+      setupActAndPath(2, 5);
+      m.r.gold = 260;
+      S.altar = m.makeAltar();
+      S.screen = 'altar';
+      render();
+      return true;
+    }
+    case 'companion': {
+      setupActAndPath(1, 13);
+      m.r.act = 1;
+      S.companionOffer = m.companionOffer();
+      S.screen = 'companion';
+      render();
+      return true;
+    }
+    case 'ending_win': {
+      setupActAndPath(3, 13);
+      m.r.bossesBeaten = 3;
+      m.addCompanion('gemini');
+      m.addCompanion('kimi');
+      m.addRelic('relic_silver_moon');
+      m.addRelic('relic_ember');
+      m.addRelic('relic_wind_feather');
+      m.r.legendsDropped = ['legend_death', 'legend_tower'];
+      m.r.ending = 'true';
+      S.screen = 'ending';
+      render();
+      return true;
+    }
+    case 'ending_lose': {
+      setupActAndPath(2, 9);
+      m.r.bossesBeaten = 1;
+      m.addCompanion('gemini');
+      m.r.ending = 'dead';
+      S.screen = 'ending';
+      render();
+      return true;
+    }
+    default:
+      return false;
+  }
 }
 
 function bootProdPreview(testIds: string[], upgradeFirst = false, encParam: string | null = null) {
@@ -652,7 +922,7 @@ const ARCANA_RING: ArcanaStation[] = [
   { roman: 'XIV', name: '节制', kind: 'node', short: '删改', role: '删改节点：删除 1 张多余卡牌，或改换 1 张卡牌的花色', artSrc: MAJOR_ARCANA_ART_PATHS.major_14_temperance },
   { roman: 'XV', name: '恶魔', kind: 'char', short: 'Grok', role: '星币（土）· 主命强化「契约」，主动损血换取爆发、锋锐与高额收益', charId: 'grok' },
   { roman: 'XVI', name: '高塔', kind: 'boss', short: '第 2 幕 Boss', role: '逆位高塔（火）· 每回合加盖 1 层塔层叠甲，第 6 层倾覆重击；净化使其当场自塌', artSrc: './assets/cards/legend_tower.webp', legendCardId: 'legend_tower' },
-  { roman: 'XVII', name: '星星', kind: 'char', short: '小 DeepSeek', role: '圣杯（水）· 主命强化「回流」，缩小版三头身鲸鱼娘，掌控过牌与续航回流', charId: 'deepseek' },
+  { roman: 'XVII', name: '星星', kind: 'char', short: '小 DeepSeek', role: '圣杯（水）· 主命强化「回流」，掌控过牌、回能与续航回流', charId: 'deepseek' },
   { roman: 'XVIII', name: '月亮', kind: 'char', short: 'Kimi', role: '圣杯（水）· 主命强化「潮汐」，缩短满月阈值并引爆高额潮汐伤害', charId: 'kimi' },
   { roman: 'XIX', name: '太阳', kind: 'node', short: '宝箱', role: '宝箱节点：开启太阳铜匣稳定获得 1 个星盘铭章与星尘', artSrc: MAJOR_ARCANA_ART_PATHS.major_19_sun },
   { roman: 'XX', name: '审判', kind: 'node', short: '升级', role: '审判节点：唤醒沉睡牌纹，免费升级牌组中 2 张牌', artSrc: MAJOR_ARCANA_ART_PATHS.major_20_judgment },
@@ -731,16 +1001,16 @@ function showCodexModal(initialTab: CodexTab = 'ring', initialArcanaIdx = 0) {
           h('div', { class: `codex-portrait-frame suit-${ch.suit}` },
             charPortraitImg(st.charId, 'codex-portrait-img', { w: 180, h: 240, priority: 'low' })),
           h('div', { class: `char-codex-meta suit-${ch.suit}` },
-            h('div', { class: 'small dim' }, `形象锚点：${ch.look}`),
+            h('div', { class: 'small dim' }, `${ch.arcana} · ${SUIT_NAME[ch.suit]}（${SUIT_ELEMENT[ch.suit]}）`),
             h('div', { class: 'codex-passives' },
               h('div', { class: 'passive-box' }, h('b', {}, `主命 · ${ch.main_passive.name ?? ''}`), h('p', { class: 'small' }, ch.main_passive.text)),
               h('div', { class: 'passive-box' }, h('b', {}, `伴星 · ${ch.companion_passive.name ?? ''}`), h('p', { class: 'small' }, ch.companion_passive.text)),
               h('div', { class: 'passive-box' }, h('b', {}, '同花色共鸣升级'), h('p', { class: 'small' }, ch.resonance_upgrade.text)),
             ),
-            h('div', { class: 'small' }, `流派甲：${ch.archetypes['甲']} ｜ 流派乙：${ch.archetypes['乙']}`),
+            h('div', { class: 'small' }, `${ch.archetypes['甲']} ｜ ${ch.archetypes['乙']}`),
           ),
         ));
-        detail.appendChild(h('div', { class: 'rw-title' }, `${ch.name} 专属角色牌（共 ${ch.cards.length} 张：2 起始 + 流派甲 6 + 流派乙 6）`));
+        detail.appendChild(h('div', { class: 'rw-title' }, `${ch.name} 专属角色牌（共 ${ch.cards.length} 张：2 起始 + 两系构筑各 6）`));
         detail.appendChild(h('div', { class: 'pick-grid' }, ch.cards.map((c) =>
           cardView(c.id, { up: showUpgraded && !!c.upgrade, small: true }))));
       } else if (st.artSrc) {
@@ -899,17 +1169,19 @@ function renderTitle(): Child {
     h('span', { class: 'spine-rivet' }),
   );
 
-  const devDrawer = h('details', { class: 'title-dev-details' },
-    h('summary', { class: 'title-dev-summary' }, '测试选项'),
-    h('label', { class: 'toggle' },
-      h('input', {
-        type: 'checkbox',
-        ...(localStorage.getItem(LS_ALL) === '1' ? { checked: 'checked' } : {}),
-        onchange: (e: Event) => { sfx.playClick(); localStorage.setItem(LS_ALL, (e.target as HTMLInputElement).checked ? '1' : '0'); render(); },
-      }),
-      ' 原型测试：解锁全部等级（正常规则为通关当前等级解锁下一级）',
-    ),
-  );
+  const devDrawer = isDevQuery()
+    ? h('details', { class: 'title-dev-details' },
+        h('summary', { class: 'title-dev-summary' }, '测试选项'),
+        h('label', { class: 'toggle' },
+          h('input', {
+            type: 'checkbox',
+            ...(localStorage.getItem(LS_ALL) === '1' ? { checked: 'checked' } : {}),
+            onchange: (e: Event) => { sfx.playClick(); localStorage.setItem(LS_ALL, (e.target as HTMLInputElement).checked ? '1' : '0'); render(); },
+          }),
+          ' 原型测试：解锁全部等级（正常规则为通关当前等级解锁下一级）',
+        ),
+      )
+    : null;
 
   const rightPage = octPanel('spread-page title-right-page', 'lg', '',
     h('div', { class: 'title-brand-block' },
@@ -932,7 +1204,7 @@ function renderTitle(): Child {
           title: d,
           onclick: () => { sfx.playClick(); S.ascension = i; render(); },
         }, h('span', { class: 'num' }, String(i))))),
-      h('div', { class: 'asc-rule-readout' }, ascText),
+      h('div', { class: `asc-rule-readout${S.ascension > 0 ? ' is-multi-grid' : ''}` }, ascText),
     ),
     h('div', { class: 'title-footer-bar' },
       h('div', { class: 'title-cta-row' },
@@ -981,6 +1253,7 @@ function buildSelectMainStage(id: string): HTMLElement {
   const romanGlyph = ch.arcana.split(/\s+/)[0] || '0';
   let activeArch: '甲' | '乙' = '甲';
   const archDescEl = h('p', { class: 'select-arch-desc' }, ch.archetypes['甲']);
+  const archTitle = (s: string, fallback: string) => s.split(/[：:]/)[0]?.trim() || fallback;
   const tabA = h('button', {
     type: 'button',
     class: 'select-arch-tab is-active',
@@ -991,7 +1264,7 @@ function buildSelectMainStage(id: string): HTMLElement {
       tabB.classList.remove('is-active');
       archDescEl.textContent = ch.archetypes['甲'];
     },
-  }, '流派甲');
+  }, archTitle(ch.archetypes['甲'], '主修流派'));
   const tabB = h('button', {
     type: 'button',
     class: 'select-arch-tab',
@@ -1002,7 +1275,7 @@ function buildSelectMainStage(id: string): HTMLElement {
       tabA.classList.remove('is-active');
       archDescEl.textContent = ch.archetypes['乙'];
     },
-  }, '流派乙');
+  }, archTitle(ch.archetypes['乙'], '转修流派'));
   void activeArch;
 
   return h('div', { class: `select-stage suit-${ch.suit}` },
@@ -1045,7 +1318,8 @@ function buildSelectMainStage(id: string): HTMLElement {
         class: 'select-breakout-art',
         src: resolveCharCutoutArt(ch.id),
         alt: `${ch.name} · ${ch.arcana} 破框星魂立绘`,
-        decoding: 'async',
+        decoding: 'sync',
+        fetchpriority: 'high',
         draggable: 'false',
       }),
     ),
@@ -1136,9 +1410,9 @@ function renderMap(): Child {
   const vw = typeof window !== 'undefined' ? window.innerWidth : 1920;
   const COLW = vw >= 1700 ? 166 : vw >= 1480 ? 152 : 132;
   const PADX = vw >= 1700 ? 96 : vw >= 1480 ? 88 : 72;
-  const ROWH = 114, PADY = 148;
+  const ROWH = 122, PADY = 148;
   const BOSS_Y = 98;
-  const TOP_FLOOR_Y = 230;
+  const TOP_FLOOR_Y = 242;
   const W = PADX * 2 + COLW * maxCol;
   const H = TOP_FLOOR_Y + ROWH * (maxFloor - 1) + PADY;
   const pos = (n: MapNode) => {

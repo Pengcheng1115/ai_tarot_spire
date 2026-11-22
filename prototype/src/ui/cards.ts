@@ -484,17 +484,7 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
   const compactHand = pop.classList.contains('is-compact-hand-inspect');
 
   if (compactHand) {
-    stage.classList.remove('is-flipped');
-    if (kwCol.childElementCount >= 4) {
-      kwCol.classList.add('is-two-col');
-    }
-    let kwW = kwCol.offsetWidth || (kwCol.classList.contains('is-two-col') ? 444 : 236);
-    let kwH = kwCol.offsetHeight || 220;
-    if (!kwCol.classList.contains('is-two-col') && kwH > 250 && kwCol.childElementCount >= 3) {
-      kwCol.classList.add('is-two-col');
-      kwW = kwCol.offsetWidth || 444;
-      kwH = kwCol.offsetHeight || 220;
-    }
+    stage.classList.remove('is-flipped', 'is-stacked');
 
     const slot = card.closest('.hand-slot');
     const slotRect = slot ? slot.getBoundingClientRect() : cardRect;
@@ -517,7 +507,8 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
     const enemyRects = [...document.querySelectorAll('.enemies-arena [data-enemy-uid]:not(.dead)')]
       .map((el) => el.getBoundingClientRect())
       .filter((r) => r.width > 0 && r.height > 0);
-    const actorRects = [...document.querySelectorAll('[data-player-actor="fool"], [data-player-actor="main"], [data-player-hud], .shrine-col.party-crest, .stage-top-bar, .chatgpt-suit-bar')]
+    const hudWrapRect = document.querySelector('.fool-hud-wrap')?.getBoundingClientRect();
+    const actorRects = [...document.querySelectorAll('[data-player-actor="fool"], [data-player-actor="main"], [data-player-hud], .shrine-col.party-crest, .celestial-bar, .banners, .chatgpt-suit-bar')]
       .map((el) => el.getBoundingClientRect())
       .filter((r) => r.width > 0 && r.height > 0);
 
@@ -529,80 +520,103 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
 
     const deckRect = document.querySelector('.bottom-deck')?.getBoundingClientRect();
     const deckTop = deckRect ? deckRect.top : vh - 164;
-    const topBarRect = document.querySelector('.stage-top-bar')?.getBoundingClientRect();
-    const topBarBottom = topBarRect ? Math.round(topBarRect.bottom) : 92;
+    const topBarRect = document.querySelector('.celestial-bar')?.getBoundingClientRect() ?? document.querySelector('.stage-top-bar')?.getBoundingClientRect();
+    const topBarBottom = topBarRect ? Math.round(topBarRect.bottom) : 84;
     const barRect = document.querySelector('.chatgpt-suit-bar')?.getBoundingClientRect();
     const barCeiling = barRect ? Math.min(deckTop - 8, barRect.top - 8) : deckTop - 8;
     const minHandTop = handCardRects.length ? Math.min(...handCardRects.map((r) => r.top)) : deckTop;
     const minEnemyTop = enemyRects.length ? Math.min(...enemyRects.map((r) => r.top)) : 180;
     const maxBottomCeiling = Math.min(deckTop - 8, vh - 14);
-    const clampX = (x: number) => Math.max(pad, Math.min(x, vw - kwW - pad));
-    const clampYAboveDeck = (y: number) => Math.max(pad, Math.min(y, maxBottomCeiling - kwH));
-    const clearAboveHandY = clampYAboveDeck(Math.min(raisedRect.top - kwH - 12, minHandTop - kwH - 10, barCeiling - kwH));
-    const clearSideY = clampYAboveDeck(Math.min(raisedRect.top - kwH * 0.55, barCeiling - kwH));
     const centerHandX = (raisedRect.left + raisedRect.right) * 0.5;
-
     const foolRect = document.querySelector('[data-player-actor="fool"]')?.getBoundingClientRect();
-    const foolHudRect = document.querySelector('.fool-hud-wrap')?.getBoundingClientRect();
     const firstEnemyLeft = enemyRects.length ? Math.min(...enemyRects.map((r) => r.left)) : vw - 220;
-    const foolRight = Math.max(foolRect ? foolRect.right : 440, foolHudRect ? foolHudRect.right : 440);
+    const foolRight = Math.max(foolRect ? foolRect.right : 430, hudWrapRect ? hudWrapRect.right : 430);
     const corridorCenterX = (foolRight + firstEnemyLeft) * 0.5;
     const handCenterX = handCardRects.length
       ? (Math.min(...handCardRects.map((r) => r.left)) + Math.max(...handCardRects.map((r) => r.right))) * 0.5
       : centerHandX;
     const biasAboveCardX = Math.max(foolRight + 22, centerHandX);
 
-    const candidates: { left: number; top: number }[] = [
-      { left: clampX(biasAboveCardX - kwW * 0.35), top: clearAboveHandY },
-      { left: clampX(handCenterX - kwW * 0.5), top: clearAboveHandY },
-      { left: clampX(centerHandX - kwW * 0.5), top: clearAboveHandY },
-      { left: clampX(raisedRect.right + 14), top: clearAboveHandY },
-      { left: clampX(raisedRect.left - kwW - 14), top: clearAboveHandY },
-      { left: clampX(raisedRect.right + 16), top: clearSideY },
-      { left: clampX(raisedRect.left - kwW - 16), top: clearSideY },
-      { left: clampX(firstEnemyLeft - kwW - 14), top: clearAboveHandY },
-      { left: clampX(firstEnemyLeft - kwW - 14), top: clearSideY },
-      { left: clampX(corridorCenterX - kwW * 0.5), top: clearAboveHandY },
-      { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(Math.min(raisedRect.top - kwH * 0.45, barCeiling - kwH)) },
-      { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(Math.max(topBarBottom + 10, minEnemyTop - kwH - 12)) },
-      { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(topBarBottom + 10) },
-      { left: clampX(raisedRect.right + 16), top: clampYAboveDeck(barCeiling - kwH) },
-      { left: clampX(raisedRect.left - kwW - 16), top: clampYAboveDeck(barCeiling - kwH) },
-    ];
+    const evaluateLayout = (twoCol: boolean) => {
+      kwCol.classList.toggle('is-two-col', twoCol);
+      const kwW = kwCol.offsetWidth || (twoCol ? 444 : 244);
+      const kwH = kwCol.offsetHeight || 220;
+      const clampX = (x: number) => Math.max(pad, Math.min(x, vw - kwW - pad));
+      const clampYAboveDeck = (y: number) => Math.max(pad, Math.min(y, maxBottomCeiling - kwH));
+      const clearAboveHandY = clampYAboveDeck(Math.min(raisedRect.top - kwH - 12, minHandTop - kwH - 10, barCeiling - kwH));
+      const clearSideY = clampYAboveDeck(Math.min(raisedRect.top - kwH * 0.55, barCeiling - kwH));
 
-    let best = candidates[0];
-    let bestScore = Number.POSITIVE_INFINITY;
-    for (const c of candidates) {
-      const x1 = c.left;
-      const y1 = c.top;
-      const x2 = x1 + kwW;
-      const y2 = y1 + kwH;
-      let score = overlapArea(x1, y1, x2, y2, raisedRect, 8) * 5000;
-      for (const hr of handCardRects) {
-        score += overlapArea(x1, y1, x2, y2, hr, 6) * 4000;
+      const candidates: { left: number; top: number }[] = [
+        { left: clampX(biasAboveCardX - kwW * 0.35), top: clearAboveHandY },
+        { left: clampX(corridorCenterX - kwW * 0.5), top: clearAboveHandY },
+        { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(topBarBottom + 10) },
+        { left: clampX(foolRight + 14), top: clampYAboveDeck(topBarBottom + 10) },
+        { left: clampX(foolRight + 14), top: clearAboveHandY },
+        { left: clampX(handCenterX - kwW * 0.5), top: clearAboveHandY },
+        { left: clampX(centerHandX - kwW * 0.5), top: clearAboveHandY },
+        { left: clampX(raisedRect.right + 14), top: clearAboveHandY },
+        { left: clampX(raisedRect.left - kwW - 14), top: clearAboveHandY },
+        { left: clampX(raisedRect.right + 16), top: clearSideY },
+        { left: clampX(raisedRect.left - kwW - 16), top: clearSideY },
+        { left: clampX(firstEnemyLeft - kwW - 14), top: clearAboveHandY },
+        { left: clampX(firstEnemyLeft - kwW - 14), top: clearSideY },
+        { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(Math.min(raisedRect.top - kwH * 0.45, barCeiling - kwH)) },
+        { left: clampX(corridorCenterX - kwW * 0.5), top: clampYAboveDeck(Math.max(topBarBottom + 10, minEnemyTop - kwH - 12)) },
+      ];
+
+      let best = candidates[0];
+      let bestScore = Number.POSITIVE_INFINITY;
+      for (const c of candidates) {
+        const x1 = c.left;
+        const y1 = c.top;
+        const x2 = x1 + kwW;
+        const y2 = y1 + kwH;
+        let score = overlapArea(x1, y1, x2, y2, raisedRect, 8) * 5000;
+        for (const hr of handCardRects) {
+          score += overlapArea(x1, y1, x2, y2, hr, 6) * 4000;
+        }
+        for (const er of enemyRects) {
+          score += overlapArea(x1, y1, x2, y2, er, 12) * 4800;
+        }
+        if (hudWrapRect) {
+          score += overlapArea(x1, y1, x2, y2, hudWrapRect, 12) * 4800;
+        }
+        for (const ar of actorRects) {
+          score += overlapArea(x1, y1, x2, y2, ar, 12) * 2600;
+        }
+        if (y2 > maxBottomCeiling) {
+          score += (y2 - maxBottomCeiling) * 5000;
+        }
+        if (y1 < topBarBottom + 4) {
+          score += (topBarBottom + 4 - y1) * 1800;
+        }
+        const dist = Math.hypot((x1 + x2) * 0.5 - handCenterX, y2 - raisedRect.top);
+        score += dist * 0.05;
+        if (score < bestScore) {
+          bestScore = score;
+          best = c;
+        }
       }
-      for (const er of enemyRects) {
-        score += overlapArea(x1, y1, x2, y2, er, 12) * 4800;
-      }
-      for (const ar of actorRects) {
-        score += overlapArea(x1, y1, x2, y2, ar, 16) * 2200;
-      }
-      if (y2 > maxBottomCeiling) {
-        score += (y2 - maxBottomCeiling) * 5000;
-      }
-      const dist = Math.hypot((x1 + x2) * 0.5 - handCenterX, y2 - raisedRect.top);
-      score += dist * 0.05;
-      if (score < bestScore) {
-        bestScore = score;
-        best = c;
+      return { best, bestScore };
+    };
+
+    const allowTwoCol = kwCol.childElementCount >= 4;
+    let chosen = evaluateLayout(false);
+    if (allowTwoCol) {
+      const two = evaluateLayout(true);
+      if (two.bestScore <= chosen.bestScore * 1.08 + 500) {
+        chosen = two;
+      } else {
+        kwCol.classList.remove('is-two-col');
       }
     }
 
-    stage.style.left = `${Math.round(best.left)}px`;
-    stage.style.top = `${Math.round(best.top)}px`;
+    stage.style.left = `${Math.round(chosen.best.left)}px`;
+    stage.style.top = `${Math.round(chosen.best.top)}px`;
     return;
   }
 
+  stage.classList.remove('is-stacked');
   if (!zoomCard) return;
 
   const zoomW = zoomCard.offsetWidth || 300;
@@ -706,6 +720,160 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
       }
       cardLeft = bestLeft;
       flipLeft = bestFlip;
+      stage.classList.toggle('is-flipped', flipLeft);
+    }
+  }
+
+  const hostDlg = card.closest('dialog[open]') as HTMLElement | null;
+  if (hostDlg && !card.classList.contains('in-hand')) {
+    const tightTextRect = (el: Element | null): DOMRect | null => {
+      if (!el) return null;
+      const box = el.getBoundingClientRect();
+      if (box.width <= 0 || box.height <= 0) return null;
+      try {
+        const rng = document.createRange();
+        rng.selectNodeContents(el);
+        const tr = rng.getBoundingClientRect();
+        if (tr.width > 0 && tr.height > 0) return tr;
+      } catch {
+        // ignore range fallback
+      }
+      return box;
+    };
+
+    const headerBottom = (() => {
+      const bottoms = ['.modal-title', '.codex-bar', '.codex-filters', '.pick-hint']
+        .map((sel) => hostDlg.querySelector(sel))
+        .filter((el): el is Element => el instanceof Element)
+        .map((el) => el.getBoundingClientRect())
+        .filter((r) => r.width > 0 && r.height > 0)
+        .map((r) => r.bottom);
+      if (bottoms.length > 0) return Math.round(Math.max(...bottoms)) + 8;
+      return Math.round(hostDlg.getBoundingClientRect().top) + 46;
+    })();
+    const minDlgTop = Math.max(pad, Math.min(headerBottom, vh - zoomH - pad));
+    cardTop = Math.max(minDlgTop, Math.min(cardTop, vh - zoomH - pad));
+
+    const stageW = hasKw ? zoomW + gap + kwW : zoomW;
+    const estStageH = Math.max(zoomH, stage.getBoundingClientRect().height || zoomH);
+    const siblingCards = [...hostDlg.querySelectorAll('.card')]
+      .filter((el) => el !== card && !el.closest('#card-inspect-pop'))
+      .map((el) => el.getBoundingClientRect())
+      .filter((r) => r.width > 0 && r.height > 0);
+    const dlgTitleRect = tightTextRect(hostDlg.querySelector('.modal-title'));
+    const dlgBarRect = hostDlg.querySelector('.codex-bar')?.getBoundingClientRect();
+    const dlgFilterRect = hostDlg.querySelector('.codex-filters')?.getBoundingClientRect();
+    const dlgHintRect = tightTextRect(hostDlg.querySelector('.pick-hint'));
+    const dlgActionRects = [...hostDlg.querySelectorAll('.modal-actions button')]
+      .map((el) => el.getBoundingClientRect())
+      .filter((r) => r.width > 0 && r.height > 0);
+
+    const overlapArea = (ax1: number, ay1: number, ax2: number, ay2: number, r: DOMRect) => {
+      const ox = Math.max(0, Math.min(ax2, r.right) - Math.max(ax1, r.left));
+      const oy = Math.max(0, Math.min(ay2, r.bottom) - Math.max(ay1, r.top));
+      return ox * oy;
+    };
+
+    const dlgCandidates: { cardL: number; flip: boolean }[] = [
+      { cardL: cardRect.right + 14, flip: false },
+      { cardL: cardRect.left - zoomW - 14, flip: true },
+      { cardL: cardRect.right + 14, flip: true },
+      { cardL: cardRect.left - zoomW - 14, flip: false },
+      { cardL: vw - pad - stageW, flip: false },
+      { cardL: vw - pad - zoomW, flip: true },
+      { cardL: pad, flip: false },
+      { cardL: pad + gap + kwW, flip: true },
+      { cardL: cardLeft, flip: flipLeft },
+      { cardL: cardLeft, flip: !flipLeft },
+    ];
+
+    let bestDlgScore = Number.POSITIVE_INFINITY;
+    let bestCardL = cardLeft;
+    let bestDlgFlip = flipLeft;
+    for (const cand of dlgCandidates) {
+      const cL = Math.max(pad, Math.min(cand.cardL, vw - zoomW - pad));
+      const sL = cand.flip && hasKw ? cL - gap - kwW : cL;
+      const sR = sL + stageW;
+      if (sL < pad || sR > vw - pad) continue;
+      const sBottom = cardTop + estStageH;
+      let sc = overlapArea(sL, cardTop, sR, sBottom, cardRect) * 4000;
+      if (dlgTitleRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgTitleRect) * 6000;
+      if (dlgBarRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgBarRect) * 5500;
+      if (dlgFilterRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgFilterRect) * 5500;
+      if (dlgHintRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgHintRect) * 5500;
+      for (const ar of dlgActionRects) sc += overlapArea(sL, cardTop, sR, sBottom, ar) * 5500;
+      for (const sr of siblingCards) {
+        sc += overlapArea(cL, cardTop, cL + zoomW, cardTop + zoomH, sr) * 18;
+        if (hasKw) {
+          const kwL = cand.flip ? cL - gap - kwW : cL + zoomW + gap;
+          sc += overlapArea(kwL, cardTop, kwL + kwW, sBottom, sr) * 6;
+        }
+      }
+      sc += Math.abs(cL - cardRect.left) * 0.25;
+      if (sc < bestDlgScore) {
+        bestDlgScore = sc;
+        bestCardL = cL;
+        bestDlgFlip = cand.flip;
+      }
+    }
+
+    // If horizontal side-by-side hits cards/headers inside a compact modal, try vertical stacking in side gutters
+    if (hasKw && bestDlgScore > 20000) {
+      stage.classList.add('is-stacked');
+      stage.classList.remove('is-flipped');
+      const stackGap = 8;
+      const kwStackW = kwCol.offsetWidth || 232;
+      const kwStackH = kwCol.offsetHeight || 160;
+      const stackW = Math.max(zoomW, kwStackW);
+      const stackH = zoomH + stackGap + kwStackH;
+      if (stackH <= vh - pad * 2) {
+        const allCards = [cardRect, ...siblingCards];
+        const minCardsL = Math.min(...allCards.map((r) => r.left));
+        const maxCardsR = Math.max(...allCards.map((r) => r.right));
+        const xCands = [maxCardsR + 14, minCardsL - stackW - 14, vw - pad - stackW, pad];
+        const yCands = [pad, headerBottom, Math.max(pad, Math.round((vh - stackH) * 0.5)), Math.max(pad, vh - pad - stackH)];
+        let bestStackScore = Number.POSITIVE_INFINITY;
+        let bestStackL = vw - pad - stackW;
+        let bestStackT = pad;
+        for (const xc of xCands) {
+          const sL = Math.max(pad, Math.min(xc, vw - stackW - pad));
+          for (const yc of yCands) {
+            const sT = Math.max(pad, Math.min(yc, vh - stackH - pad));
+            const kwT = sT + zoomH + stackGap;
+            const boxes = [
+              [sL, sT, sL + zoomW, sT + zoomH],
+              [sL, kwT, sL + kwStackW, kwT + kwStackH],
+            ] as const;
+            let sc = 0;
+            for (const [bx1, by1, bx2, by2] of boxes) {
+              sc += overlapArea(bx1, by1, bx2, by2, cardRect) * 4000;
+              for (const sr of siblingCards) sc += overlapArea(bx1, by1, bx2, by2, sr) * 2000;
+              if (dlgTitleRect) sc += overlapArea(bx1, by1, bx2, by2, dlgTitleRect) * 6000;
+              if (dlgBarRect) sc += overlapArea(bx1, by1, bx2, by2, dlgBarRect) * 5500;
+              if (dlgFilterRect) sc += overlapArea(bx1, by1, bx2, by2, dlgFilterRect) * 5500;
+              if (dlgHintRect) sc += overlapArea(bx1, by1, bx2, by2, dlgHintRect) * 5500;
+              for (const ar of dlgActionRects) sc += overlapArea(bx1, by1, bx2, by2, ar) * 5500;
+            }
+            sc += Math.abs(sL - cardRect.left) * 0.1;
+            if (sc < bestStackScore) {
+              bestStackScore = sc;
+              bestStackL = sL;
+              bestStackT = sT;
+            }
+          }
+        }
+        if (bestStackScore < 500 && bestStackScore < bestDlgScore) {
+          stage.style.left = `${Math.round(bestStackL)}px`;
+          stage.style.top = `${Math.round(bestStackT)}px`;
+          return;
+        }
+      }
+      stage.classList.remove('is-stacked');
+    }
+
+    if (bestDlgScore < Number.POSITIVE_INFINITY) {
+      cardLeft = bestCardL;
+      flipLeft = bestDlgFlip;
       stage.classList.toggle('is-flipped', flipLeft);
     }
   }
@@ -1011,7 +1179,7 @@ function populateInspect(pop: HTMLDivElement, d: CardInspectPayload, sourceCard:
   const suitLabel = SUIT_NAME[d.rc.suit] ?? d.rc.suit;
   const costText = d.cost < 0 ? '不可打出' : `${d.cost} 费`;
   kwCol.appendChild(h('div', { class: 'kw-tip-box is-meta-tip' },
-    h('div', { class: 'kw-tip-title' }, `${d.roman} · ${d.ownerLabel}`),
+    h('div', { class: 'kw-tip-title' }, `${d.rc.name}（${d.roman} · ${d.ownerLabel}）`),
     h('div', { class: 'kw-tip-desc' }, `${costText} · ${rarityLabel}${typeLabel} · ${suitLabel}${d.rc.up ? '（已升级）' : ''}`),
   ));
 

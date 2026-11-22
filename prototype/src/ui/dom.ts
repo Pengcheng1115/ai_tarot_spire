@@ -114,7 +114,8 @@ export function pickMany<T>(
     const counter = h('div', { class: 'pick-hint' });
     let confirmBtn: HTMLButtonElement;
     const refresh = () => {
-      counter.textContent = `${opts.hint ? opts.hint + ' · ' : ''}已选 ${chosen.size} / ${max === min ? min : `${min}～${max}`}`;
+      const scrollNote = items.length > 6 ? ' · 可上下滚动查看全部' : '';
+      counter.textContent = `${opts.hint ? opts.hint + ' · ' : ''}已选 ${chosen.size} / ${max === min ? min : `${min}～${max}`}${scrollNote}`;
       confirmBtn.disabled = chosen.size < min || chosen.size > max;
     };
     for (const it of items) {
@@ -141,7 +142,7 @@ export function pickMany<T>(
       title,
       h('div', {}, counter, grid),
       actions,
-      true,
+      items.length > 3,
       { dismissable: !!opts.cancelable, onDismiss: () => resolve(null) },
     );
     const allDialogs = document.querySelectorAll('dialog.modal');
