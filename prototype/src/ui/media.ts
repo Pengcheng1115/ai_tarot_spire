@@ -30,9 +30,15 @@ export function resolveCharPortraitWebp(id: string): string {
 
 const preloaded = new Map<string, Promise<void>>();
 const preloadRefs = new Map<string, HTMLImageElement>();
+const loadedUrls = new Set<string>();
 const preloadedActs = new Set<number>();
 let waveEpoch = 0;
 let titlePreloadPromise: Promise<void> | null = null;
+
+function markUrlLoaded(rawUrl: string, resolvedUrl?: string) {
+  if (rawUrl) loadedUrls.add(rawUrl);
+  if (resolvedUrl) loadedUrls.add(resolvedUrl);
+}
 
 function preloadUrl(url: string, high = true): Promise<void> {
   if (!url) return Promise.resolve();
@@ -46,18 +52,24 @@ function preloadUrl(url: string, high = true): Promise<void> {
       (img as HTMLImageElement & { fetchPriority?: string }).fetchPriority = high ? 'high' : 'low';
     }
     preloadRefs.set(url, img);
-    const done = () => resolve();
+    const done = (ok = false) => {
+      if (ok || (img.complete && img.naturalWidth > 0)) {
+        markUrlLoaded(url, img.src);
+      }
+      resolve();
+    };
     img.addEventListener('load', () => {
+      markUrlLoaded(url, img.src);
       if (typeof img.decode === 'function') {
-        img.decode().catch(() => {}).finally(done);
+        img.decode().catch(() => {}).finally(() => done(true));
       } else {
-        done();
+        done(true);
       }
     }, { once: true });
-    img.addEventListener('error', done, { once: true });
+    img.addEventListener('error', () => done(false), { once: true });
     img.src = url;
     if (img.complete && img.naturalWidth > 0) {
-      done();
+      done(true);
     }
   });
   preloaded.set(url, job);
@@ -185,13 +197,25 @@ export function preloadMapNextLayer(db: ContentDB, m: RunManager): Promise<void>
 export function enhanceImageFadeIn(container: ParentNode): void {
   const imgs = container.querySelectorAll('img');
   imgs.forEach((img) => {
-    if (img.complete && img.naturalWidth > 0) {
+    const rawSrc = img.getAttribute('src') || '';
+    if ((img.complete && img.naturalWidth > 0) || loadedUrls.has(rawSrc) || loadedUrls.has(img.src)) {
+      markUrlLoaded(rawSrc, img.src);
       img.classList.remove('img-fade-pending');
       return;
     }
     img.classList.add('img-fade-ready', 'img-fade-pending');
-    const reveal = () => img.classList.remove('img-fade-pending');
+    const reveal = () => {
+      if (img.complete && img.naturalWidth > 0) {
+        markUrlLoaded(rawSrc, img.src);
+      }
+      img.classList.remove('img-fade-pending');
+    };
     img.addEventListener('load', reveal, { once: true });
     img.addEventListener('error', reveal, { once: true });
+    queueMicrotask(() => {
+      if (img.complete && img.naturalWidth > 0) {
+        reveal();
+      }
+    });
   });
 }
