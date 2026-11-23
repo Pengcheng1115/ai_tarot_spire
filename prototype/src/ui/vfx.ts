@@ -279,15 +279,15 @@ function ensureVfxStyles(): void {
     }
     @keyframes vfxMonsterIdleNormal {
       0%, 100% { transform: translate3d(0px, 0px, 0px) rotate(0deg) scaleY(1); }
-      50% { transform: translate3d(0px, -4.5px, 0px) rotate(-0.8deg) scaleY(1.014); }
+      50% { transform: translate3d(0px, -2px, 0px) rotate(-0.5deg) scaleY(1.01); }
     }
     @keyframes vfxMonsterIdleElite {
       0%, 100% { transform: translate3d(0px, 0px, 0px) rotate(0deg) scaleY(1); }
-      50% { transform: translate3d(0px, -6px, 0px) rotate(1.1deg) scaleY(1.022); }
+      50% { transform: translate3d(0px, -2.5px, 0px) rotate(0.7deg) scaleY(1.015); }
     }
     @keyframes vfxMonsterIdleBoss {
       0%, 100% { transform: translate3d(0px, 0px, 0px) rotate(0deg) scale(1, 1); }
-      50% { transform: translate3d(0px, -7.5px, 0px) rotate(-1.2deg) scale(1.016, 1.028); }
+      50% { transform: translate3d(0px, -3px, 0px) rotate(-0.8deg) scale(1.012, 1.02); }
     }
 
     #vfx-stage {

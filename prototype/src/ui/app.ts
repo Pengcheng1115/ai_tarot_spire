@@ -2488,6 +2488,7 @@ function enemyView(c: Combat, en: EnemyState): HTMLElement {
   const crackSvg = document.createElementNS(SVG_NS, 'svg');
   crackSvg.setAttribute('class', 'enemy-crack-seal monster-crack-halo');
   crackSvg.setAttribute('viewBox', '0 0 200 200');
+  crackSvg.setAttribute('preserveAspectRatio', 'none');
   crackSvg.setAttribute('aria-hidden', 'true');
   const crackUse = document.createElementNS(SVG_NS, 'use');
   crackUse.setAttribute('href', '#icon-monster-seal-crack');
