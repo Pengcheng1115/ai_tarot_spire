@@ -2146,6 +2146,217 @@ button.oct-wrap {
 .char-sec.reso.same b { color: var(--cup); }
 .mini-cards { display: flex; gap: 6px; margin-top: 4px; justify-content: center; }
 
+/* ---------- 选伴星三列破框大立绘舞台（单人 >=50% 屏高） ---------- */
+.screen-companion {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+}
+.companion-screen-mist {
+  position: fixed;
+  inset: 48px 0 0 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 56% at 50% 42%, rgba(28, 52, 48, 0.24) 0%, rgba(12, 20, 19, 0.14) 54%, transparent 82%),
+    radial-gradient(ellipse 46% 62% at 18% 52%, rgba(214, 178, 103, 0.08) 0%, transparent 72%),
+    radial-gradient(ellipse 46% 62% at 82% 52%, rgba(99, 216, 203, 0.08) 0%, transparent 72%);
+}
+.select-wrap.companion-stage-wrap {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  width: min(96vw, 1620px);
+  max-width: 1620px;
+  margin: 0 auto;
+  padding: 10px 26px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.companion-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.companion-header h2 { margin: 0; font-size: clamp(22px, 2vw, 28px); }
+.companion-header p { margin: 0; font-size: 13px; }
+.char-row.companion-hero-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+.char-col.companion-hero-col {
+  --suitc: var(--gold);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  position: relative;
+}
+.companion-hero-col.suit-sword { --suitc: var(--sword); }
+.companion-hero-col.suit-cup { --suitc: var(--cup); }
+.companion-hero-col.suit-wand { --suitc: var(--wand); }
+.companion-hero-col.suit-coin { --suitc: var(--coin); }
+.companion-hero-stage {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: visible;
+  z-index: 2;
+  padding-top: 6px;
+}
+.companion-hero-watermark {
+  position: absolute;
+  top: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-roman);
+  font-size: clamp(72px, 7.2vw, 118px);
+  font-weight: 700;
+  line-height: 0.9;
+  color: color-mix(in oklab, var(--suitc) 16%, transparent);
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+.companion-hero-glow {
+  position: absolute;
+  left: 50%;
+  top: 48%;
+  transform: translate(-50%, -50%);
+  width: min(440px, 86%);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--suitc) 34%, transparent) 0%, color-mix(in oklab, var(--suitc) 11%, transparent) 48%, transparent 74%);
+  pointer-events: none;
+  z-index: 0;
+}
+.companion-hero-pedestal {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(320px, 74%);
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid color-mix(in oklab, var(--suitc) 56%, rgba(214, 178, 103, 0.42));
+  background: radial-gradient(ellipse at 50% 50%, color-mix(in oklab, var(--suitc) 24%, transparent) 0%, color-mix(in oklab, var(--suitc) 8%, transparent) 54%, transparent 78%);
+  box-shadow: 0 0 22px color-mix(in oklab, var(--suitc) 20%, transparent), inset 0 0 14px rgba(242, 213, 144, 0.12);
+  pointer-events: none;
+  z-index: 1;
+}
+.companion-breakout-art {
+  position: relative;
+  z-index: 2;
+  height: clamp(480px, 55.5vh, 610px);
+  width: auto;
+  max-width: 100%;
+  margin-bottom: -24px;
+  object-fit: contain;
+  object-position: center bottom;
+  filter:
+    drop-shadow(0 16px 32px rgba(0, 0, 0, 0.78))
+    drop-shadow(0 0 26px color-mix(in oklab, var(--suitc) 34%, transparent));
+  pointer-events: none;
+  user-select: none;
+  transition: transform 200ms ease, filter 200ms ease;
+}
+.companion-hero-col:hover .companion-breakout-art {
+  transform: translateY(-4px) scale(1.015);
+  filter:
+    drop-shadow(0 20px 38px rgba(0, 0, 0, 0.84))
+    drop-shadow(0 0 34px color-mix(in oklab, var(--suitc) 48%, transparent));
+}
+.companion-info-card {
+  position: relative;
+  z-index: 3;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 12px 15px;
+  text-align: left;
+  border: 1px solid color-mix(in oklab, var(--suitc) 46%, rgba(214, 178, 103, 0.34));
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
+  background: linear-gradient(170deg, rgba(14, 22, 21, 0.92) 0%, rgba(8, 12, 12, 0.96) 100%);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.54);
+}
+.companion-head-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.companion-head-row .suit-badge { color: var(--suitc); flex: none; }
+.companion-head-titles {
+  flex: 1;
+  min-width: 0;
+}
+.companion-name {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ink-primary);
+  line-height: 1.2;
+}
+.companion-arcana {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+.companion-reso-tag {
+  flex: none;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: 1px solid rgba(214, 178, 103, 0.42);
+  background: rgba(18, 26, 24, 0.92);
+  color: var(--gold-bright);
+}
+.companion-reso-tag.same {
+  border-color: rgba(99, 216, 203, 0.65);
+  background: rgba(14, 34, 31, 0.94);
+  color: var(--cup);
+}
+.companion-passive-box {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(214, 178, 103, 0.22);
+  background: rgba(9, 14, 13, 0.78);
+}
+.companion-passive-box b {
+  display: block;
+  font-size: 12px;
+  color: var(--gold-bright);
+  margin-bottom: 2px;
+}
+.companion-passive-box p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.42;
+  color: var(--ink-secondary);
+}
+.companion-reso-note {
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--ink-muted);
+}
+.companion-reso-note.same { color: #8fe8dc; }
+.companion-confirm-btn {
+  margin-top: auto;
+  width: 100%;
+  min-height: 40px;
+}
+
 /* ---------- 地图与幕间法则 / 词缀 / 节点星鉴 ---------- */
 .screen-map {
   height: 100vh;
@@ -6056,6 +6267,20 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .char-tile-thumb { width: 52px; height: 52px; }
   .char-row { gap: 10px; }
   .char-col { width: 280px; gap: 6px; }
+  .select-wrap.companion-stage-wrap { padding: 6px 16px 10px; gap: 6px; justify-content: space-between; }
+  .companion-header h2 { font-size: 21px; }
+  .companion-header p { font-size: 12px; }
+  .char-row.companion-hero-grid { gap: 14px; }
+  .companion-hero-col { width: 100%; }
+  .companion-hero-stage { padding-top: 2px; }
+  .companion-hero-pedestal { height: 34px; width: min(240px, 72%); bottom: 6px; }
+  .companion-breakout-art { height: clamp(376px, 53.5vh, 404px); margin-bottom: -24px; }
+  .companion-info-card { padding: 8px 11px; gap: 4px; }
+  .companion-name { font-size: 16px; }
+  .companion-passive-box { padding: 5px 8px; }
+  .companion-passive-box p { font-size: 11.5px; line-height: 1.32; }
+  .companion-reso-note { font-size: 11px; }
+  .companion-confirm-btn { min-height: 34px; padding: 6px 12px; font-size: 13.5px; }
   .char-panel { padding: 8px 10px; }
   .char-art-wrap { margin: 0 auto 4px; }
   .char-art-img { width: 96px; height: 128px; }

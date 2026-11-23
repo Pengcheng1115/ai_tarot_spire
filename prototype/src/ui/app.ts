@@ -3542,12 +3542,64 @@ function renderAltar(): Child {
 
 function renderCompanion(): Child {
   const m = S.m!;
-  return [topbar(), h('div', { class: 'select-wrap' },
-    h('h2', {}, `第 ${m.r.act + 1} 幕开场 · 选择伴星`),
-    h('p', { class: 'dim' }, `从剩余的答案之灵中随机展示 3 位，选 1 位立在主命身侧。进入下一幕时回复 ${m.r.ascension >= 9 ? 25 : 50}% 已损失生命。伴星只提供副命被动，不加入任何牌。`),
-    h('div', { class: 'char-row' }, S.companionOffer.map((id) => h('div', { class: 'char-col' }, charCard(id, 'companion'),
-      h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playPurify(); m.addCompanion(id); m.advanceAct(); go('map'); } }, `${db.charById.get(id)!.name} 结为伴星`)))),
-  )];
+  const main = db.charById.get(m.r.mainId)!;
+  const healPct = m.r.ascension >= 9 ? 25 : 50;
+  return [
+    topbar(),
+    h('div', { class: 'companion-screen-mist', 'aria-hidden': 'true' }),
+    h('div', { class: 'select-wrap companion-stage-wrap' },
+      h('div', { class: 'companion-header' },
+        h('h2', {}, `第 ${m.r.act + 1} 幕开场 · 选择伴星`),
+        h('p', { class: 'dim' }, `从剩余答案之灵中迎请 1 位伴星立于主命身侧（换幕回复 ${healPct}% 已损失生命；伴星只提供副命被动，不加入牌组）。`),
+      ),
+      h('div', { class: 'char-row companion-hero-grid' }, S.companionOffer.map((id) => {
+        const ch = db.charById.get(id)!;
+        const res = main.suit === ch.suit;
+        const romanGlyph = ch.arcana.split(/\s+/)[0] || '0';
+        const passiveTitle = ch.companion_passive.name ? `副命被动 · ${ch.companion_passive.name}` : '副命被动';
+        const passiveBody = res ? ch.resonance_upgrade.text : ch.companion_passive.text;
+        return h('article', { class: `char-col companion-hero-col suit-${ch.suit}` },
+          h('div', { class: 'companion-hero-stage' },
+            h('div', { class: 'companion-hero-watermark', 'aria-hidden': 'true' }, romanGlyph),
+            h('div', { class: 'companion-hero-glow', 'aria-hidden': 'true' }),
+            h('div', { class: 'companion-hero-pedestal', 'aria-hidden': 'true' }),
+            h('img', {
+              class: 'companion-breakout-art',
+              src: resolveCharCutoutArt(id),
+              alt: `${ch.name} · ${ch.arcana} 伴星立绘`,
+              width: 448,
+              height: 600,
+              decoding: 'sync',
+              fetchpriority: 'high',
+              draggable: 'false',
+            }),
+          ),
+          h('div', { class: 'companion-info-card' },
+            h('div', { class: 'companion-head-row' },
+              suitBadge(ch.suit, 'lg'),
+              h('div', { class: 'companion-head-titles' },
+                h('h3', { class: 'companion-name' }, ch.name),
+                h('div', { class: 'companion-arcana' }, `${ch.arcana} · ${SUIT_NAME[ch.suit]}（${SUIT_ELEMENT[ch.suit]}）`),
+              ),
+              h('span', { class: `companion-reso-tag ${res ? 'same' : 'diff'}` },
+                res ? '同色共鸣' : `${SUIT_NAME[ch.suit]}破印 -1`),
+            ),
+            h('div', { class: 'companion-passive-box' },
+              h('b', {}, passiveTitle),
+              h('p', {}, passiveBody),
+            ),
+            h('div', { class: `companion-reso-note ${res ? 'same' : 'diff'}` },
+              res ? `与主命 ${main.name} 同为${SUIT_NAME[ch.suit]}：副命被动已强化` : `异花色协律：${SUIT_NAME[ch.suit]}元素敌人的净化需求 -1`),
+            h('button', {
+              type: 'button',
+              class: 'btn primary lg companion-confirm-btn',
+              onclick: () => { sfx.playPurify(); m.addCompanion(id); m.advanceAct(); go('map'); },
+            }, `与 ${ch.name} 结为伴星`),
+          ),
+        );
+      })),
+    ),
+  ];
 }
 
 function endRun(kind: 'true' | 'normal' | 'dead') {
