@@ -1,0 +1,35 @@
+{
+  "combat_flow": {
+    "firstframe_ms": 245.5,
+    "firstframe_total_imgs": 22,
+    "firstframe_unloaded_count": 14,
+    "firstframe_unloaded_srcs": [
+      "./assets/arenas/act1_arena.webp",
+      "./assets/hud/hud_stardust.webp",
+      "./assets/chars/deepseek.png",
+      "./assets/hud/hud_fool_token.webp",
+      "./assets/hud/hud_shield.webp",
+      "./assets/hud/hud_hp_heart.webp",
+      "./assets/enemies/act1_norm_coin.webp",
+      "./assets/enemies/act1_norm_coin.webp",
+      "./assets/hud/hud_energy_core.webp",
+      "./assets/cards/basic_coin_guard.webp",
+      "./assets/cards/basic_wand_strike.webp",
+      "./assets/cards/basic_cup_guard.webp",
+      "./assets/cards/basic_sword_strike.webp",
+      "./assets/cards/basic_wand_strike.webp"
+    ],
+    "all_ready_ms": 7516.9
+  },
+  "companion_flow": {
+    "firstframe_ms": 386.3,
+    "firstframe_total_imgs": 6,
+    "firstframe_unloaded_count": 3,
+    "firstframe_unloaded_srcs": [
+      "./assets/chars/grok.png",
+      "./assets/chars/qwen.png",
+      "./assets/chars/glm.png"
+    ],
+    "all_ready_ms": 3753.4
+  }
+}

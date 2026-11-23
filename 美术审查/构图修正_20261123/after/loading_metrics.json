@@ -1,0 +1,20 @@
+{
+  "combat_flow": {
+    "firstframe_ms": 245.5,
+    "firstframe_total_imgs": 22,
+    "firstframe_unloaded_count": 3,
+    "firstframe_unloaded_srcs": [
+      "./assets/enemies/act1_norm_coin.webp",
+      "./assets/enemies/act1_norm_coin.webp",
+      "./assets/cards/basic_coin_guard.webp"
+    ],
+    "all_ready_ms": 1388.3
+  },
+  "companion_flow": {
+    "firstframe_ms": 560.4,
+    "firstframe_total_imgs": 6,
+    "firstframe_unloaded_count": 0,
+    "firstframe_unloaded_srcs": [],
+    "all_ready_ms": 1380.2
+  }
+}

@@ -358,7 +358,28 @@
           "brokenImgs": [],
           "clippedTexts": [],
           "outOfBounds": [],
-          "overlaps": [],
+          "overlaps": [
+            {
+              "pair": "enemies_vs_hand",
+              "area": 8511,
+              "a": {
+                "left": 575,
+                "top": 356,
+                "right": 1874,
+                "bottom": 866,
+                "w": 1299,
+                "h": 510
+              },
+              "b": {
+                "left": 606,
+                "top": 811,
+                "right": 762,
+                "bottom": 1034,
+                "w": 156,
+                "h": 223
+              }
+            }
+          ],
           "unclickableButtons": [],
           "debug_strings": [],
           "english_tokens": [],
@@ -533,7 +554,7 @@
           "overlaps": [
             {
               "pair": "inspect_kw_vs_hud",
-              "area": 3384,
+              "area": 9129,
               "a": {
                 "left": 188,
                 "top": 442,
@@ -543,12 +564,12 @@
                 "h": 129
               },
               "b": {
-                "left": 382,
-                "top": 482,
-                "right": 596,
-                "bottom": 784,
+                "left": 349,
+                "top": 386,
+                "right": 563,
+                "bottom": 864,
                 "w": 214,
-                "h": 302
+                "h": 478
               }
             }
           ],
@@ -916,7 +937,28 @@
           "brokenImgs": [],
           "clippedTexts": [],
           "outOfBounds": [],
-          "overlaps": [],
+          "overlaps": [
+            {
+              "pair": "enemies_vs_hand",
+              "area": 5531,
+              "a": {
+                "left": 441,
+                "top": 184,
+                "right": 1264,
+                "bottom": 558,
+                "w": 823,
+                "h": 374
+              },
+              "b": {
+                "left": 342,
+                "top": 461,
+                "right": 498,
+                "bottom": 684,
+                "w": 156,
+                "h": 223
+              }
+            }
+          ],
           "unclickableButtons": [],
           "debug_strings": [],
           "english_tokens": [],
@@ -1088,7 +1130,28 @@
           "brokenImgs": [],
           "clippedTexts": [],
           "outOfBounds": [],
-          "overlaps": [],
+          "overlaps": [
+            {
+              "pair": "inspect_kw_vs_hud",
+              "area": 10938,
+              "a": {
+                "left": 112,
+                "top": 448,
+                "right": 344,
+                "bottom": 577,
+                "w": 232,
+                "h": 129
+              },
+              "b": {
+                "left": 243,
+                "top": 223,
+                "right": 435,
+                "bottom": 556,
+                "w": 192,
+                "h": 333
+              }
+            }
+          ],
           "unclickableButtons": [],
           "debug_strings": [],
           "english_tokens": [],

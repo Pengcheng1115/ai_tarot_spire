@@ -1,0 +1,250 @@
+{
+  "generated_at": "2026-11-23T02:01:56.683215+00:00",
+  "budget_cap_usd": 1.5,
+  "spent_usd": 0.988141,
+  "total_gen_cost_usd": 0.956137,
+  "total_qa_cost_usd": 0.032004,
+  "total_gen_calls": 9,
+  "total_qa_calls": 9,
+  "total_429_events": 0,
+  "stopped_reason": "",
+  "items": [
+    {
+      "id": "node_campfire",
+      "title": "IX 隐士 · 篝火营地",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_campfire.png",
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.104892,
+      "qa_cost_usd": 0.003291,
+      "total_cost_usd": 0.108183,
+      "elapsed_s": 68.98,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 6293407,
+          "gen_cost_usd": 0.104892,
+          "qa_usage": {
+            "prompt_tokens": 1536,
+            "candidates_tokens": 169,
+            "thoughts_tokens": 672,
+            "cost_usd": 0.003291
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "has_warm_fire_vs_cold_contrast": true,
+            "passed": true,
+            "reason": "The image perfectly captures the requested gothic woodcut aesthetic, featuring a clear central focal point with the bonfire and hanging lantern. The contrast between the warm amber light and the cool teal ruins is striking. The lower floor is flat and unobstructed, ideal for a UI panel, and no text or anatomical anomalies are present."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node_sun",
+      "title": "XIX 太阳 · 黄金宝库",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_sun.png",
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.105438,
+      "qa_cost_usd": 0.007205,
+      "total_cost_usd": 0.112643,
+      "elapsed_s": 54.22,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 6527599,
+          "gen_cost_usd": 0.105438,
+          "qa_usage": {
+            "prompt_tokens": 1485,
+            "candidates_tokens": 140,
+            "thoughts_tokens": 2014,
+            "cost_usd": 0.007205
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": true,
+            "reason": "The scene features a clear focal subject (the treasure chest and solar window) in a distinct gothic woodcut style. There is no text, signatures, or characters present, and the lower floor area provides a sufficiently clean, dark surface for UI elements."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node_temperance",
+      "title": "XIV 节制 · 双杯炼金廊",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_temperance.png",
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.10644,
+      "qa_cost_usd": 0.003343,
+      "total_cost_usd": 0.109783,
+      "elapsed_s": 47.48,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 5952501,
+          "gen_cost_usd": 0.10644,
+          "qa_usage": {
+            "prompt_tokens": 1490,
+            "candidates_tokens": 161,
+            "thoughts_tokens": 705,
+            "cost_usd": 0.003343
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": true,
+            "reason": "The image successfully depicts a gothic woodcut alchemy cloister with the specified luminous cyan-emerald water arc between two chalices. No text, letters, or human figures are present. The lower-center region consists of dark reflective water, providing a clean area for a UI panel, and the overall style maintains high-contrast ink hatching and dark gothic tones."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node_judgment",
+      "title": "XX 审判 · 钟楼锻造圣殿",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_judgment.png",
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.313367,
+      "qa_cost_usd": 0.009909,
+      "total_cost_usd": 0.323276,
+      "elapsed_s": 37.38,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 6404631,
+          "gen_cost_usd": 0.103586,
+          "qa_usage": {
+            "prompt_tokens": 1491,
+            "candidates_tokens": 136,
+            "thoughts_tokens": 636,
+            "cost_usd": 0.003061
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": true,
+            "reason": "The scene perfectly captures the dark gothic woodcut style with ceremonial trumpets and a star anvil centerpiece. There are no people, text, or anatomical anomalies. The lower-center floor is clean and dark, suitable for UI placement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node_hanged",
+      "title": "XII 倒吊人 · 倒悬秘祭廊",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_hanged.png",
+      "attempts": 1,
+      "retries_429": 0,
+      "rejected_attempts": 0,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.106449,
+      "qa_cost_usd": 0.00223,
+      "total_cost_usd": 0.108679,
+      "elapsed_s": 41.86,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 5851612,
+          "gen_cost_usd": 0.106449,
+          "qa_usage": {
+            "prompt_tokens": 1507,
+            "candidates_tokens": 139,
+            "thoughts_tokens": 353,
+            "cost_usd": 0.00223
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": true,
+            "reason": "The image successfully depicts the dark gothic woodcut style requested, featuring the monumental T-beam as a clear focal point. No text, humans, or limbs are present, and the lower-center area is sufficiently flat and dark for UI overlay."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node_altar",
+      "title": "V 教皇 · 星象大殿星坛",
+      "status": "generated",
+      "raw_path": "C:\\Users\\82362\\.gemini\\antigravity\\scratch\\ai_tarot_spire\\美术母版\\节点场景_v11\\raw\\node_altar.png",
+      "attempts": 2,
+      "retries_429": 0,
+      "rejected_attempts": 1,
+      "non429_errors": 0,
+      "gen_cost_usd": 0.219551,
+      "qa_cost_usd": 0.006026,
+      "total_cost_usd": 0.225577,
+      "elapsed_s": 147.59,
+      "attempt_logs": [
+        {
+          "attempt": 1,
+          "bytes": 6673513,
+          "gen_cost_usd": 0.111445,
+          "qa_usage": {
+            "prompt_tokens": 1493,
+            "candidates_tokens": 117,
+            "thoughts_tokens": 651,
+            "cost_usd": 0.003051
+          },
+          "qa": {
+            "has_text_or_letters": true,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": false,
+            "reason": "A distinct letter 'W' is visible at the top of the outer brass armillary ring, violating the strict no-text policy."
+          }
+        },
+        {
+          "attempt": 2,
+          "bytes": 6658955,
+          "gen_cost_usd": 0.108106,
+          "qa_usage": {
+            "prompt_tokens": 1493,
+            "candidates_tokens": 154,
+            "thoughts_tokens": 589,
+            "cost_usd": 0.002975
+          },
+          "qa": {
+            "has_text_or_letters": false,
+            "has_people_or_extra_limbs": false,
+            "has_clear_subject_and_mood": true,
+            "center_lower_panel_space_clean": true,
+            "style_matches_gothic_woodcut": true,
+            "passed": true,
+            "reason": "The scene perfectly captures the dark gothic woodcut aesthetic with clean ink outlines and hatching. The focal point is a central altar with brass armillary rings and a crossed-keys emblem. There are no people, text, or signatures present, and the lower-center stone pavement provides a broad, quiet space for UI elements."
+          }
+        }
+      ]
+    }
+  ]
+}

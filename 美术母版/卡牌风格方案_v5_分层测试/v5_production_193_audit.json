@@ -50,14 +50,14 @@
   "pass_b_battle_hand": [
     {
       "idx": 0,
-      "name": "宝剑斩击",
+      "name": "权杖击",
       "offsetW": 150,
       "offsetH": 214,
       "artFrameH": 98,
       "descFontPx": 10,
       "nameOverflow": false,
       "descOverflow": false,
-      "src": "./assets/cards/basic_sword_strike.webp",
+      "src": "./assets/cards/basic_wand_strike.webp",
       "isArcanaPending": false,
       "naturalSize": [
         480,
@@ -69,14 +69,14 @@
     },
     {
       "idx": 1,
-      "name": "圣杯守护",
+      "name": "星币守护",
       "offsetW": 150,
       "offsetH": 214,
       "artFrameH": 98,
       "descFontPx": 10,
       "nameOverflow": false,
       "descOverflow": false,
-      "src": "./assets/cards/basic_cup_guard.webp",
+      "src": "./assets/cards/basic_coin_guard.webp",
       "isArcanaPending": false,
       "naturalSize": [
         480,
@@ -126,14 +126,14 @@
     },
     {
       "idx": 4,
-      "name": "恶魔斩斧",
+      "name": "魔杖弹幕",
       "offsetW": 150,
       "offsetH": 214,
       "artFrameH": 98,
       "descFontPx": 10,
       "nameOverflow": false,
       "descOverflow": false,
-      "src": "./assets/cards/grok_c01.webp",
+      "src": "./assets/cards/chatgpt_c02.webp",
       "isArcanaPending": false,
       "naturalSize": [
         480,

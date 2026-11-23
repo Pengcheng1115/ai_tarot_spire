@@ -63,14 +63,14 @@ def wait_images_ready(page: Page, timeout: int = 20000) -> None:
                 const st = getComputedStyle(im);
                 return st.display !== 'none' && st.visibility !== 'hidden';
             });
-            return imgs.every(im => im.complete && im.naturalWidth > 0);
+            return imgs.every(im => im.complete && im.naturalWidth > 0) && document.querySelectorAll('img.img-fade-pending').length === 0;
         }""",
         timeout=timeout,
     )
     page.evaluate(
         "() => Promise.all([...document.querySelectorAll('img')].map(im => im.decode ? im.decode().catch(() => {}) : Promise.resolve()))"
     )
-    page.wait_for_timeout(240)
+    page.wait_for_timeout(320)
 
 
 METRICS_JS = """() => {

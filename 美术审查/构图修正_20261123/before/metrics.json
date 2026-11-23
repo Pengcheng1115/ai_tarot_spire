@@ -1,0 +1,1237 @@
+{
+  "phase": "before",
+  "viewports": {
+    "1920x1080": {
+      "console_errors": [],
+      "page_errors": [],
+      "http_errors": [],
+      "screens": {
+        "combat_1enemy": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 371,
+            "top": 461,
+            "right": 607,
+            "bottom": 697,
+            "w": 236,
+            "h": 236,
+            "hPct": 21.9
+          },
+          "enemyRects": [
+            {
+              "left": 1305,
+              "top": 513,
+              "right": 1502,
+              "bottom": 711,
+              "w": 197,
+              "h": 198,
+              "hPct": 18.4
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_2enemy": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 372,
+            "top": 480,
+            "right": 606,
+            "bottom": 720,
+            "w": 234,
+            "h": 240,
+            "hPct": 22.2
+          },
+          "enemyRects": [
+            {
+              "left": 1130,
+              "top": 508,
+              "right": 1329,
+              "bottom": 709,
+              "w": 199,
+              "h": 201,
+              "hPct": 18.7
+            },
+            {
+              "left": 1366,
+              "top": 515,
+              "right": 1563,
+              "bottom": 712,
+              "w": 196,
+              "h": 197,
+              "hPct": 18.2
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_3enemy": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 372,
+            "top": 480,
+            "right": 606,
+            "bottom": 720,
+            "w": 234,
+            "h": 240,
+            "hPct": 22.2
+          },
+          "enemyRects": [
+            {
+              "left": 1127,
+              "top": 508,
+              "right": 1326,
+              "bottom": 709,
+              "w": 199,
+              "h": 201,
+              "hPct": 18.7
+            },
+            {
+              "left": 1364,
+              "top": 515,
+              "right": 1560,
+              "bottom": 712,
+              "w": 196,
+              "h": 197,
+              "hPct": 18.2
+            },
+            {
+              "left": 1597,
+              "top": 514,
+              "right": 1794,
+              "bottom": 711,
+              "w": 197,
+              "h": 198,
+              "hPct": 18.3
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_elite": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 372,
+            "top": 455,
+            "right": 606,
+            "bottom": 695,
+            "w": 234,
+            "h": 240,
+            "hPct": 22.2
+          },
+          "enemyRects": [
+            {
+              "left": 1244,
+              "top": 416,
+              "right": 1511,
+              "bottom": 688,
+              "w": 267,
+              "h": 272,
+              "hPct": 25.2
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_boss": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 372,
+            "top": 455,
+            "right": 606,
+            "bottom": 695,
+            "w": 234,
+            "h": 240,
+            "hPct": 22.2
+          },
+          "enemyRects": [
+            {
+              "left": 1209,
+              "top": 386,
+              "right": 1508,
+              "bottom": 687,
+              "w": 299,
+              "h": 302,
+              "hPct": 28
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "companion": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [
+            {
+              "left": 574,
+              "top": 166,
+              "right": 694,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 14.8
+            },
+            {
+              "left": 900,
+              "top": 166,
+              "right": 1020,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 14.8
+            },
+            {
+              "left": 1226,
+              "top": 166,
+              "right": 1346,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 14.8
+            }
+          ],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "campfire": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "sun": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "temperance": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "judgment": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "hanged": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "altar": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "reward": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [
+            {
+              "left": 690,
+              "top": 352,
+              "right": 849,
+              "bottom": 578,
+              "w": 159,
+              "h": 227,
+              "hPct": 21
+            },
+            {
+              "left": 880,
+              "top": 352,
+              "right": 1039,
+              "bottom": 578,
+              "w": 159,
+              "h": 227,
+              "hPct": 21
+            },
+            {
+              "left": 1070,
+              "top": 366,
+              "right": 1229,
+              "bottom": 593,
+              "w": 159,
+              "h": 227,
+              "hPct": 21
+            },
+            {
+              "left": 502,
+              "top": 674,
+              "right": 661,
+              "bottom": 901,
+              "w": 159,
+              "h": 227,
+              "hPct": 21
+            }
+          ],
+          "mapNodeCount": 0
+        },
+        "map": {
+          "vw": 1920,
+          "vh": 1080,
+          "docScrollW": 1920,
+          "docScrollH": 1080,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 76
+        }
+      }
+    },
+    "1600x900": {
+      "console_errors": [],
+      "page_errors": [],
+      "http_errors": [],
+      "screens": {
+        "combat_1enemy": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 300,
+            "top": 303,
+            "right": 512,
+            "bottom": 521,
+            "w": 212,
+            "h": 218,
+            "hPct": 24.2
+          },
+          "enemyRects": [
+            {
+              "left": 1013,
+              "top": 334,
+              "right": 1212,
+              "bottom": 535,
+              "w": 199,
+              "h": 201,
+              "hPct": 22.3
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_2enemy": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 300,
+            "top": 328,
+            "right": 512,
+            "bottom": 546,
+            "w": 212,
+            "h": 218,
+            "hPct": 24.2
+          },
+          "enemyRects": [
+            {
+              "left": 934,
+              "top": 334,
+              "right": 1132,
+              "bottom": 535,
+              "w": 199,
+              "h": 201,
+              "hPct": 22.3
+            },
+            {
+              "left": 1157,
+              "top": 339,
+              "right": 1354,
+              "bottom": 537,
+              "w": 197,
+              "h": 198,
+              "hPct": 22
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_3enemy": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 300,
+            "top": 328,
+            "right": 512,
+            "bottom": 546,
+            "w": 212,
+            "h": 218,
+            "hPct": 24.2
+          },
+          "enemyRects": [
+            {
+              "left": 897,
+              "top": 334,
+              "right": 1096,
+              "bottom": 535,
+              "w": 199,
+              "h": 201,
+              "hPct": 22.3
+            },
+            {
+              "left": 1121,
+              "top": 339,
+              "right": 1318,
+              "bottom": 537,
+              "w": 197,
+              "h": 198,
+              "hPct": 22
+            },
+            {
+              "left": 1344,
+              "top": 341,
+              "right": 1540,
+              "bottom": 538,
+              "w": 196,
+              "h": 197,
+              "hPct": 21.8
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_elite": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 300,
+            "top": 303,
+            "right": 512,
+            "bottom": 521,
+            "w": 212,
+            "h": 218,
+            "hPct": 24.2
+          },
+          "enemyRects": [
+            {
+              "left": 975,
+              "top": 274,
+              "right": 1211,
+              "bottom": 514,
+              "w": 236,
+              "h": 240,
+              "hPct": 26.7
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_boss": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 300,
+            "top": 303,
+            "right": 512,
+            "bottom": 521,
+            "w": 212,
+            "h": 218,
+            "hPct": 24.2
+          },
+          "enemyRects": [
+            {
+              "left": 954,
+              "top": 248,
+              "right": 1218,
+              "bottom": 514,
+              "w": 263,
+              "h": 265,
+              "hPct": 29.5
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "companion": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [
+            {
+              "left": 414,
+              "top": 166,
+              "right": 534,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 17.8
+            },
+            {
+              "left": 740,
+              "top": 166,
+              "right": 860,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 17.8
+            },
+            {
+              "left": 1066,
+              "top": 166,
+              "right": 1186,
+              "bottom": 326,
+              "w": 120,
+              "h": 160,
+              "hPct": 17.8
+            }
+          ],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "campfire": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "sun": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "temperance": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "judgment": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "hanged": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "altar": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "reward": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [
+            {
+              "left": 530,
+              "top": 274,
+              "right": 689,
+              "bottom": 500,
+              "w": 159,
+              "h": 227,
+              "hPct": 25.2
+            },
+            {
+              "left": 720,
+              "top": 274,
+              "right": 879,
+              "bottom": 500,
+              "w": 159,
+              "h": 227,
+              "hPct": 25.2
+            },
+            {
+              "left": 910,
+              "top": 288,
+              "right": 1069,
+              "bottom": 515,
+              "w": 159,
+              "h": 227,
+              "hPct": 25.2
+            },
+            {
+              "left": 342,
+              "top": 596,
+              "right": 501,
+              "bottom": 823,
+              "w": 159,
+              "h": 227,
+              "hPct": 25.2
+            }
+          ],
+          "mapNodeCount": 0
+        },
+        "map": {
+          "vw": 1600,
+          "vh": 900,
+          "docScrollW": 1600,
+          "docScrollH": 900,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 76
+        }
+      }
+    },
+    "1280x720": {
+      "console_errors": [],
+      "page_errors": [],
+      "http_errors": [],
+      "screens": {
+        "combat_1enemy": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 261,
+            "top": 170,
+            "right": 437,
+            "bottom": 351,
+            "w": 177,
+            "h": 181,
+            "hPct": 25.2
+          },
+          "enemyRects": [
+            {
+              "left": 835,
+              "top": 199,
+              "right": 995,
+              "bottom": 361,
+              "w": 160,
+              "h": 162,
+              "hPct": 22.5
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_2enemy": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 261,
+            "top": 194,
+            "right": 437,
+            "bottom": 375,
+            "w": 177,
+            "h": 181,
+            "hPct": 25.1
+          },
+          "enemyRects": [
+            {
+              "left": 785,
+              "top": 200,
+              "right": 945,
+              "bottom": 361,
+              "w": 160,
+              "h": 162,
+              "hPct": 22.4
+            },
+            {
+              "left": 970,
+              "top": 202,
+              "right": 1129,
+              "bottom": 362,
+              "w": 159,
+              "h": 160,
+              "hPct": 22.3
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_3enemy": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 261,
+            "top": 194,
+            "right": 437,
+            "bottom": 375,
+            "w": 177,
+            "h": 181,
+            "hPct": 25.2
+          },
+          "enemyRects": [
+            {
+              "left": 719,
+              "top": 199,
+              "right": 879,
+              "bottom": 361,
+              "w": 160,
+              "h": 162,
+              "hPct": 22.5
+            },
+            {
+              "left": 904,
+              "top": 203,
+              "right": 1063,
+              "bottom": 363,
+              "w": 159,
+              "h": 160,
+              "hPct": 22.2
+            },
+            {
+              "left": 1089,
+              "top": 206,
+              "right": 1247,
+              "bottom": 364,
+              "w": 158,
+              "h": 158,
+              "hPct": 22
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_elite": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 261,
+            "top": 169,
+            "right": 437,
+            "bottom": 351,
+            "w": 177,
+            "h": 181,
+            "hPct": 25.2
+          },
+          "enemyRects": [
+            {
+              "left": 790,
+              "top": 156,
+              "right": 971,
+              "bottom": 340,
+              "w": 181,
+              "h": 184,
+              "hPct": 25.5
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "combat_boss": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": {
+            "left": 261,
+            "top": 170,
+            "right": 437,
+            "bottom": 351,
+            "w": 177,
+            "h": 181,
+            "hPct": 25.2
+          },
+          "enemyRects": [
+            {
+              "left": 786,
+              "top": 119,
+              "right": 1005,
+              "bottom": 340,
+              "w": 219,
+              "h": 221,
+              "hPct": 30.6
+            }
+          ],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "companion": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [
+            {
+              "left": 302,
+              "top": 150,
+              "right": 398,
+              "bottom": 278,
+              "w": 96,
+              "h": 128,
+              "hPct": 17.8
+            },
+            {
+              "left": 592,
+              "top": 150,
+              "right": 688,
+              "bottom": 278,
+              "w": 96,
+              "h": 128,
+              "hPct": 17.8
+            },
+            {
+              "left": 882,
+              "top": 150,
+              "right": 978,
+              "bottom": 278,
+              "w": 96,
+              "h": 128,
+              "hPct": 17.8
+            }
+          ],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "campfire": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "sun": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "temperance": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "judgment": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "hanged": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "altar": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 0
+        },
+        "reward": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [
+            {
+              "left": 440,
+              "top": 226,
+              "right": 564,
+              "bottom": 402,
+              "w": 124,
+              "h": 176,
+              "hPct": 24.4
+            },
+            {
+              "left": 578,
+              "top": 226,
+              "right": 702,
+              "bottom": 402,
+              "w": 124,
+              "h": 176,
+              "hPct": 24.4
+            },
+            {
+              "left": 716,
+              "top": 241,
+              "right": 840,
+              "bottom": 417,
+              "w": 124,
+              "h": 176,
+              "hPct": 24.4
+            },
+            {
+              "left": 194,
+              "top": 476,
+              "right": 318,
+              "bottom": 652,
+              "w": 124,
+              "h": 176,
+              "hPct": 24.4
+            }
+          ],
+          "mapNodeCount": 0
+        },
+        "map": {
+          "vw": 1280,
+          "vh": 720,
+          "docScrollW": 1280,
+          "docScrollH": 720,
+          "horizOverflow": false,
+          "vertOverflow": false,
+          "brokenImgs": [],
+          "overlaps": [],
+          "foolRect": null,
+          "enemyRects": [],
+          "companionArtRects": [],
+          "rewardCardRects": [],
+          "mapNodeCount": 76
+        }
+      }
+    }
+  },
+  "loading": {
+    "combat_flow": {
+      "firstframe_ms": 245.5,
+      "firstframe_total_imgs": 22,
+      "firstframe_unloaded_count": 14,
+      "firstframe_unloaded_srcs": [
+        "./assets/arenas/act1_arena.webp",
+        "./assets/hud/hud_stardust.webp",
+        "./assets/chars/deepseek.png",
+        "./assets/hud/hud_fool_token.webp",
+        "./assets/hud/hud_shield.webp",
+        "./assets/hud/hud_hp_heart.webp",
+        "./assets/enemies/act1_norm_coin.webp",
+        "./assets/enemies/act1_norm_coin.webp",
+        "./assets/hud/hud_energy_core.webp",
+        "./assets/cards/basic_coin_guard.webp",
+        "./assets/cards/basic_wand_strike.webp",
+        "./assets/cards/basic_cup_guard.webp",
+        "./assets/cards/basic_sword_strike.webp",
+        "./assets/cards/basic_wand_strike.webp"
+      ],
+      "all_ready_ms": 7516.9
+    },
+    "companion_flow": {
+      "firstframe_ms": 386.3,
+      "firstframe_total_imgs": 6,
+      "firstframe_unloaded_count": 3,
+      "firstframe_unloaded_srcs": [
+        "./assets/chars/grok.png",
+        "./assets/chars/qwen.png",
+        "./assets/chars/glm.png"
+      ],
+      "all_ready_ms": 3753.4
+    }
+  }
+}
