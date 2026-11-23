@@ -1441,11 +1441,11 @@ function renderMap(): Child {
   const maxCol = Math.max(6, ...regularNodes.map((n) => n.col));
   const maxFloor = Math.max(13, ...regularNodes.map((n) => n.floor));
   const vw = typeof window !== 'undefined' ? window.innerWidth : 1920;
-  const COLW = vw >= 1700 ? 166 : vw >= 1480 ? 152 : 132;
-  const PADX = vw >= 1700 ? 96 : vw >= 1480 ? 88 : 72;
-  const ROWH = 122, PADY = 148;
-  const BOSS_Y = 98;
-  const TOP_FLOOR_Y = 242;
+  const COLW = vw >= 1700 ? 184 : vw >= 1480 ? 162 : 136;
+  const PADX = vw >= 1700 ? 104 : vw >= 1480 ? 92 : 76;
+  const ROWH = 148, PADY = 168;
+  const BOSS_Y = 114;
+  const TOP_FLOOR_Y = 282;
   const W = PADX * 2 + COLW * maxCol;
   const H = TOP_FLOOR_Y + ROWH * (maxFloor - 1) + PADY;
   const pos = (n: MapNode) => {
@@ -1630,7 +1630,7 @@ function renderMap(): Child {
     const p = n.type === 'boss' ? bossPos() : pos(n);
     const info = nodeDisplayInfo(n);
     const isBoss = n.type === 'boss';
-    const iconPx = isBoss ? 66 : 48;
+    const iconPx = isBoss ? 88 : 64;
     const isCur = n.id === m.r.currentNodeId;
     const isAvail = avail.has(n.id);
     const affix = getNodeAffix(n.affixId);
@@ -1711,7 +1711,7 @@ function renderMap(): Child {
     h('div', { class: 'map-bg-vignette' }),
   );
   const scroller = h('div', { class: 'map-scroll' },
-    h('div', { class: 'map-canvas', style: { width: `${W}px`, height: `${H}px` } }, mapBg, svgEl, layer));
+    h('div', { class: 'map-canvas', style: { width: `${W}px`, height: `${H}px` } }, svgEl, layer));
 
   const scrollToCurrentPos = (smooth = true) => {
     const cur = m.node(m.r.currentNodeId);
@@ -1763,6 +1763,7 @@ function renderMap(): Child {
     h('button', { type: 'button', class: 'btn ghost sm', onclick: () => { sfx.playClick(); if (confirm('放弃本局并返回标题？')) { localStorage.removeItem(LS_SAVE); S.m = null; go('title'); } } }, '放弃本局'),
   );
   const mapViewport = h('div', { class: 'map-viewport-pane' },
+    mapBg,
     h('div', { class: 'map-top-fade', 'aria-hidden': 'true' }),
     scroller,
   );

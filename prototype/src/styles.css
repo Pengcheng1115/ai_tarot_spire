@@ -2631,24 +2631,20 @@ button.oct-wrap {
   pointer-events: none;
   background: linear-gradient(180deg, rgba(7, 10, 10, 0.88) 0%, rgba(7, 10, 10, 0.34) 54%, transparent 100%);
 }
-.map-scroll { width: 100%; height: 100%; overflow: auto; display: block; padding: 18px 14px 12px; background: #070a0a; }
+.map-scroll { position: relative; z-index: 1; width: 100%; height: 100%; overflow: auto; display: block; padding: 18px 14px 12px; background: transparent; }
 .map-canvas {
   position: relative;
   flex: none;
   margin: 0 auto;
   border-radius: 14px;
-  border: 1.5px solid rgba(214, 178, 103, 0.38);
-  box-shadow: inset 0 0 0 1px rgba(214, 178, 103, 0.14), inset 0 0 42px rgba(0, 0, 0, 0.55), 0 10px 30px rgba(0, 0, 0, 0.6);
+  border: 1.5px solid rgba(214, 178, 103, 0.42);
+  box-shadow: inset 0 0 0 1px rgba(214, 178, 103, 0.16), inset 0 0 38px rgba(0, 0, 0, 0.36), 0 10px 30px rgba(0, 0, 0, 0.55);
   overflow: hidden;
-  background: #101918;
+  background: rgba(10, 17, 16, 0.24);
 }
 .map-bg-layer {
-  position: sticky;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: calc(100vh - 78px);
-  margin-bottom: calc(-100vh + 78px);
+  position: absolute;
+  inset: 0;
   z-index: 0;
   pointer-events: none;
   overflow: hidden;
@@ -2658,58 +2654,59 @@ button.oct-wrap {
   height: 100%;
   object-fit: cover;
   object-position: center center;
-  opacity: 0.96;
+  opacity: 0.98;
+  filter: brightness(1.42) contrast(1.12) saturate(1.18);
   display: block;
 }
 .map-wrap.act-theme-1 .map-bg-vignette {
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(20, 38, 35, 0.04) 0%, rgba(6, 10, 10, 0.36) 100%),
-    linear-gradient(180deg, rgba(7, 11, 11, 0.28) 0%, rgba(7, 11, 11, 0.0) 16%, rgba(7, 11, 11, 0.0) 84%, rgba(7, 11, 11, 0.34) 100%);
+    radial-gradient(ellipse at 50% 50%, rgba(28, 52, 48, 0.02) 0%, rgba(6, 10, 10, 0.26) 100%),
+    linear-gradient(180deg, rgba(7, 11, 11, 0.20) 0%, rgba(7, 11, 11, 0.0) 16%, rgba(7, 11, 11, 0.0) 84%, rgba(7, 11, 11, 0.24) 100%);
 }
 .map-wrap.act-theme-2 .map-bg-vignette {
   background:
-    radial-gradient(ellipse at 50% 48%, rgba(44, 28, 72, 0.16) 0%, rgba(8, 7, 14, 0.44) 100%),
-    linear-gradient(180deg, rgba(10, 7, 18, 0.32) 0%, rgba(10, 9, 14, 0.02) 16%, rgba(10, 9, 14, 0.02) 84%, rgba(8, 7, 14, 0.38) 100%);
+    radial-gradient(ellipse at 50% 48%, rgba(56, 36, 92, 0.14) 0%, rgba(8, 7, 14, 0.34) 100%),
+    linear-gradient(180deg, rgba(10, 7, 18, 0.24) 0%, rgba(10, 9, 14, 0.02) 16%, rgba(10, 9, 14, 0.02) 84%, rgba(8, 7, 14, 0.30) 100%);
 }
 .map-wrap.act-theme-3 .map-bg-vignette {
   background:
-    radial-gradient(ellipse at 50% 48%, rgba(64, 22, 24, 0.18) 0%, rgba(10, 6, 8, 0.46) 100%),
-    linear-gradient(180deg, rgba(16, 7, 9, 0.34) 0%, rgba(10, 8, 9, 0.02) 16%, rgba(10, 8, 9, 0.02) 84%, rgba(10, 6, 8, 0.40) 100%);
+    radial-gradient(ellipse at 50% 48%, rgba(78, 28, 30, 0.16) 0%, rgba(10, 6, 8, 0.36) 100%),
+    linear-gradient(180deg, rgba(16, 7, 9, 0.26) 0%, rgba(10, 8, 9, 0.02) 16%, rgba(10, 8, 9, 0.02) 84%, rgba(10, 6, 8, 0.32) 100%);
 }
 .map-bg-vignette {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse at 50% 50%, rgba(12, 20, 19, 0.04) 0%, rgba(6, 10, 10, 0.38) 100%),
-    linear-gradient(180deg, rgba(7, 10, 10, 0.28) 0%, rgba(7, 10, 10, 0.0) 16%, rgba(7, 10, 10, 0.0) 84%, rgba(7, 10, 10, 0.34) 100%);
+    radial-gradient(ellipse at 50% 50%, rgba(16, 26, 24, 0.02) 0%, rgba(6, 10, 10, 0.28) 100%),
+    linear-gradient(180deg, rgba(7, 10, 10, 0.20) 0%, rgba(7, 10, 10, 0.0) 16%, rgba(7, 10, 10, 0.0) 84%, rgba(7, 10, 10, 0.24) 100%);
 }
 .map-svg { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
-.map-floor-guide { stroke: rgba(224, 190, 118, 0.18); stroke-width: 1; stroke-dasharray: 3 8; }
-.map-floor-num { fill: rgba(230, 198, 128, 0.68); font-size: 11px; font-family: var(--font-roman); font-weight: 700; }
+.map-floor-guide { stroke: rgba(232, 198, 126, 0.24); stroke-width: 1; stroke-dasharray: 3 8; }
+.map-floor-num { fill: rgba(246, 220, 158, 0.88); font-size: 13px; font-family: var(--font-roman); font-weight: 700; }
 .map-line {
-  stroke: rgba(232, 202, 134, 0.72);
-  stroke-width: 2.4;
+  stroke: rgba(238, 206, 136, 0.72);
+  stroke-width: 2.6;
   stroke-dasharray: 6 5;
-  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.92));
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.96));
   transition: stroke 160ms ease, stroke-width 160ms ease, opacity 160ms ease;
 }
 .map-line.avail-path {
-  stroke: #ffe59e;
-  stroke-width: 3.3;
-  stroke-dasharray: 8 5;
-  filter: drop-shadow(0 0 7px rgba(245, 214, 138, 0.72)) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.95));
+  stroke: #76f7e8;
+  stroke-width: 4.4;
+  stroke-dasharray: 9 5;
+  filter: drop-shadow(0 0 9px rgba(110, 242, 226, 0.88)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.98));
 }
 .map-line.preview-path {
   stroke: #6ef2e2;
-  stroke-width: 3.6;
+  stroke-width: 4.4;
   stroke-dasharray: 6 4;
-  filter: drop-shadow(0 0 9px rgba(99, 216, 203, 0.85)) drop-shadow(0 1px 2px rgba(0, 0, 0, 0.95));
+  filter: drop-shadow(0 0 10px rgba(99, 216, 203, 0.92)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.98));
 }
 .map-line.walked {
-  stroke: var(--gold-bright);
+  stroke: #fff3c4;
   stroke-dasharray: none;
-  stroke-width: 3.2;
-  filter: drop-shadow(0 0 5px rgba(242, 213, 144, 0.45));
+  stroke-width: 4.4;
+  filter: drop-shadow(0 0 8px rgba(255, 228, 136, 0.88)) drop-shadow(0 1px 3px rgba(0, 0, 0, 0.98));
 }
 @media (prefers-reduced-motion: no-preference) {
   .map-line.avail-path { animation: mapPathFlow 1.6s linear infinite; }
@@ -2722,8 +2719,8 @@ button.oct-wrap {
 .map-nodes { position: absolute; inset: 0; z-index: 2; }
 .map-node {
   position: absolute;
-  width: 48px;
-  height: 48px;
+  width: 62px;
+  height: 62px;
   transform: translate(-50%, -50%);
   display: flex;
   align-items: center;
@@ -2731,13 +2728,13 @@ button.oct-wrap {
   cursor: default;
 }
 .map-node.t-boss {
-  width: 80px;
-  height: 80px;
+  width: 104px;
+  height: 104px;
 }
 .node-icon-shell {
   position: relative;
-  width: 48px;
-  height: 48px;
+  width: 62px;
+  height: 62px;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -2748,49 +2745,49 @@ button.oct-wrap {
   transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
 }
 .map-node.t-boss .node-icon-shell {
-  width: 80px;
-  height: 80px;
-  border-width: 2.5px;
-  border-color: rgba(244, 162, 128, 0.88);
-  box-shadow: 0 0 24px rgba(226, 94, 76, 0.56), inset 0 0 14px rgba(242, 213, 144, 0.28);
+  width: 104px;
+  height: 104px;
+  border-width: 3px;
+  border-color: rgba(244, 162, 128, 0.92);
+  box-shadow: 0 0 28px rgba(226, 94, 76, 0.68), inset 0 0 16px rgba(242, 213, 144, 0.32);
   background: radial-gradient(circle at 50% 50%, rgba(62, 18, 22, 0.96) 0%, rgba(18, 9, 10, 0.88) 78%, rgba(10, 6, 7, 0.78) 100%);
 }
 .node-icon-img {
-  width: 40px;
-  height: 40px;
+  width: 52px;
+  height: 52px;
   object-fit: contain;
   display: block;
   filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.85));
 }
-.map-node.t-boss .node-icon-img { width: 68px; height: 68px; }
+.map-node.t-boss .node-icon-img { width: 88px; height: 88px; }
 .node-label {
   position: absolute;
-  top: calc(100% + 4px);
+  top: calc(100% + 5px);
   left: 50%;
   transform: translateX(-50%);
-  font-size: 11px;
+  font-size: 13.5px;
   font-weight: 700;
   color: var(--ink-primary);
   white-space: nowrap;
-  background: rgba(7, 10, 11, 0.94);
-  border: 1px solid rgba(214, 178, 103, 0.28);
-  padding: 0 7px;
+  background: rgba(7, 10, 11, 0.95);
+  border: 1px solid rgba(214, 178, 103, 0.34);
+  padding: 1px 9px;
   border-radius: 999px;
-  line-height: 1.45;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.75);
+  line-height: 1.42;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.88);
   pointer-events: none;
 }
 .node-affix-chip {
   position: absolute;
-  bottom: calc(100% + 4px);
+  bottom: calc(100% + 5px);
   left: 50%;
   transform: translateX(-50%);
-  padding: 0 6px;
+  padding: 1px 8px;
   border-radius: 999px;
-  border: 1px solid rgba(214, 178, 103, 0.62);
+  border: 1px solid rgba(214, 178, 103, 0.68);
   background: rgba(16, 25, 22, 0.96);
   color: var(--gold-bright);
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1.35;
   white-space: nowrap;
@@ -2808,7 +2805,7 @@ button.oct-wrap {
 .map-node.avail { cursor: pointer; }
 .map-node.avail .node-icon-shell {
   border-color: var(--gold-bright);
-  box-shadow: 0 0 0 2.5px rgba(99, 216, 203, 0.56), 0 0 18px rgba(242, 213, 144, 0.48);
+  box-shadow: 0 0 0 3px rgba(99, 216, 203, 0.62), 0 0 22px rgba(242, 213, 144, 0.56);
   animation: pulse 1.8s ease-in-out infinite;
 }
 .map-node.avail:hover .node-icon-shell { transform: translateY(-2px) scale(1.06); }
@@ -2816,224 +2813,242 @@ button.oct-wrap {
 .map-node.current .node-icon-shell { opacity: 1; filter: none; border-color: var(--cup); outline: 2.5px solid var(--cup); outline-offset: 2px; }
 .map-node.preview-node .node-icon-shell {
   border-color: #6ef2e2;
-  box-shadow: 0 0 16px rgba(99, 216, 203, 0.65), inset 0 0 10px rgba(99, 216, 203, 0.3);
+  box-shadow: 0 0 18px rgba(99, 216, 203, 0.72), inset 0 0 10px rgba(99, 216, 203, 0.3);
   transform: translateY(-1px) scale(1.04);
 }
 
-/* 普通战：低调冷钢灰圆章，作为基准视觉层 */
+/* 普通战：低调冷钢灰圆章，作为基准视觉层（清晰可辨但让位给特殊功能节点） */
 .map-node.t-fight {
-  width: 46px;
-  height: 46px;
+  width: 56px;
+  height: 56px;
 }
 .map-node.t-fight .node-icon-shell {
-  width: 46px;
-  height: 46px;
+  width: 56px;
+  height: 56px;
   border-width: 1.5px;
-  border-color: rgba(126, 152, 172, 0.56);
-  background: radial-gradient(circle at 50% 50%, rgba(20, 29, 36, 0.94) 0%, rgba(11, 15, 19, 0.88) 76%, rgba(8, 11, 14, 0.78) 100%);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.65);
+  border-color: rgba(126, 152, 172, 0.52);
+  background: radial-gradient(circle at 50% 50%, rgba(18, 26, 33, 0.90) 0%, rgba(10, 14, 18, 0.84) 76%, rgba(7, 10, 13, 0.74) 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.68);
+  opacity: 0.90;
 }
 .map-node.t-fight .node-icon-img {
-  width: 36px;
-  height: 36px;
-  opacity: 0.92;
+  width: 44px;
+  height: 44px;
+  opacity: 0.90;
 }
 .map-node.t-fight .node-label {
-  border-color: rgba(126, 152, 172, 0.38);
-  color: #b8cad6;
+  font-size: 13px;
+  border-color: rgba(126, 152, 172, 0.40);
+  color: #bacbd6;
   font-weight: 600;
 }
 
 /* 精英：切角八边形朱红双环危警章，体量放大 */
 .map-node.t-elite {
-  width: 64px;
-  height: 64px;
+  width: 84px;
+  height: 84px;
 }
 .map-node.t-elite .node-icon-shell {
-  width: 64px;
-  height: 64px;
-  border-radius: 18px;
-  border-width: 2.5px;
-  border-color: #e85a4a;
-  background: radial-gradient(circle at 50% 50%, rgba(92, 22, 22, 0.96) 0%, rgba(34, 10, 11, 0.9) 76%, rgba(16, 6, 7, 0.85) 100%);
-  box-shadow: 0 0 18px rgba(232, 90, 74, 0.56), inset 0 0 0 2px rgba(242, 213, 144, 0.28);
+  width: 84px;
+  height: 84px;
+  border-radius: 22px;
+  border-width: 3px;
+  border-color: #ff6b58;
+  background: radial-gradient(circle at 50% 50%, rgba(102, 24, 24, 0.97) 0%, rgba(38, 11, 12, 0.92) 76%, rgba(16, 6, 7, 0.88) 100%);
+  box-shadow: 0 0 24px rgba(232, 90, 74, 0.68), inset 0 0 0 2px rgba(242, 213, 144, 0.34);
 }
 .map-node.t-elite .node-icon-img {
-  width: 52px;
-  height: 52px;
+  width: 68px;
+  height: 68px;
 }
 .map-node.t-elite .node-label {
-  border-color: rgba(232, 90, 74, 0.85);
-  background: rgba(58, 14, 14, 0.95);
-  color: #ffd3ca;
+  font-size: 14px;
+  border-color: rgba(255, 107, 88, 0.9);
+  background: rgba(64, 14, 14, 0.96);
+  color: #ffdcd4;
 }
 
-/* 非普通战节点：各具专属形制、边框色调与标签高亮 */
+/* 非普通战节点：各具专属形制、边框光晕与更大更醒目标签 */
 .map-node.t-shop,
-.map-node.t-sun,
 .map-node.t-campfire,
 .map-node.t-altar {
-  width: 58px;
-  height: 58px;
+  width: 78px;
+  height: 78px;
 }
 .map-node.t-mystery,
 .map-node.t-temperance,
 .map-node.t-judgment,
 .map-node.t-hanged {
-  width: 56px;
-  height: 56px;
+  width: 74px;
+  height: 74px;
 }
 .map-node.t-shop .node-icon-shell,
-.map-node.t-sun .node-icon-shell,
 .map-node.t-campfire .node-icon-shell,
 .map-node.t-altar .node-icon-shell {
-  width: 58px;
-  height: 58px;
-  border-width: 2px;
+  width: 78px;
+  height: 78px;
+  border-width: 2.5px;
 }
 .map-node.t-mystery .node-icon-shell,
 .map-node.t-temperance .node-icon-shell,
 .map-node.t-judgment .node-icon-shell,
 .map-node.t-hanged .node-icon-shell {
-  width: 56px;
-  height: 56px;
-  border-width: 2px;
+  width: 74px;
+  height: 74px;
+  border-width: 2.5px;
 }
 .map-node.t-shop .node-icon-img,
-.map-node.t-sun .node-icon-img,
-.map-node.t-mystery .node-icon-img,
 .map-node.t-campfire .node-icon-img,
-.map-node.t-altar .node-icon-img,
+.map-node.t-altar .node-icon-img {
+  width: 62px;
+  height: 62px;
+}
+.map-node.t-mystery .node-icon-img,
 .map-node.t-temperance .node-icon-img,
 .map-node.t-judgment .node-icon-img,
 .map-node.t-hanged .node-icon-img {
-  width: 48px;
-  height: 48px;
+  width: 60px;
+  height: 60px;
+}
+.map-node.t-shop .node-label,
+.map-node.t-sun .node-label,
+.map-node.t-campfire .node-label,
+.map-node.t-altar .node-label,
+.map-node.t-mystery .node-label,
+.map-node.t-temperance .node-label,
+.map-node.t-judgment .node-label,
+.map-node.t-hanged .node-label,
+.map-node.t-boss .node-label {
+  font-size: 14px;
 }
 
 /* 商店：圆角方章 + 耀金双线框 */
 .map-node.t-shop .node-icon-shell {
-  border-radius: 14px;
-  border-color: #f6cb5c;
-  background: radial-gradient(circle at 50% 50%, rgba(72, 52, 14, 0.95) 0%, rgba(28, 20, 8, 0.88) 76%, rgba(14, 10, 5, 0.82) 100%);
-  box-shadow: 0 0 18px rgba(246, 203, 92, 0.5), inset 0 0 0 2px rgba(255, 232, 160, 0.24);
+  border-radius: 18px;
+  border-color: #ffd666;
+  background: radial-gradient(circle at 50% 50%, rgba(84, 60, 14, 0.96) 0%, rgba(30, 22, 8, 0.9) 76%, rgba(14, 10, 5, 0.84) 100%);
+  box-shadow: 0 0 22px rgba(246, 203, 92, 0.62), inset 0 0 0 2px rgba(255, 232, 160, 0.30);
 }
 .map-node.t-shop .node-label {
-  border-color: rgba(246, 203, 92, 0.8);
-  background: rgba(46, 34, 10, 0.95);
-  color: #ffea9f;
+  border-color: rgba(255, 214, 102, 0.88);
+  background: rgba(54, 38, 10, 0.96);
+  color: #fff0ad;
 }
 .map-node.t-shop.avail .node-icon-shell {
-  box-shadow: 0 0 22px rgba(246, 203, 92, 0.72), inset 0 0 12px rgba(242, 213, 144, 0.3);
+  box-shadow: 0 0 26px rgba(246, 203, 92, 0.78), inset 0 0 12px rgba(242, 213, 144, 0.34);
 }
 
 /* 神秘事件 ？：深紫秘境圆框 */
 .map-node.t-mystery .node-icon-shell {
-  border-color: #b57cff;
-  background: radial-gradient(circle at 50% 50%, rgba(56, 28, 86, 0.95) 0%, rgba(20, 11, 34, 0.88) 76%, rgba(11, 7, 18, 0.82) 100%);
-  box-shadow: 0 0 16px rgba(181, 124, 255, 0.48), inset 0 0 10px rgba(181, 124, 255, 0.2);
+  border-color: #c28eff;
+  background: radial-gradient(circle at 50% 50%, rgba(64, 32, 98, 0.96) 0%, rgba(22, 12, 38, 0.9) 76%, rgba(11, 7, 18, 0.84) 100%);
+  box-shadow: 0 0 22px rgba(181, 124, 255, 0.60), inset 0 0 12px rgba(181, 124, 255, 0.28);
 }
 .map-node.t-mystery .node-label {
-  border-color: rgba(181, 124, 255, 0.75);
-  background: rgba(34, 18, 54, 0.95);
-  color: #ebd4ff;
+  border-color: rgba(194, 142, 255, 0.86);
+  background: rgba(38, 20, 62, 0.96);
+  color: #f0dbff;
 }
 
 /* 宝箱（太阳）：炽阳亮金辉环 */
 .map-node.t-sun {
-  width: 60px;
-  height: 60px;
+  width: 80px;
+  height: 80px;
 }
 .map-node.t-sun .node-icon-shell {
-  width: 60px;
-  height: 60px;
-  border-width: 2.5px;
-  border-color: #ffe066;
-  background: radial-gradient(circle at 50% 50%, rgba(88, 66, 16, 0.96) 0%, rgba(30, 22, 8, 0.88) 76%, rgba(16, 12, 5, 0.84) 100%);
-  box-shadow: 0 0 20px rgba(255, 224, 102, 0.56), inset 0 0 12px rgba(255, 232, 140, 0.28);
+  width: 80px;
+  height: 80px;
+  border-width: 3px;
+  border-color: #ffe470;
+  background: radial-gradient(circle at 50% 50%, rgba(96, 72, 18, 0.97) 0%, rgba(32, 24, 8, 0.9) 76%, rgba(16, 12, 5, 0.86) 100%);
+  box-shadow: 0 0 26px rgba(255, 224, 102, 0.68), inset 0 0 14px rgba(255, 232, 140, 0.34);
+}
+.map-node.t-sun .node-icon-img {
+  width: 64px;
+  height: 64px;
 }
 .map-node.t-sun .node-label {
-  border-color: rgba(255, 224, 102, 0.85);
-  background: rgba(54, 42, 10, 0.95);
-  color: #fff3b0;
+  border-color: rgba(255, 228, 112, 0.9);
+  background: rgba(58, 44, 10, 0.96);
+  color: #fff6bc;
 }
 
 /* 篝火（隐士）：暖琥珀橙炉火环 */
 .map-node.t-campfire .node-icon-shell {
-  border-color: #f59b42;
-  background: radial-gradient(circle at 50% 50%, rgba(82, 34, 12, 0.95) 0%, rgba(28, 13, 7, 0.88) 76%, rgba(14, 8, 5, 0.82) 100%);
-  box-shadow: 0 0 17px rgba(245, 155, 66, 0.48), inset 0 0 10px rgba(248, 174, 96, 0.24);
+  border-color: #ffab52;
+  background: radial-gradient(circle at 50% 50%, rgba(92, 38, 14, 0.96) 0%, rgba(30, 14, 7, 0.9) 76%, rgba(14, 8, 5, 0.84) 100%);
+  box-shadow: 0 0 22px rgba(245, 155, 66, 0.60), inset 0 0 12px rgba(248, 174, 96, 0.30);
 }
 .map-node.t-campfire .node-label {
-  border-color: rgba(245, 155, 66, 0.78);
-  background: rgba(48, 22, 10, 0.95);
-  color: #ffd5a8;
+  border-color: rgba(255, 171, 82, 0.88);
+  background: rgba(54, 24, 10, 0.96);
+  color: #ffddb8;
 }
 
 /* 删改（节制）：翡翠青绿环 */
 .map-node.t-temperance .node-icon-shell {
-  border-color: #4adbc8;
-  background: radial-gradient(circle at 50% 50%, rgba(16, 56, 52, 0.94) 0%, rgba(9, 24, 23, 0.88) 76%, rgba(6, 14, 14, 0.82) 100%);
-  box-shadow: 0 0 16px rgba(74, 219, 200, 0.44);
+  border-color: #54e8d4;
+  background: radial-gradient(circle at 50% 50%, rgba(18, 66, 60, 0.96) 0%, rgba(10, 26, 25, 0.9) 76%, rgba(6, 14, 14, 0.84) 100%);
+  box-shadow: 0 0 20px rgba(74, 219, 200, 0.56);
 }
 .map-node.t-temperance .node-label {
-  border-color: rgba(74, 219, 200, 0.74);
-  background: rgba(12, 38, 36, 0.95);
-  color: #a8f7eb;
+  border-color: rgba(84, 232, 212, 0.84);
+  background: rgba(12, 44, 40, 0.96);
+  color: #b4fcf0;
 }
 
 /* 升级（审判）：翠绿锻造环 */
 .map-node.t-judgment .node-icon-shell {
-  border-color: #6ee08a;
-  background: radial-gradient(circle at 50% 50%, rgba(18, 58, 28, 0.94) 0%, rgba(9, 26, 14, 0.88) 76%, rgba(6, 14, 9, 0.82) 100%);
-  box-shadow: 0 0 16px rgba(110, 224, 138, 0.44);
+  border-color: #78eb96;
+  background: radial-gradient(circle at 50% 50%, rgba(20, 66, 32, 0.96) 0%, rgba(10, 28, 15, 0.9) 76%, rgba(6, 14, 9, 0.84) 100%);
+  box-shadow: 0 0 20px rgba(110, 224, 138, 0.56);
 }
 .map-node.t-judgment .node-label {
-  border-color: rgba(110, 224, 138, 0.74);
-  background: rgba(12, 38, 18, 0.95);
-  color: #b8fac6;
+  border-color: rgba(120, 235, 150, 0.84);
+  background: rgba(12, 42, 20, 0.96);
+  color: #c6fcd2;
 }
 
 /* 献祭（倒吊人）：玫瑰暗绯环 */
 .map-node.t-hanged .node-icon-shell {
-  border-color: #e06388;
-  background: radial-gradient(circle at 50% 50%, rgba(66, 18, 36, 0.94) 0%, rgba(28, 10, 17, 0.88) 76%, rgba(14, 7, 10, 0.82) 100%);
-  box-shadow: 0 0 16px rgba(224, 99, 136, 0.44);
+  border-color: #f06e96;
+  background: radial-gradient(circle at 50% 50%, rgba(76, 20, 42, 0.96) 0%, rgba(30, 11, 18, 0.9) 76%, rgba(14, 7, 10, 0.84) 100%);
+  box-shadow: 0 0 20px rgba(224, 99, 136, 0.56);
 }
 .map-node.t-hanged .node-label {
-  border-color: rgba(224, 99, 136, 0.76);
-  background: rgba(46, 14, 26, 0.95);
-  color: #ffc2d4;
+  border-color: rgba(240, 110, 150, 0.86);
+  background: rgba(52, 14, 30, 0.96);
+  color: #ffd0de;
 }
 
 /* 星坛（教皇）：拱顶神殿盾形 + 天青星蓝框 */
 .map-node.t-altar .node-icon-shell {
-  border-radius: 22px 22px 10px 10px;
-  border-color: #58c4f6;
-  background: radial-gradient(circle at 50% 50%, rgba(18, 46, 68, 0.95) 0%, rgba(10, 22, 34, 0.88) 76%, rgba(6, 12, 20, 0.82) 100%);
-  box-shadow: 0 0 17px rgba(88, 196, 246, 0.46), inset 0 0 10px rgba(88, 196, 246, 0.22);
+  border-radius: 28px 28px 12px 12px;
+  border-color: #64ceff;
+  background: radial-gradient(circle at 50% 50%, rgba(20, 54, 78, 0.96) 0%, rgba(10, 24, 38, 0.9) 76%, rgba(6, 12, 20, 0.84) 100%);
+  box-shadow: 0 0 22px rgba(88, 196, 246, 0.60), inset 0 0 12px rgba(88, 196, 246, 0.28);
 }
 .map-node.t-altar .node-label {
-  border-color: rgba(88, 196, 246, 0.78);
-  background: rgba(12, 32, 48, 0.95);
-  color: #b8ebff;
+  border-color: rgba(100, 206, 255, 0.86);
+  background: rgba(12, 36, 54, 0.96);
+  color: #c4efff;
 }
 .boss-crest-badge {
   position: absolute;
-  top: -12px;
+  top: -18px;
   left: 50%;
   transform: translateX(-50%);
-  padding: 1px 7px;
+  padding: 2px 9px;
   border-radius: 999px;
   background: linear-gradient(180deg, rgba(84, 24, 24, 0.96), rgba(38, 12, 12, 0.98));
-  border: 1px solid rgba(242, 213, 144, 0.72);
+  border: 1px solid rgba(242, 213, 144, 0.82);
   color: #f6dcb0;
-  font-size: 9.5px;
+  font-size: 11.5px;
   font-weight: 700;
   letter-spacing: 0.08em;
   white-space: nowrap;
   pointer-events: none;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.68);
 }
 .map-fool-badge {
   position: absolute;
