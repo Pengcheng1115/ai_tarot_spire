@@ -4398,6 +4398,23 @@ button.reward-tray-row:hover {
   opacity: 1;
   will-change: transform;
 }
+.player-actor-fool::before {
+  content: "";
+  position: absolute;
+  left: -8%;
+  right: -8%;
+  top: 4%;
+  bottom: 10%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse 60% 56% at 50% 52%,
+    rgba(244, 228, 188, 0.25) 0%,
+    rgba(99, 216, 203, 0.17) 46%,
+    transparent 74%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
 .fool-ground-shadow {
   position: absolute;
   bottom: 1%;
@@ -4431,8 +4448,10 @@ button.reward-tray-row:hover {
   user-select: none;
   pointer-events: none;
   filter:
-    drop-shadow(0 0 12px rgba(242, 213, 144, 0.22))
-    drop-shadow(0 12px 18px rgba(0, 0, 0, 0.86));
+    drop-shadow(0 0 1.6px rgba(248, 236, 204, 0.80))
+    drop-shadow(0 -1px 6px rgba(99, 216, 203, 0.42))
+    drop-shadow(0 0 16px rgba(242, 213, 144, 0.26))
+    drop-shadow(0 10px 16px rgba(0, 0, 0, 0.78));
 }
 .fool-actor-fx {
   position: absolute;
@@ -4818,14 +4837,27 @@ button.reward-tray-row:hover {
 .enemy-card-stage.enemy-monster-stage::before {
   content: "";
   position: absolute;
-  left: 4%;
-  right: 4%;
-  top: 8%;
-  bottom: 10%;
+  left: -4%;
+  right: -4%;
+  top: 4%;
+  bottom: 12%;
   border-radius: 50%;
-  background: none;
+  background: radial-gradient(
+    ellipse 60% 56% at 50% 46%,
+    color-mix(in oklab, #f8ecd0 31%, var(--suitc, #d6b267) 21%) 0%,
+    color-mix(in oklab, var(--suitc, #d6b267) 18%, rgba(235, 220, 188, 0.13)) 46%,
+    transparent 74%
+  );
   pointer-events: none;
   z-index: 0;
+}
+.enemy-entity.tier-boss .enemy-card-stage.enemy-monster-stage::before {
+  background: radial-gradient(
+    ellipse 62% 58% at 50% 46%,
+    color-mix(in oklab, #f8eccb 30%, var(--suitc, #e5be62) 22%) 0%,
+    color-mix(in oklab, var(--suitc, #e5be62) 18%, rgba(242, 226, 192, 0.12)) 48%,
+    transparent 76%
+  );
 }
 .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage {
   width: 402px;
@@ -4915,21 +4947,27 @@ button.reward-tray-row:hover {
   display: block;
   pointer-events: none;
   filter:
-    drop-shadow(0 0 10px color-mix(in oklab, var(--suitc, #d6b267) 40%, transparent))
-    drop-shadow(0 -2px 8px rgba(214, 178, 103, 0.24))
-    drop-shadow(0 12px 16px rgba(0, 0, 0, 0.86));
+    drop-shadow(0 0 1.7px rgba(252, 240, 208, 0.84))
+    drop-shadow(0 -1px 6px color-mix(in oklab, var(--suitc, #f2d590) 54%, rgba(255, 244, 214, 0.52)))
+    drop-shadow(0 0 18px color-mix(in oklab, var(--suitc, #d6b267) 38%, rgba(244, 224, 178, 0.32)))
+    drop-shadow(0 8px 14px rgba(0, 0, 0, 0.72));
   transition: filter 380ms ease;
 }
 .enemy-entity.tier-boss .enemy-monster-img {
   filter:
-    drop-shadow(0 0 22px color-mix(in oklab, var(--suitc, #e5be62) 66%, transparent))
-    drop-shadow(0 -2px 8px rgba(255, 224, 152, 0.44))
-    drop-shadow(0 16px 22px rgba(0, 0, 0, 0.95));
+    drop-shadow(0 0 1.8px rgba(255, 242, 208, 0.84))
+    drop-shadow(0 -1px 7px color-mix(in oklab, var(--suitc, #e5be62) 64%, rgba(255, 234, 178, 0.5)))
+    drop-shadow(0 0 26px color-mix(in oklab, var(--suitc, #e5be62) 56%, rgba(246, 222, 166, 0.34)))
+    drop-shadow(0 12px 18px rgba(0, 0, 0, 0.82));
 }
 .enemy-entity.is-upright .enemy-monster-img,
 .enemy-entity.upright .enemy-monster-img,
 .enemy-entity.is-purified .enemy-monster-img {
-  filter: drop-shadow(0 10px 16px rgba(242, 213, 144, 0.22)) saturate(1.06) brightness(1.04);
+  filter:
+    drop-shadow(0 0 1.6px rgba(255, 244, 214, 0.82))
+    drop-shadow(0 10px 18px rgba(242, 213, 144, 0.28))
+    saturate(1.06)
+    brightness(1.04);
 }
 @media (prefers-reduced-motion: no-preference) {
   @keyframes monsterFloat {
