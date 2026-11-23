@@ -88,7 +88,8 @@ def wait_images_ready(page: Page, timeout: int = 15000) -> None:
                 const st = getComputedStyle(im);
                 return st.display !== 'none' && st.visibility !== 'hidden';
             });
-            return imgs.every(im => im.complete && im.naturalWidth > 0);
+            return imgs.every(im => im.complete && im.naturalWidth > 0)
+                && document.querySelectorAll('img.img-fade-pending').length === 0;
         }""",
         timeout=timeout,
     )

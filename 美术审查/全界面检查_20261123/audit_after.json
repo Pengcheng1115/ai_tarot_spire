@@ -361,13 +361,13 @@
           "overlaps": [
             {
               "pair": "enemies_vs_hand",
-              "area": 8511,
+              "area": 8507,
               "a": {
-                "left": 575,
+                "left": 606,
                 "top": 356,
                 "right": 1874,
                 "bottom": 866,
-                "w": 1299,
+                "w": 1268,
                 "h": 510
               },
               "b": {
@@ -554,7 +554,7 @@
           "overlaps": [
             {
               "pair": "inspect_kw_vs_hud",
-              "area": 9129,
+              "area": 5159,
               "a": {
                 "left": 188,
                 "top": 442,
@@ -564,9 +564,9 @@
                 "h": 129
               },
               "b": {
-                "left": 349,
+                "left": 380,
                 "top": 386,
-                "right": 563,
+                "right": 594,
                 "bottom": 864,
                 "w": 214,
                 "h": 478
@@ -940,22 +940,22 @@
           "overlaps": [
             {
               "pair": "enemies_vs_hand",
-              "area": 5531,
+              "area": 2201,
               "a": {
-                "left": 441,
-                "top": 184,
+                "left": 442,
+                "top": 174,
                 "right": 1264,
-                "bottom": 558,
-                "w": 823,
-                "h": 374
+                "bottom": 544,
+                "w": 822,
+                "h": 370
               },
               "b": {
-                "left": 342,
-                "top": 461,
-                "right": 498,
-                "bottom": 684,
-                "w": 156,
-                "h": 223
+                "left": 392,
+                "top": 516,
+                "right": 521,
+                "bottom": 700,
+                "w": 129,
+                "h": 184
               }
             }
           ],
@@ -1133,7 +1133,7 @@
           "overlaps": [
             {
               "pair": "inspect_kw_vs_hud",
-              "area": 10938,
+              "area": 7896,
               "a": {
                 "left": 112,
                 "top": 448,
@@ -1143,12 +1143,12 @@
                 "h": 129
               },
               "b": {
-                "left": 243,
-                "top": 223,
-                "right": 435,
-                "bottom": 556,
-                "w": 192,
-                "h": 333
+                "left": 260,
+                "top": 221,
+                "right": 436,
+                "bottom": 542,
+                "w": 176,
+                "h": 321
               }
             }
           ],

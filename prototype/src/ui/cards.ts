@@ -528,6 +528,7 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
     const minEnemyTop = enemyRects.length ? Math.min(...enemyRects.map((r) => r.top)) : 180;
     const maxBottomCeiling = Math.min(deckTop - 8, vh - 14);
     const centerHandX = (raisedRect.left + raisedRect.right) * 0.5;
+    const shrineRect = document.querySelector('.shrine-col')?.getBoundingClientRect();
     const foolRect = document.querySelector('[data-player-actor="fool"]')?.getBoundingClientRect();
     const firstEnemyLeft = enemyRects.length ? Math.min(...enemyRects.map((r) => r.left)) : vw - 220;
     const foolRight = Math.max(foolRect ? foolRect.right : 430, hudWrapRect ? hudWrapRect.right : 430);
@@ -579,7 +580,10 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
           score += overlapArea(x1, y1, x2, y2, er, 12) * 4800;
         }
         if (hudWrapRect) {
-          score += overlapArea(x1, y1, x2, y2, hudWrapRect, 12) * 4800;
+          score += overlapArea(x1, y1, x2, y2, hudWrapRect, 14) * 5600;
+        }
+        if (shrineRect) {
+          score += overlapArea(x1, y1, x2, y2, shrineRect, 12) * 5200;
         }
         for (const ar of actorRects) {
           score += overlapArea(x1, y1, x2, y2, ar, 12) * 2600;
@@ -787,38 +791,50 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
       { cardL: cardLeft, flip: !flipLeft },
     ];
 
+    const actionBottomLimit = dlgActionRects.length
+      ? Math.round(Math.min(...dlgActionRects.map((r) => r.top))) - 10
+      : vh - pad;
+    const maxDlgCardTop = Math.max(minDlgTop, Math.min(vh - zoomH - pad, actionBottomLimit - zoomH));
+    const midDlgTop = Math.max(minDlgTop, Math.min(maxDlgCardTop, Math.round((minDlgTop + maxDlgCardTop) * 0.5)));
+    const dlgTopCandidates = [...new Set([cardTop, minDlgTop, midDlgTop, maxDlgCardTop])];
+
     let bestDlgScore = Number.POSITIVE_INFINITY;
     let bestCardL = cardLeft;
+    let bestCardT = cardTop;
     let bestDlgFlip = flipLeft;
-    for (const cand of dlgCandidates) {
-      const cL = Math.max(pad, Math.min(cand.cardL, vw - zoomW - pad));
-      const sL = cand.flip && hasKw ? cL - gap - kwW : cL;
-      const sR = sL + stageW;
-      if (sL < pad || sR > vw - pad) continue;
-      const sBottom = cardTop + estStageH;
-      let sc = overlapArea(sL, cardTop, sR, sBottom, cardRect) * 4000;
-      if (dlgTitleRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgTitleRect) * 6000;
-      if (dlgBarRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgBarRect) * 5500;
-      if (dlgFilterRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgFilterRect) * 5500;
-      if (dlgHintRect) sc += overlapArea(sL, cardTop, sR, sBottom, dlgHintRect) * 5500;
-      for (const ar of dlgActionRects) sc += overlapArea(sL, cardTop, sR, sBottom, ar) * 5500;
-      for (const sr of siblingCards) {
-        sc += overlapArea(cL, cardTop, cL + zoomW, cardTop + zoomH, sr) * 18;
-        if (hasKw) {
-          const kwL = cand.flip ? cL - gap - kwW : cL + zoomW + gap;
-          sc += overlapArea(kwL, cardTop, kwL + kwW, sBottom, sr) * 6;
+    for (const cT of dlgTopCandidates) {
+      for (const cand of dlgCandidates) {
+        const cL = Math.max(pad, Math.min(cand.cardL, vw - zoomW - pad));
+        const sL = cand.flip && hasKw ? cL - gap - kwW : cL;
+        const sR = sL + stageW;
+        if (sL < pad || sR > vw - pad) continue;
+        const sBottom = cT + estStageH;
+        if (sBottom > vh - pad) continue;
+        let sc = overlapArea(sL, cT, sR, sBottom, cardRect) * 4000;
+        if (dlgTitleRect) sc += overlapArea(sL, cT, sR, sBottom, dlgTitleRect) * 6000;
+        if (dlgBarRect) sc += overlapArea(sL, cT, sR, sBottom, dlgBarRect) * 5500;
+        if (dlgFilterRect) sc += overlapArea(sL, cT, sR, sBottom, dlgFilterRect) * 5500;
+        if (dlgHintRect) sc += overlapArea(sL, cT, sR, sBottom, dlgHintRect) * 5500;
+        for (const ar of dlgActionRects) sc += overlapArea(sL, cT, sR, sBottom, ar) * 6500;
+        for (const sr of siblingCards) {
+          sc += overlapArea(cL, cT, cL + zoomW, cT + zoomH, sr) * 90;
+          if (hasKw) {
+            const kwL = cand.flip ? cL - gap - kwW : cL + zoomW + gap;
+            sc += overlapArea(kwL, cT, kwL + kwW, sBottom, sr) * 35;
+          }
         }
-      }
-      sc += Math.abs(cL - cardRect.left) * 0.25;
-      if (sc < bestDlgScore) {
-        bestDlgScore = sc;
-        bestCardL = cL;
-        bestDlgFlip = cand.flip;
+        sc += Math.abs(cL - cardRect.left) * 0.25 + Math.abs(cT - cardTop) * 0.12;
+        if (sc < bestDlgScore) {
+          bestDlgScore = sc;
+          bestCardL = cL;
+          bestCardT = cT;
+          bestDlgFlip = cand.flip;
+        }
       }
     }
 
     // If horizontal side-by-side hits cards/headers inside a compact modal, try vertical stacking in side gutters
-    if (hasKw && bestDlgScore > 20000) {
+    if (hasKw && bestDlgScore > 6500) {
       stage.classList.add('is-stacked');
       stage.classList.remove('is-flipped');
       const stackGap = 8;
@@ -873,6 +889,7 @@ function positionInspect(card: HTMLElement, pop: HTMLElement) {
 
     if (bestDlgScore < Number.POSITIVE_INFINITY) {
       cardLeft = bestCardL;
+      cardTop = bestCardT;
       flipLeft = bestDlgFlip;
       stage.classList.toggle('is-flipped', flipLeft);
     }

@@ -124,7 +124,14 @@ export function preloadTitleAndSelect(db: ContentDB): Promise<void> {
     ...collectEncounterEnemies(db, 1, 'normal'),
   ];
 
-  titlePreloadPromise = preloadUrls(wave1, true, 6, myEpoch);
+  const charPreloads = db.characters.flatMap((c) => [
+    resolveCharAvatarArt(c.id),
+    resolveCharCutoutArt(c.id),
+  ]);
+
+  titlePreloadPromise = preloadUrls(wave1, true, 6, myEpoch).then(() => {
+    void preloadUrls(charPreloads, false, 4, myEpoch);
+  });
   return titlePreloadPromise;
 }
 

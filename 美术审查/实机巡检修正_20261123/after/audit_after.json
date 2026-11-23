@@ -1,0 +1,5269 @@
+{
+  "phase": "after",
+  "timestamp": "2026-11-23 12:46:05",
+  "console_errors": [],
+  "page_errors": [],
+  "http_errors": [],
+  "frames": {
+    "r1_01_select_main_chatgpt": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-select_main",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "r1_02_map_f1": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-map",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "r1_03_combat_f1_t1": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 216,
+            "w": 222,
+            "h": 168
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 519,
+            "top": 79,
+            "right": 1081,
+            "bottom": 110,
+            "w": 561,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 388,
+            "right": 390,
+            "bottom": 644,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 380,
+            "right": 392,
+            "bottom": 641,
+            "w": 195,
+            "h": 261
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 298,
+            "right": 579,
+            "bottom": 638,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 290,
+            "right": 577,
+            "bottom": 636,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r1_04_targeting": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 216,
+            "w": 222,
+            "h": 168
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 81,
+            "w": 1556,
+            "h": 33
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 389,
+            "right": 390,
+            "bottom": 645,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 381,
+            "right": 392,
+            "bottom": 642,
+            "w": 195,
+            "h": 261
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 298,
+            "right": 579,
+            "bottom": 638,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 290,
+            "right": 577,
+            "bottom": 636,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r1_05_after_plays_t1": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 216,
+            "w": 222,
+            "h": 168
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 388,
+            "right": 390,
+            "bottom": 644,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 380,
+            "right": 392,
+            "bottom": 641,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 298,
+            "right": 579,
+            "bottom": 638,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 290,
+            "right": 577,
+            "bottom": 636,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r1_06_combat_t2": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 216,
+            "w": 222,
+            "h": 168
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 519,
+            "top": 79,
+            "right": 1081,
+            "bottom": 110,
+            "w": 561,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 387,
+            "right": 390,
+            "bottom": 643,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 379,
+            "right": 392,
+            "bottom": 641,
+            "w": 195,
+            "h": 261
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 298,
+            "right": 579,
+            "bottom": 638,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 293,
+            "right": 578,
+            "bottom": 637,
+            "w": 338,
+            "h": 343
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r1_07_reward": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-reward",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "r1_08_floor2_node": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 216,
+            "w": 222,
+            "h": 168
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 525,
+            "top": 79,
+            "right": 1075,
+            "bottom": 110,
+            "w": 549,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 388,
+            "right": 390,
+            "bottom": 644,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 379,
+            "right": 392,
+            "bottom": 641,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 298,
+            "right": 579,
+            "bottom": 638,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 290,
+            "right": 578,
+            "bottom": 636,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r2_01_claude_t1_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 47,
+            "right": 194,
+            "bottom": 216,
+            "w": 186,
+            "h": 169
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 54,
+            "right": 57,
+            "bottom": 95,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 47,
+            "right": 1270,
+            "bottom": 71,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 294,
+            "right": 343,
+            "bottom": 490,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 196,
+            "top": 289,
+            "right": 344,
+            "bottom": 488,
+            "w": 148,
+            "h": 199
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 221,
+            "right": 480,
+            "bottom": 485,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 215,
+            "right": 479,
+            "bottom": 483,
+            "w": 262,
+            "h": 268
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r2_02_hover_left_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {
+        "foolHud_vs_hand": {
+          "total": 1092,
+          "hits": [
+            {
+              "area": 1092,
+              "a": {
+                "left": 260,
+                "top": 491,
+                "right": 436,
+                "bottom": 541,
+                "w": 176,
+                "h": 50
+              },
+              "b": {
+                "left": 392,
+                "top": 516,
+                "right": 521,
+                "bottom": 700,
+                "w": 129,
+                "h": 184
+              }
+            }
+          ]
+        }
+      },
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 47,
+            "right": 194,
+            "bottom": 216,
+            "w": 186,
+            "h": 169
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 54,
+            "right": 57,
+            "bottom": 95,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 47,
+            "right": 1270,
+            "bottom": 71,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 292,
+            "right": 343,
+            "bottom": 488,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 196,
+            "top": 286,
+            "right": 344,
+            "bottom": 485,
+            "w": 149,
+            "h": 199
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 221,
+            "right": 480,
+            "bottom": 485,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 216,
+            "top": 219,
+            "right": 480,
+            "bottom": 484,
+            "w": 263,
+            "h": 266
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r2_03_draw_modal_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {
+        "inspectPop_vs_enemies": {
+          "total": 30977,
+          "hits": [
+            {
+              "area": 30977,
+              "a": {
+                "left": 752,
+                "top": 249,
+                "right": 984,
+                "bottom": 456,
+                "w": 232,
+                "h": 207
+              },
+              "b": {
+                "left": 834,
+                "top": 174,
+                "right": 1104,
+                "bottom": 544,
+                "w": 270,
+                "h": 370
+              }
+            }
+          ]
+        }
+      },
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 47,
+            "right": 194,
+            "bottom": 216,
+            "w": 186,
+            "h": 169
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 54,
+            "right": 57,
+            "bottom": 95,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 47,
+            "right": 1270,
+            "bottom": 71,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 293,
+            "right": 343,
+            "bottom": 489,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 293,
+            "right": 343,
+            "bottom": 489,
+            "w": 146,
+            "h": 196
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 221,
+            "right": 480,
+            "bottom": 485,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 216,
+            "top": 219,
+            "right": 480,
+            "bottom": 484,
+            "w": 263,
+            "h": 266
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r2_04_log_drawer_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 47,
+            "right": 194,
+            "bottom": 216,
+            "w": 186,
+            "h": 169
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 54,
+            "right": 57,
+            "bottom": 95,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 47,
+            "right": 1270,
+            "bottom": 71,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 295,
+            "right": 343,
+            "bottom": 491,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 288,
+            "right": 345,
+            "bottom": 488,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 221,
+            "right": 480,
+            "bottom": 485,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 216,
+            "right": 479,
+            "bottom": 483,
+            "w": 262,
+            "h": 268
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "r2_05_reward_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-reward",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "gpt_1e_1920": {
+      "vw": 1920,
+      "vh": 1080,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 16,
+            "top": 48,
+            "right": 278,
+            "bottom": 258,
+            "w": 262,
+            "h": 210
+          },
+          "imgRect": {
+            "left": 25,
+            "top": 56,
+            "right": 88,
+            "bottom": 120,
+            "w": 64,
+            "h": 64
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1898,
+            "bottom": 114,
+            "w": 1876,
+            "h": 66
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 674,
+            "top": 80,
+            "right": 1246,
+            "bottom": 114,
+            "w": 572,
+            "h": 34
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 574,
+            "top": 513,
+            "right": 772,
+            "bottom": 779,
+            "w": 199,
+            "h": 266
+          },
+          "imgRect": {
+            "left": 573,
+            "top": 512,
+            "right": 773,
+            "bottom": 779,
+            "w": 199,
+            "h": 267
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 235,
+            "top": 473,
+            "right": 468,
+            "bottom": 785,
+            "w": 233,
+            "h": 312
+          },
+          "imgRect": {
+            "left": 232,
+            "top": 463,
+            "right": 470,
+            "bottom": 782,
+            "w": 238,
+            "h": 319
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 279,
+            "top": 361,
+            "right": 695,
+            "bottom": 777,
+            "w": 416,
+            "h": 416
+          },
+          "imgRect": {
+            "left": 280,
+            "top": 353,
+            "right": 694,
+            "bottom": 775,
+            "w": 413,
+            "h": 422
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_2e_1920": {
+      "vw": 1920,
+      "vh": 1080,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 16,
+            "top": 48,
+            "right": 278,
+            "bottom": 258,
+            "w": 262,
+            "h": 210
+          },
+          "imgRect": {
+            "left": 25,
+            "top": 56,
+            "right": 88,
+            "bottom": 120,
+            "w": 64,
+            "h": 64
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1898,
+            "bottom": 114,
+            "w": 1876,
+            "h": 66
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 668,
+            "top": 80,
+            "right": 1252,
+            "bottom": 114,
+            "w": 584,
+            "h": 34
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 574,
+            "top": 513,
+            "right": 772,
+            "bottom": 779,
+            "w": 199,
+            "h": 266
+          },
+          "imgRect": {
+            "left": 573,
+            "top": 512,
+            "right": 773,
+            "bottom": 779,
+            "w": 199,
+            "h": 267
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 235,
+            "top": 473,
+            "right": 468,
+            "bottom": 785,
+            "w": 233,
+            "h": 312
+          },
+          "imgRect": {
+            "left": 232,
+            "top": 463,
+            "right": 470,
+            "bottom": 782,
+            "w": 238,
+            "h": 319
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 279,
+            "top": 361,
+            "right": 695,
+            "bottom": 777,
+            "w": 416,
+            "h": 416
+          },
+          "imgRect": {
+            "left": 280,
+            "top": 353,
+            "right": 694,
+            "bottom": 775,
+            "w": 413,
+            "h": 422
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_3e_1920": {
+      "vw": 1920,
+      "vh": 1080,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 16,
+            "top": 48,
+            "right": 278,
+            "bottom": 258,
+            "w": 262,
+            "h": 210
+          },
+          "imgRect": {
+            "left": 25,
+            "top": 56,
+            "right": 88,
+            "bottom": 120,
+            "w": 64,
+            "h": 64
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1898,
+            "bottom": 114,
+            "w": 1876,
+            "h": 66
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 662,
+            "top": 80,
+            "right": 1258,
+            "bottom": 114,
+            "w": 596,
+            "h": 34
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 574,
+            "top": 513,
+            "right": 772,
+            "bottom": 779,
+            "w": 199,
+            "h": 266
+          },
+          "imgRect": {
+            "left": 573,
+            "top": 512,
+            "right": 773,
+            "bottom": 779,
+            "w": 199,
+            "h": 267
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 235,
+            "top": 473,
+            "right": 468,
+            "bottom": 785,
+            "w": 233,
+            "h": 312
+          },
+          "imgRect": {
+            "left": 232,
+            "top": 463,
+            "right": 470,
+            "bottom": 782,
+            "w": 238,
+            "h": 319
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 279,
+            "top": 361,
+            "right": 695,
+            "bottom": 777,
+            "w": 416,
+            "h": 416
+          },
+          "imgRect": {
+            "left": 280,
+            "top": 353,
+            "right": 694,
+            "bottom": 775,
+            "w": 413,
+            "h": 422
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_boss_1920": {
+      "vw": 1920,
+      "vh": 1080,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 16,
+            "top": 48,
+            "right": 278,
+            "bottom": 285,
+            "w": 262,
+            "h": 237
+          },
+          "imgRect": {
+            "left": 25,
+            "top": 56,
+            "right": 88,
+            "bottom": 120,
+            "w": 64,
+            "h": 64
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1898,
+            "bottom": 114,
+            "w": 1876,
+            "h": 66
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 674,
+            "top": 80,
+            "right": 1246,
+            "bottom": 114,
+            "w": 572,
+            "h": 34
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 574,
+            "top": 513,
+            "right": 772,
+            "bottom": 779,
+            "w": 199,
+            "h": 266
+          },
+          "imgRect": {
+            "left": 573,
+            "top": 512,
+            "right": 773,
+            "bottom": 779,
+            "w": 199,
+            "h": 267
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand is-resonant",
+          "actor": "comp-1",
+          "rect": {
+            "left": 134,
+            "top": 523,
+            "right": 332,
+            "bottom": 789,
+            "w": 199,
+            "h": 266
+          },
+          "imgRect": {
+            "left": 133,
+            "top": 520,
+            "right": 333,
+            "bottom": 788,
+            "w": 200,
+            "h": 268
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 235,
+            "top": 473,
+            "right": 468,
+            "bottom": 785,
+            "w": 233,
+            "h": 312
+          },
+          "imgRect": {
+            "left": 232,
+            "top": 463,
+            "right": 470,
+            "bottom": 782,
+            "w": 238,
+            "h": 319
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 279,
+            "top": 361,
+            "right": 695,
+            "bottom": 777,
+            "w": 416,
+            "h": 416
+          },
+          "imgRect": {
+            "left": 280,
+            "top": 353,
+            "right": 694,
+            "bottom": 775,
+            "w": 413,
+            "h": 422
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_1e_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 525,
+            "top": 79,
+            "right": 1075,
+            "bottom": 110,
+            "w": 549,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 393,
+            "right": 645,
+            "bottom": 613,
+            "w": 164,
+            "h": 220
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 577,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_2e_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 519,
+            "top": 79,
+            "right": 1081,
+            "bottom": 110,
+            "w": 561,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 393,
+            "right": 645,
+            "bottom": 613,
+            "w": 164,
+            "h": 220
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 577,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_3e_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 513,
+            "top": 79,
+            "right": 1087,
+            "bottom": 110,
+            "w": 573,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 393,
+            "right": 645,
+            "bottom": 613,
+            "w": 164,
+            "h": 220
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 577,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_boss_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 272,
+            "w": 222,
+            "h": 224
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 525,
+            "top": 79,
+            "right": 1075,
+            "bottom": 110,
+            "w": 549,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 394,
+            "right": 645,
+            "bottom": 614,
+            "w": 164,
+            "h": 220
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand is-resonant",
+          "actor": "comp-1",
+          "rect": {
+            "left": 117,
+            "top": 405,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 117,
+            "top": 404,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 578,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_1e_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 256,
+            "w": 186,
+            "h": 208
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 480,
+            "top": 75,
+            "right": 988,
+            "bottom": 104,
+            "w": 508,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 298,
+            "right": 534,
+            "bottom": 460,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 293,
+            "right": 535,
+            "bottom": 458,
+            "w": 123,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 270,
+            "right": 343,
+            "bottom": 466,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 262,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_2e_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 256,
+            "w": 186,
+            "h": 208
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 475,
+            "top": 75,
+            "right": 993,
+            "bottom": 104,
+            "w": 518,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 298,
+            "right": 534,
+            "bottom": 460,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 293,
+            "right": 535,
+            "bottom": 458,
+            "w": 123,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 270,
+            "right": 343,
+            "bottom": 466,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 262,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_3e_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 256,
+            "w": 186,
+            "h": 208
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 470,
+            "top": 75,
+            "right": 998,
+            "bottom": 104,
+            "w": 528,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 298,
+            "right": 534,
+            "bottom": 460,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 294,
+            "right": 535,
+            "bottom": 458,
+            "w": 123,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 270,
+            "right": 343,
+            "bottom": 466,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 262,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "gpt_boss_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 281,
+            "w": 186,
+            "h": 233
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 480,
+            "top": 75,
+            "right": 988,
+            "bottom": 104,
+            "w": 508,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 298,
+            "right": 534,
+            "bottom": 460,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 293,
+            "right": 535,
+            "bottom": 458,
+            "w": 123,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand is-resonant",
+          "actor": "comp-1",
+          "rect": {
+            "left": 134,
+            "top": 315,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 134,
+            "top": 315,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 270,
+            "right": 343,
+            "bottom": 466,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 262,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_chatgpt_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 513,
+            "top": 79,
+            "right": 1087,
+            "bottom": 110,
+            "w": 573,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 395,
+            "right": 645,
+            "bottom": 614,
+            "w": 164,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_claude_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 264,
+            "w": 222,
+            "h": 216
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 395,
+            "right": 645,
+            "bottom": 614,
+            "w": 164,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_deepseek_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 271,
+            "w": 222,
+            "h": 223
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-cup",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_gemini_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword is-resonant",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-sword",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_glm_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword is-resonant",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 395,
+            "right": 645,
+            "bottom": 614,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-sword",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_grok_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 277,
+            "w": 222,
+            "h": 229
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-coin",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.809478 -0.0591642 0.106481 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_kimi_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 250,
+            "w": 222,
+            "h": 202
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-cup",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "scry_hover_qwen_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {
+        "inspectPop_vs_enemies": {
+          "total": 142264,
+          "hits": [
+            {
+              "area": 73500,
+              "a": {
+                "left": 1044,
+                "top": 352,
+                "right": 1344,
+                "bottom": 780,
+                "w": 300,
+                "h": 428
+              },
+              "b": {
+                "left": 966,
+                "top": 295,
+                "right": 1254,
+                "bottom": 702,
+                "w": 288,
+                "h": 407
+              }
+            },
+            {
+              "area": 28700,
+              "a": {
+                "left": 1044,
+                "top": 352,
+                "right": 1344,
+                "bottom": 780,
+                "w": 300,
+                "h": 428
+              },
+              "b": {
+                "left": 1262,
+                "top": 310,
+                "right": 1550,
+                "bottom": 702,
+                "w": 288,
+                "h": 392
+              }
+            },
+            {
+              "area": 40064,
+              "a": {
+                "left": 1356,
+                "top": 352,
+                "right": 1588,
+                "bottom": 559,
+                "w": 232,
+                "h": 207
+              },
+              "b": {
+                "left": 1262,
+                "top": 310,
+                "right": 1550,
+                "bottom": 702,
+                "w": 288,
+                "h": 392
+              }
+            }
+          ]
+        }
+      },
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 264,
+            "w": 222,
+            "h": 216
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-coin flash",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.809478 -0.0591642 0.106481 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_qwen_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 264,
+            "w": 222,
+            "h": 216
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 480,
+            "top": 391,
+            "right": 645,
+            "bottom": 612,
+            "w": 165,
+            "h": 221
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-coin",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 364,
+            "right": 390,
+            "bottom": 620,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 356,
+            "right": 392,
+            "bottom": 617,
+            "w": 195,
+            "h": 261
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.809478 -0.0591642 0.106481 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 577,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_deepseek_claude_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 293,
+            "w": 222,
+            "h": 245
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand",
+          "actor": "comp-1",
+          "rect": {
+            "left": 117,
+            "top": 405,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 117,
+            "top": 403,
+            "right": 281,
+            "bottom": 622,
+            "w": 164,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-cup",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_claude_kimi_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 299,
+            "w": 222,
+            "h": 251
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 75,
+            "w": 1556,
+            "h": 27
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 396,
+            "right": 644,
+            "bottom": 614,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 480,
+            "top": 391,
+            "right": 645,
+            "bottom": 612,
+            "w": 165,
+            "h": 221
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-cup",
+          "actor": "comp-1",
+          "rect": {
+            "left": 117,
+            "top": 405,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 117,
+            "top": 405,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 218
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 364,
+            "right": 390,
+            "bottom": 620,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 356,
+            "right": 392,
+            "bottom": 617,
+            "w": 195,
+            "h": 261
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 265,
+            "right": 577,
+            "bottom": 611,
+            "w": 337,
+            "h": 346
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_chatgpt_claude_1600": {
+      "vw": 1600,
+      "vh": 900,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 12,
+            "top": 48,
+            "right": 234,
+            "bottom": 272,
+            "w": 222,
+            "h": 224
+          },
+          "imgRect": {
+            "left": 20,
+            "top": 55,
+            "right": 73,
+            "bottom": 108,
+            "w": 53,
+            "h": 53
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 22,
+            "top": 48,
+            "right": 1578,
+            "bottom": 110,
+            "w": 1556,
+            "h": 62
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 525,
+            "top": 79,
+            "right": 1075,
+            "bottom": 110,
+            "w": 549,
+            "h": 31
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 481,
+            "top": 397,
+            "right": 644,
+            "bottom": 615,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 481,
+            "top": 395,
+            "right": 645,
+            "bottom": 614,
+            "w": 164,
+            "h": 219
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand is-resonant",
+          "actor": "comp-1",
+          "rect": {
+            "left": 117,
+            "top": 405,
+            "right": 280,
+            "bottom": 623,
+            "w": 163,
+            "h": 218
+          },
+          "imgRect": {
+            "left": 117,
+            "top": 403,
+            "right": 281,
+            "bottom": 622,
+            "w": 164,
+            "h": 219
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 199,
+            "top": 363,
+            "right": 390,
+            "bottom": 619,
+            "w": 191,
+            "h": 256
+          },
+          "imgRect": {
+            "left": 197,
+            "top": 354,
+            "right": 392,
+            "bottom": 616,
+            "w": 195,
+            "h": 262
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 239,
+            "top": 273,
+            "right": 579,
+            "bottom": 613,
+            "w": 340,
+            "h": 340
+          },
+          "imgRect": {
+            "left": 240,
+            "top": 266,
+            "right": 578,
+            "bottom": 611,
+            "w": 338,
+            "h": 345
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_chatgpt_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 256,
+            "w": 186,
+            "h": 208
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 470,
+            "top": 75,
+            "right": 998,
+            "bottom": 104,
+            "w": 528,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 459,
+            "w": 122,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 461,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_claude_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 235,
+            "w": 186,
+            "h": 187
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 72,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 459,
+            "w": 122,
+            "h": 163
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 461,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_deepseek_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 245,
+            "w": 186,
+            "h": 197
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 72,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 459,
+            "w": 122,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-cup",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 461,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit1c_grok_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 247,
+            "w": 186,
+            "h": 199
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 72,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 459,
+            "w": 122,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-coin",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 461,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.809478 -0.0591642 0.106481 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_deepseek_claude_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 263,
+            "w": 186,
+            "h": 215
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 72,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 458,
+            "w": 122,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand",
+          "actor": "comp-1",
+          "rect": {
+            "left": 134,
+            "top": 315,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 133,
+            "top": 315,
+            "right": 255,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-cup",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_claude_kimi_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 254,
+            "w": 186,
+            "h": 206
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 72,
+            "w": 1260,
+            "h": 24
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 298,
+            "right": 534,
+            "bottom": 460,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 412,
+            "top": 291,
+            "right": 536,
+            "bottom": 457,
+            "w": 123,
+            "h": 165
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-cup",
+          "actor": "comp-1",
+          "rect": {
+            "left": 134,
+            "top": 315,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 134,
+            "top": 314,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.811287 -0.107178 -0.0103595 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 270,
+            "right": 343,
+            "bottom": 466,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 196,
+            "top": 265,
+            "right": 344,
+            "bottom": 464,
+            "w": 149,
+            "h": 199
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 191,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 268
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "spirit2c_chatgpt_claude_1280": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-combat",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [
+        {
+          "cls": "shrine-col party-crest",
+          "actor": "",
+          "rect": {
+            "left": 8,
+            "top": 48,
+            "right": 194,
+            "bottom": 281,
+            "w": 186,
+            "h": 233
+          },
+          "imgRect": {
+            "left": 16,
+            "top": 55,
+            "right": 57,
+            "bottom": 96,
+            "w": 42,
+            "h": 42
+          },
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "stage-top-bar",
+          "actor": "",
+          "rect": {
+            "left": 10,
+            "top": 48,
+            "right": 1270,
+            "bottom": 104,
+            "w": 1260,
+            "h": 56
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "none"
+        },
+        {
+          "cls": "chatgpt-suit-bar",
+          "actor": "",
+          "rect": {
+            "left": 480,
+            "top": 75,
+            "right": 988,
+            "bottom": 104,
+            "w": 508,
+            "h": 29
+          },
+          "imgRect": null,
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(0, 0, 0, 0.72) 0px 6px 14px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-sword",
+          "actor": "comp-0",
+          "rect": {
+            "left": 414,
+            "top": 299,
+            "right": 534,
+            "bottom": 461,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 413,
+            "top": 295,
+            "right": 535,
+            "bottom": 459,
+            "w": 122,
+            "h": 164
+          },
+          "opacity": "0.78",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.824338 -0.0712244 -0.0593258 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-comp suit-wand is-resonant",
+          "actor": "comp-1",
+          "rect": {
+            "left": 134,
+            "top": 315,
+            "right": 254,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "imgRect": {
+            "left": 133,
+            "top": 315,
+            "right": 255,
+            "bottom": 477,
+            "w": 121,
+            "h": 162
+          },
+          "opacity": "0.84",
+          "filter": "saturate(0.92) brightness(1.04) contrast(1.05) drop-shadow(rgba(240, 226, 192, 0.6) 0px 0px 1.3px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.38) 0px 0px 10px) drop-shadow(rgba(0, 0, 0, 0.64) 0px 5px 12px)"
+        },
+        {
+          "cls": "spirit-actor spirit-main suit-wand",
+          "actor": "main",
+          "rect": {
+            "left": 197,
+            "top": 269,
+            "right": 343,
+            "bottom": 465,
+            "w": 146,
+            "h": 196
+          },
+          "imgRect": {
+            "left": 195,
+            "top": 261,
+            "right": 345,
+            "bottom": 462,
+            "w": 149,
+            "h": 200
+          },
+          "opacity": "0.86",
+          "filter": "saturate(0.94) brightness(1.04) contrast(1.06) drop-shadow(rgba(244, 228, 192, 0.68) 0px 0px 1.4px) drop-shadow(oklab(0.770854 0.0639685 0.107444 / 0.42) 0px 0px 12px) drop-shadow(rgba(0, 0, 0, 0.68) 0px 6px 14px)"
+        },
+        {
+          "cls": "player-actor-fool",
+          "actor": "fool",
+          "rect": {
+            "left": 216,
+            "top": 197,
+            "right": 480,
+            "bottom": 461,
+            "w": 264,
+            "h": 264
+          },
+          "imgRect": {
+            "left": 217,
+            "top": 190,
+            "right": 479,
+            "bottom": 459,
+            "w": 262,
+            "h": 269
+          },
+          "opacity": "1",
+          "filter": "drop-shadow(rgba(248, 236, 204, 0.8) 0px 0px 1.6px) drop-shadow(rgba(99, 216, 203, 0.42) 0px -1px 6px) drop-shadow(rgba(242, 213, 144, 0.26) 0px 0px 16px) drop-shadow(rgba(0, 0, 0, 0.78) 0px 10px 16px)"
+        }
+      ],
+      "clippedTexts": []
+    },
+    "node_map_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-map",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_shop_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-shop",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_event_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-event",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_campfire_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-campfire",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_altar_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-altar",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_companion_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-companion",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_mystery_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-mystery",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_judgment_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-judgment",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_hanged_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-hanged",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    },
+    "node_ending_win_720p": {
+      "vw": 1280,
+      "vh": 720,
+      "screen": "screen screen-ending",
+      "horizOverflow": false,
+      "vertOverflow": false,
+      "brokenImgs": [],
+      "pendingFadeImgs": [],
+      "overlaps": {},
+      "outOfBounds": [],
+      "spiritMeta": [],
+      "clippedTexts": []
+    }
+  }
+}

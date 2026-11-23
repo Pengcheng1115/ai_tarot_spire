@@ -874,8 +874,8 @@ button.oct-wrap {
 .s2-type-bar {
   position: relative;
   z-index: 6;
-  height: 16px;
-  margin: -8px 7px 2px;
+  height: 15px;
+  margin: -7px 7px 1px;
   display: flex;
   align-items: center;
   gap: 4px;
@@ -883,8 +883,8 @@ button.oct-wrap {
 }
 
 .card.small .s2-type-bar {
-  height: 14px;
-  margin: -7px 6px 1px;
+  height: 13px;
+  margin: -6px 6px 1px;
   gap: 3px;
 }
 
@@ -991,7 +991,7 @@ button.oct-wrap {
   z-index: 4;
   flex: 1;
   min-height: 0;
-  padding: 1px 6px 5px;
+  padding: 1px 6px 7px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -1001,7 +1001,7 @@ button.oct-wrap {
 }
 
 .card.small .s2-desc-box {
-  padding: 1px 5px 6px;
+  padding: 1px 5px 7px;
 }
 
 .card.card-zoomed .s2-desc-box {
@@ -1012,7 +1012,7 @@ button.oct-wrap {
 
 .s2-desc {
   font-size: 10px;
-  line-height: 1.25;
+  line-height: 1.21;
   letter-spacing: 0;
   color: #efe7d9;
   width: 100%;
@@ -1025,7 +1025,7 @@ button.oct-wrap {
 
 .card.small .s2-desc {
   font-size: 9px;
-  line-height: 1.18;
+  line-height: 1.16;
   -webkit-line-clamp: 4;
 }
 
@@ -1346,9 +1346,10 @@ button.oct-wrap {
   align-items: center;
   gap: 5px;
   padding: 2px 9px 2px 3px;
-  border: 1px solid var(--line-strong);
+  border: 1px solid rgba(214, 178, 103, 0.46);
   border-radius: 999px;
-  background: linear-gradient(180deg, rgba(22, 31, 29, 0.94) 0%, rgba(12, 17, 16, 0.96) 100%);
+  background: linear-gradient(180deg, rgba(24, 34, 31, 0.96) 0%, rgba(12, 18, 17, 0.98) 100%);
+  box-shadow: inset 0 0 0 1px rgba(242, 213, 144, 0.12), 0 2px 6px rgba(0, 0, 0, 0.52);
   font-size: 11.5px;
   font-weight: 600;
   cursor: pointer;
@@ -2005,8 +2006,10 @@ button.oct-wrap {
   width: min(460px, 68%);
   height: 76px;
   border-radius: 50%;
-  border: 1px solid color-mix(in oklab, var(--suitc) 52%, rgba(214, 178, 103, 0.4));
-  background: radial-gradient(ellipse at 50% 50%, color-mix(in oklab, var(--suitc) 26%, transparent) 0%, color-mix(in oklab, var(--suitc) 8%, transparent) 52%, transparent 76%);
+  border: 1px solid color-mix(in oklab, var(--suitc) 52%, rgba(214, 178, 103, 0.44));
+  background:
+    radial-gradient(ellipse 60% 56% at 50% 52%, rgba(4, 7, 7, 0.78) 0%, rgba(4, 7, 7, 0.36) 44%, transparent 72%),
+    radial-gradient(ellipse at 50% 50%, color-mix(in oklab, var(--suitc) 26%, transparent) 0%, color-mix(in oklab, var(--suitc) 8%, transparent) 52%, transparent 76%);
   box-shadow: 0 0 28px color-mix(in oklab, var(--suitc) 22%, transparent), inset 0 0 18px rgba(242, 213, 144, 0.14);
   pointer-events: none;
   z-index: 1;
@@ -2184,7 +2187,7 @@ button.oct-wrap {
   gap: 3px;
 }
 .companion-header h2 { margin: 0; font-size: clamp(22px, 2vw, 28px); }
-.companion-header p { margin: 0; font-size: 13px; }
+.companion-header p { margin: 0; font-size: 13px; color: var(--ink-secondary); }
 .char-row.companion-hero-grid {
   width: 100%;
   display: grid;
@@ -2223,7 +2226,8 @@ button.oct-wrap {
   font-size: clamp(72px, 7.2vw, 118px);
   font-weight: 700;
   line-height: 0.9;
-  color: color-mix(in oklab, var(--suitc) 16%, transparent);
+  color: color-mix(in oklab, var(--suitc) 24%, rgba(242, 213, 144, 0.12));
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
   pointer-events: none;
   user-select: none;
   z-index: 0;
@@ -2248,8 +2252,10 @@ button.oct-wrap {
   width: min(320px, 74%);
   height: 46px;
   border-radius: 50%;
-  border: 1px solid color-mix(in oklab, var(--suitc) 56%, rgba(214, 178, 103, 0.42));
-  background: radial-gradient(ellipse at 50% 50%, color-mix(in oklab, var(--suitc) 24%, transparent) 0%, color-mix(in oklab, var(--suitc) 8%, transparent) 54%, transparent 78%);
+  border: 1px solid color-mix(in oklab, var(--suitc) 56%, rgba(214, 178, 103, 0.44));
+  background:
+    radial-gradient(ellipse 62% 54% at 50% 52%, rgba(3, 6, 6, 0.82) 0%, rgba(3, 6, 6, 0.36) 44%, transparent 74%),
+    radial-gradient(ellipse at 50% 50%, color-mix(in oklab, var(--suitc) 24%, transparent) 0%, color-mix(in oklab, var(--suitc) 8%, transparent) 54%, transparent 78%);
   box-shadow: 0 0 22px color-mix(in oklab, var(--suitc) 20%, transparent), inset 0 0 14px rgba(242, 213, 144, 0.12);
   pointer-events: none;
   z-index: 1;
@@ -2626,12 +2632,12 @@ button.oct-wrap {
   top: 0;
   left: 0;
   right: 0;
-  height: 28px;
+  height: 18px;
   z-index: 6;
   pointer-events: none;
-  background: linear-gradient(180deg, rgba(7, 10, 10, 0.88) 0%, rgba(7, 10, 10, 0.34) 54%, transparent 100%);
+  background: linear-gradient(180deg, rgba(7, 10, 10, 0.46) 0%, transparent 100%);
 }
-.map-scroll { position: relative; z-index: 1; width: 100%; height: 100%; overflow: auto; display: block; padding: 18px 14px 12px; background: transparent; }
+.map-scroll { position: relative; z-index: 1; width: 100%; height: 100%; overflow: auto; display: block; padding: 20px 14px 12px; background: transparent; }
 .map-canvas {
   position: relative;
   flex: none;
@@ -3184,15 +3190,17 @@ button.oct-wrap {
 .center-panel.node-scene-panel {
   position: relative;
   z-index: 2;
-  margin: auto auto clamp(16px, 3.2vh, 42px) auto;
+  margin: auto auto clamp(14px, 2.8vh, 38px) auto;
   padding: 16px 26px;
   gap: 8px;
   max-width: min(760px, 90vw);
-  background: linear-gradient(175deg, rgba(11, 18, 17, 0.70) 0%, rgba(6, 10, 10, 0.80) 100%);
+  clip-path: none;
+  border-radius: 10px;
+  background: linear-gradient(175deg, rgba(11, 18, 17, 0.72) 0%, rgba(6, 10, 10, 0.84) 100%);
   backdrop-filter: blur(8px) saturate(1.1);
   -webkit-backdrop-filter: blur(8px) saturate(1.1);
-  border-color: rgba(214, 178, 103, 0.42);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  border: 1.5px solid rgba(214, 178, 103, 0.56);
+  box-shadow: inset 0 0 0 1px rgba(242, 213, 144, 0.14), 0 16px 38px rgba(0, 0, 0, 0.62);
 }
 .center-panel.node-scene-panel h2 {
   margin-bottom: 0;
@@ -3559,7 +3567,7 @@ button.oct-wrap {
 }
 .reward-stage-sections.has-side-sections {
   display: grid;
-  grid-template-columns: minmax(790px, 1.85fr) minmax(300px, 1fr);
+  grid-template-columns: minmax(820px, 2.25fr) minmax(250px, 0.82fr);
   gap: 12px;
   align-items: stretch;
 }
@@ -3622,7 +3630,7 @@ button.oct-wrap {
 }
 @media (max-width: 1799px) {
   .center-panel.wide.reward-stage-panel { max-width: 1360px; width: min(97vw, 1360px); }
-  .reward-stage-sections.has-side-sections { grid-template-columns: minmax(770px, 1.85fr) minmax(290px, 1fr); }
+  .reward-stage-sections.has-side-sections { grid-template-columns: minmax(780px, 2.15fr) minmax(240px, 0.85fr); }
   .reward-card-scale-box { --rw-scale: 1.60; }
   .reward-card-scale-box.is-extra { --rw-scale: 1.18; }
 }
@@ -3773,7 +3781,7 @@ button.reward-tray-row:hover {
 .pickable { cursor: pointer; transition: transform 140ms ease; }
 .pickable:hover { transform: translateY(-4px); }
 .pickable:hover .card { border-color: var(--gold-bright); }
-.extra-pick, .shop-item { position: relative; display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.extra-pick, .shop-item { position: relative; display: flex; flex-direction: column; gap: 8px; align-items: center; }
 .shop-item.sold { opacity: 0.42; }
 
 .screen-shop {
@@ -4262,9 +4270,9 @@ button.reward-tray-row:hover {
   padding: 2px 10px 2px 5px;
   font-size: 11.5px;
   font-weight: 600;
-  color: var(--ink-primary);
-  background: linear-gradient(155deg, rgba(19, 36, 35, 0.94) 0%, rgba(11, 18, 18, 0.96) 100%);
-  border: 1px solid rgba(99, 216, 203, 0.52);
+  color: #f4efe3;
+  background: linear-gradient(155deg, rgba(22, 42, 40, 0.96) 0%, rgba(12, 20, 20, 0.98) 100%);
+  border: 1px solid rgba(114, 224, 212, 0.58);
   clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 5px, 100% calc(100% - 5px), calc(100% - 5px) 100%, 5px 100%, 0 calc(100% - 5px), 0 5px);
   white-space: nowrap;
   flex: none;
@@ -4462,7 +4470,9 @@ button.reward-tray-row:hover {
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 22%;
+  transform: scale(1.1);
+  transform-origin: center 24%;
   border-radius: 6px;
 }
 .destiny-info {
@@ -4589,7 +4599,9 @@ button.reward-tray-row:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 24%;
+  transform: scale(1.08);
+  transform-origin: center 24%;
   border-radius: 50%;
   display: block;
 }
@@ -4637,7 +4649,7 @@ button.reward-tray-row:hover {
 }
 .arena-player-zone {
   justify-self: start;
-  margin-left: clamp(278px, 15.8vw, 312px);
+  margin-left: clamp(304px, 17.4vw, 336px);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -4663,35 +4675,54 @@ button.reward-tray-row:hover {
 }
 .spirit-actor {
   --suitc: var(--cup);
+  --sp-x: -126px;
   position: absolute;
+  left: 50%;
+  transform: translateX(calc(-50% + var(--sp-x)));
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: flex-end;
   will-change: transform;
+  animation: spiritBreath 5.2s ease-in-out infinite;
+}
+.spirit-actor::before {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 8%;
+  bottom: 16%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse 60% 58% at 50% 44%,
+    color-mix(in oklab, var(--suitc) 24%, rgba(242, 224, 178, 0.14)) 0%,
+    rgba(8, 14, 14, 0.24) 56%,
+    transparent 80%
+  );
+  pointer-events: none;
+  z-index: 0;
 }
 .spirit-actor.suit-sword { --suitc: var(--sword); }
 .spirit-actor.suit-cup { --suitc: var(--cup); }
 .spirit-actor.suit-wand { --suitc: var(--wand); }
 .spirit-actor.suit-coin { --suitc: var(--coin); }
 .spirit-main {
-  z-index: 2;
-  left: 50%;
-  margin-left: -206px;
-  bottom: 116px;
-}
-.spirit-comp {
-  z-index: 1;
+  z-index: 3;
+  --sp-x: -136px;
+  bottom: -10px;
 }
 .spirit-comp[data-player-actor="comp-0"] {
-  left: 50%;
-  margin-left: -252px;
-  bottom: 44px;
+  z-index: 2;
+  --sp-x: 186px;
+  bottom: -4px;
+  animation-delay: -1.8s;
 }
 .spirit-comp[data-player-actor="comp-1"] {
-  left: 50%;
-  margin-left: -228px;
-  bottom: 222px;
+  z-index: 1;
+  --sp-x: -254px;
+  bottom: -12px;
+  animation-delay: -3.4s;
 }
 .spirit-actor-img {
   position: relative;
@@ -4701,45 +4732,49 @@ button.reward-tray-row:hover {
   display: block;
   user-select: none;
   pointer-events: none;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 66%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 66%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 75%, rgba(0, 0, 0, 0.48) 83%, transparent 90%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 75%, rgba(0, 0, 0, 0.48) 83%, transparent 90%);
   transition: opacity 240ms ease, filter 240ms ease;
 }
 .spirit-main .spirit-actor-img {
-  height: 248px;
-  opacity: 0.56;
-  filter: blur(0.55px) saturate(0.86) brightness(0.84) drop-shadow(0 0 14px color-mix(in oklab, var(--suitc, var(--cup)) 38%, transparent));
+  height: 312px;
+  opacity: 0.86;
+  filter:
+    saturate(0.94)
+    brightness(1.04)
+    contrast(1.06)
+    drop-shadow(0 0 1.4px rgba(244, 228, 192, 0.68))
+    drop-shadow(0 0 12px color-mix(in oklab, var(--suitc, var(--cup)) 42%, transparent))
+    drop-shadow(0 6px 14px rgba(0, 0, 0, 0.68));
 }
 .spirit-comp .spirit-actor-img {
-  height: 174px;
-  opacity: 0.38;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 58%, transparent 100%);
-  filter: blur(0.85px) saturate(0.78) brightness(0.82);
+  height: 266px;
+  opacity: 0.78;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 75%, rgba(0, 0, 0, 0.48) 83%, transparent 90%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 75%, rgba(0, 0, 0, 0.48) 83%, transparent 90%);
+  filter:
+    saturate(0.92)
+    brightness(1.04)
+    contrast(1.05)
+    drop-shadow(0 0 1.3px rgba(240, 226, 192, 0.60))
+    drop-shadow(0 0 10px color-mix(in oklab, var(--suitc, var(--cup)) 38%, transparent))
+    drop-shadow(0 5px 12px rgba(0, 0, 0, 0.64));
+}
+.spirit-comp.is-resonant .spirit-actor-img {
+  opacity: 0.84;
 }
 .spirit-actor.flash .spirit-actor-img {
   animation: spiritFlashPulse 760ms ease-out;
 }
+@keyframes spiritBreath {
+  0%, 100% { transform: translateX(calc(-50% + var(--sp-x))) translateY(0px); }
+  50% { transform: translateX(calc(-50% + var(--sp-x))) translateY(-3px); }
+}
 @keyframes spiritFlashPulse {
   0% {
     opacity: 0.98;
-    filter: blur(0px) saturate(1.1) brightness(1.18) drop-shadow(0 0 18px color-mix(in oklab, var(--suitc, var(--cup)) 68%, transparent));
+    filter: saturate(1.12) brightness(1.24) contrast(1.08) drop-shadow(0 0 2px rgba(255, 244, 214, 0.85)) drop-shadow(0 0 20px color-mix(in oklab, var(--suitc, var(--cup)) 74%, transparent));
   }
-  100% {
-    opacity: 0.56;
-  }
-}
-.spirit-aura-ring {
-  position: absolute;
-  bottom: 10px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 78%;
-  height: 16px;
-  border-radius: 50%;
-  opacity: 0.36;
-  background: radial-gradient(ellipse at center, color-mix(in oklab, var(--suitc, var(--cup)) 42%, transparent) 0%, transparent 74%);
-  pointer-events: none;
 }
 .player-actor-fool {
   position: relative;
@@ -4995,9 +5030,19 @@ button.reward-tray-row:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   flex-shrink: 0;
-  padding: 0 276px;
+  padding: 0 270px;
+  position: relative;
+  z-index: 24;
+}
+.stage-alerts-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px 10px;
+  max-width: 100%;
 }
 .celestial-bar {
   display: flex;
@@ -5035,7 +5080,8 @@ button.reward-tray-row:hover {
 .affix-pill.suit-coin { --affixc: var(--coin); }
 .affix-pill b { color: var(--affixc); }
 
-.banners { display: flex; flex-direction: column; gap: 4px; align-items: center; min-height: 4px; }
+.banners { display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.banners:empty { display: none; }
 .banner {
   font-size: 12.5px;
   padding: 3px 14px;
@@ -5180,8 +5226,8 @@ button.reward-tray-row:hover {
   justify-content: center;
 }
 .enemies-arena[data-enemy-count="3"] .enemy-card-stage.enemy-monster-stage {
-  width: 376px;
-  height: 376px;
+  width: 352px;
+  height: 352px;
 }
 .enemies-arena.is-single-enemy .enemy-card-stage.enemy-monster-stage {
   width: 406px;
@@ -5644,25 +5690,25 @@ button.reward-tray-row:hover {
   overflow: visible;
 }
 .chatgpt-suit-bar {
-  position: absolute;
-  left: 50%;
-  bottom: 218px;
-  transform: translateX(-50%);
-  z-index: 44;
+  position: relative;
+  left: auto;
+  bottom: auto;
+  transform: none;
+  z-index: 25;
   padding: 1.5px;
   background: linear-gradient(135deg, rgba(244, 217, 138, 0.86) 0%, rgba(162, 128, 66, 0.56) 50%, rgba(238, 206, 134, 0.84) 100%);
   clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0 calc(100% - 9px), 0 9px);
-  filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.82));
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.72));
   white-space: nowrap;
-  max-width: calc(100vw - 540px);
-  transition: opacity 150ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  max-width: 100%;
+  align-self: center;
 }
 .chatgpt-suit-bar-inner {
   position: relative;
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  padding: 5px 13px 5px 14px;
+  padding: 4px 12px 4px 13px;
   background: linear-gradient(180deg, rgba(11, 16, 15, 0.98) 0%, rgba(7, 10, 10, 0.99) 100%);
   clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
 }
@@ -5687,11 +5733,6 @@ button.reward-tray-row:hover {
 .chatgpt-suit-bar-inner > * {
   position: relative;
   z-index: 1;
-}
-.hand-runway:has(.hand-slot:hover, .hand-slot.is-raised, .hand-slot.is-aiming, .card.in-hand:hover, .card.in-hand.selected, .card.in-hand.is-tilting) .chatgpt-suit-bar {
-  opacity: 0.16;
-  pointer-events: none;
-  transform: translateX(-50%) translateY(-10px);
 }
 .chatgpt-bar-label {
   display: inline-flex;
@@ -6256,29 +6297,32 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
 
 /* ---------- 1600×960 / 1280×720 三档分辨率适配 ---------- */
 @media (max-width: 1799px) {
-  .shrine-col.party-crest { left: 14px; width: 238px; }
-  .arena-duel-floor { gap: 10px; padding: 0 18px 30px 18px; }
-  .arena-player-zone { margin-left: clamp(246px, 15.6vw, 266px); }
-  .arena-actors-stage { min-height: 344px; width: 268px; }
-  .fool-actor-img { height: 344px; }
-  .fool-hud-wrap, .fool-hud { width: 204px; }
-  .spirit-main { margin-left: -162px; bottom: 94px; }
-  .spirit-main .spirit-actor-img { height: 204px; }
-  .spirit-comp[data-player-actor="comp-0"] { margin-left: -198px; bottom: 34px; }
-  .spirit-comp[data-player-actor="comp-1"] { margin-left: -182px; bottom: 182px; }
-  .spirit-comp .spirit-actor-img { height: 142px; }
+  .shrine-col.party-crest { left: 12px; width: 222px; gap: 4px; }
+  .shrine-main-card { padding: 4px 6px; gap: 5px; }
+  .shrine-portrait-frame { width: 54px; height: 54px; }
+  .comp-cell { padding: 3px 6px; gap: 2px; }
+  .stage-top-bar { padding: 0 240px; gap: 4px; }
+  .arena-duel-floor { gap: 10px; padding: 0 18px 46px 18px; }
+  .arena-player-zone { margin-left: clamp(264px, 16.8vw, 276px); }
+  .arena-actors-stage { min-height: 344px; width: 256px; }
+  .fool-actor-img { height: 340px; }
+  .fool-hud-wrap, .fool-hud { width: 200px; }
+  .spirit-main { --sp-x: -114px; bottom: -8px; }
+  .spirit-main .spirit-actor-img { height: 256px; }
+  .spirit-comp[data-player-actor="comp-0"] { --sp-x: 154px; bottom: -4px; }
+  .spirit-comp[data-player-actor="comp-1"] { --sp-x: -210px; bottom: -10px; }
+  .spirit-comp .spirit-actor-img { height: 218px; }
   .enemies-arena { gap: 10px; padding-right: clamp(10px, 1.4vw, 24px); }
   .enemies-arena[data-enemy-count="3"] { gap: 8px; padding-right: 10px; }
   .enemies-arena[data-enemy-count="2"] { gap: 22px; padding-right: clamp(56px, 7.5vw, 130px); }
   .enemies-arena.is-single-enemy { padding-right: clamp(118px, 14.5vw, 240px); }
-  .enemy-card-stage.enemy-monster-stage { width: 324px; height: 324px; }
-  .enemies-arena[data-enemy-count="3"] .enemy-card-stage.enemy-monster-stage { width: 316px; height: 316px; }
-  .enemies-arena.is-single-enemy .enemy-card-stage.enemy-monster-stage { width: 342px; height: 342px; }
-  .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 340px; height: 340px; }
-  .enemies-arena.is-single-enemy .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 352px; height: 352px; }
-  .enemy-entity.tier-boss .enemy-card-stage.enemy-monster-stage { width: 362px; height: 362px; }
+  .enemy-card-stage.enemy-monster-stage { width: 320px; height: 320px; }
+  .enemies-arena[data-enemy-count="3"] .enemy-card-stage.enemy-monster-stage { width: 288px; height: 288px; }
+  .enemies-arena.is-single-enemy .enemy-card-stage.enemy-monster-stage { width: 340px; height: 340px; }
+  .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 336px; height: 336px; }
+  .enemies-arena.is-single-enemy .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 350px; height: 350px; }
+  .enemy-entity.tier-boss .enemy-card-stage.enemy-monster-stage { width: 358px; height: 358px; }
   .enemies-arena[data-enemy-count="3"] .intent-twin-banner { max-width: 248px; padding: 4px 10px; }
-  .chatgpt-suit-bar { bottom: 198px; max-width: calc(100vw - 492px); }
   .chatgpt-suit-bar-inner { padding: 4px 10px 4px 11px; gap: 6px; }
   .chatgpt-suit-pill { padding: 2px 8px; font-size: 11.5px; }
   .bottom-deck { grid-template-columns: 236px minmax(0, 1fr) 236px; height: 152px; }
@@ -6311,7 +6355,7 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .ephem-relics .relic-name { display: none; }
   .ephem-relics .relic-chip { padding: 2px; }
   .map-wrap { grid-template-columns: 264px 1fr; }
-  .map-scroll { padding: 12px 12px; }
+  .map-scroll { padding: 18px 12px 12px; }
 }
 @media (max-width: 1399px), (max-height: 760px) {
   .screen-title { padding: 10px 18px; }
@@ -6340,25 +6384,26 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .codex-passives { gap: 6px; margin: 2px 0; }
   .passive-box { padding: 5px 7px; }
 
-  .map-legend { padding: 7px 9px; gap: 4px; }
-  .legend-title { font-size: 15px; }
-  .act-law-card { padding: 5px 8px; gap: 2px; }
-  .act-law-head { font-size: 12px; }
-  .act-law-detail { font-size: 11px; line-height: 1.32; }
-  .node-inspector-card { padding: 5px 8px; gap: 3px; }
-  .inspector-icon-wrap { width: 34px; height: 34px; }
-  .inspector-icon-img { width: 28px; height: 28px; }
-  .inspector-title { font-size: 13px; }
-  .inspector-desc, .inspector-affix-line { font-size: 11px; line-height: 1.28; }
-  .legend-grid { gap: 3px 5px; }
-  .legend-item { font-size: 11px; padding: 1px 5px; }
-  .legend-icon-img { width: 16px; height: 16px; }
-  .char-mini { gap: 4px; }
-  .mini-star { padding: 4px 7px; font-size: 11px; }
-  .mini-star-avatar { width: 30px; height: 30px; }
-  .mini-star-titles .small { font-size: 10.5px; line-height: 1.24; }
+  .map-legend { padding: 6px 8px; gap: 3px; }
+  .legend-title { font-size: 14.5px; }
+  .act-law-card { padding: 4px 7px; gap: 2px; }
+  .act-law-head { font-size: 11.5px; }
+  .act-law-detail { font-size: 10.5px; line-height: 1.28; }
+  .node-inspector-card { padding: 4px 7px; gap: 2px; }
+  .inspector-icon-wrap { width: 30px; height: 30px; }
+  .inspector-icon-img { width: 24px; height: 24px; }
+  .inspector-title { font-size: 12.5px; }
+  .inspector-desc, .inspector-affix-line { font-size: 10.5px; line-height: 1.24; }
+  .legend-grid { gap: 2px 4px; }
+  .legend-item { font-size: 10.5px; padding: 1px 4px; }
+  .legend-icon-img { width: 15px; height: 15px; }
+  .char-mini { gap: 3px; }
+  .mini-star { padding: 3px 6px; font-size: 10.5px; }
+  .mini-star-avatar { width: 28px; height: 28px; }
+  .mini-star-titles .small { font-size: 10px; line-height: 1.2; }
 
   .center-panel.node-scene-panel { margin: auto auto 14px auto; padding: 11px 18px; gap: 6px; max-height: calc(100vh - 62px); overflow-y: auto; }
+  .screen-hanged .center-panel.node-scene-panel { margin: auto auto 10px auto; padding: 9px 18px; gap: 5px; }
   .center-panel.node-scene-panel h2 { font-size: 19px; }
   .center-panel.node-scene-panel p { font-size: 12.5px; }
   .screen-altar .center-panel.wide.node-scene-panel {
@@ -6433,7 +6478,7 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
 
   .center-panel.wide.reward-stage-panel { max-width: 1256px; width: min(98vw, 1256px); padding: 8px 12px; gap: 5px; max-height: calc(100vh - 54px); }
   .reward-head-row h2 { font-size: 18px; }
-  .reward-stage-sections.has-side-sections { grid-template-columns: 750px minmax(0, 1fr); gap: 10px; }
+  .reward-stage-sections.has-side-sections { grid-template-columns: minmax(760px, 2.2fr) minmax(240px, 0.85fr); gap: 10px; }
   .reward-side-col { gap: 7px; }
   .reward-stage-section { padding: 7px 10px 8px; gap: 5px; }
   .reward-inline-cards { gap: 12px; padding: 2px 2px; }
@@ -6511,46 +6556,48 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .rune-chip { padding: 2px 8px 2px 4px; font-size: 11px; }
   .top-btn { padding: 3px 8px; font-size: 11.5px; height: 26px; }
   .combat-mid { padding: 4px 10px 0; }
-  .shrine-col.party-crest { left: 10px; width: 214px; gap: 4px; }
-  .shrine-main-card { padding: 4px 6px; gap: 5px; }
-  .shrine-portrait-frame { width: 54px; height: 54px; }
-  .comp-cell { padding: 3px 6px; gap: 2px; }
-  .comp-avatar { width: 28px; height: 28px; }
-  .stage-top-bar { padding: 0 12px 0 228px; }
-  .arena-duel-floor { grid-template-columns: auto minmax(0, 1fr); gap: 6px; padding: 0 6px 26px 10px; }
-  .arena-player-zone { margin-left: clamp(220px, 17.4vw, 232px); }
-  .arena-actors-stage { min-height: 274px; width: 214px; }
-  .fool-actor-img { height: 274px; }
-  .spirit-main { margin-left: -124px; bottom: 72px; }
-  .spirit-main .spirit-actor-img { height: 158px; }
-  .spirit-comp[data-player-actor="comp-0"] { margin-left: -144px; bottom: 24px; }
-  .spirit-comp[data-player-actor="comp-1"] { margin-left: -118px; bottom: 114px; }
-  .spirit-comp .spirit-actor-img { height: 102px; }
+  .shrine-col.party-crest { left: 8px; width: 186px; gap: 3px; }
+  .shrine-main-card { padding: 3px 5px; gap: 4px; }
+  .shrine-portrait-frame { width: 44px; height: 44px; }
+  .destiny-passive, .comp-summary { font-size: 9.5px; line-height: 1.18; }
+  .comp-cell { padding: 2px 5px; gap: 1px; }
+  .comp-avatar { width: 25px; height: 25px; }
+  .stage-top-bar { padding: 0 12px 0 200px; gap: 3px; }
+  .stage-alerts-row { gap: 4px 8px; }
+  .celestial-pill, .affix-pill { padding: 2px 10px; font-size: 11.5px; }
+  .arena-duel-floor { grid-template-columns: auto minmax(0, 1fr); gap: 6px; padding: 0 6px 40px 8px; }
+  .arena-player-zone { margin-left: 242px; }
+  .arena-actors-stage { min-height: 264px; width: 204px; }
+  .fool-actor-img { height: 264px; }
+  .spirit-main { --sp-x: -78px; bottom: -6px; }
+  .spirit-main .spirit-actor-img { height: 196px; }
+  .spirit-comp[data-player-actor="comp-0"] { --sp-x: 126px; bottom: -2px; }
+  .spirit-comp[data-player-actor="comp-1"] { --sp-x: -154px; bottom: -16px; }
+  .spirit-comp .spirit-actor-img { height: 162px; }
   .enemies-arena { gap: 6px; padding-right: 4px; }
-  .enemies-arena[data-enemy-count="3"] { gap: 8px; padding-right: 0; }
+  .enemies-arena[data-enemy-count="3"] { gap: 6px; padding-right: 0; }
   .enemies-arena[data-enemy-count="2"] { gap: 18px; padding-right: clamp(36px, 5.8vw, 84px); }
   .enemies-arena.is-single-enemy { padding-right: clamp(78px, 12.5vw, 172px); }
-  .fool-hud-wrap, .fool-hud { width: 192px; }
+  .fool-hud-wrap, .fool-hud { width: 176px; }
   .fool-pedestal-emblem { width: 64px; height: 52px; }
-  .fool-hud { padding: 5px 8px; gap: 3px; }
+  .fool-hud { padding: 4px 7px; gap: 3px; }
   .enemy-entity { gap: 2px; }
-  .enemy-card-stage.enemy-monster-stage { width: 260px; height: 260px; }
-  .enemies-arena[data-enemy-count="3"] .enemy-card-stage.enemy-monster-stage { width: 252px; height: 252px; }
-  .enemies-arena.is-single-enemy .enemy-card-stage.enemy-monster-stage { width: 274px; height: 274px; }
-  .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 272px; height: 272px; }
-  .enemies-arena.is-single-enemy .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 280px; height: 280px; }
-  .enemy-entity.tier-boss .enemy-card-stage.enemy-monster-stage { width: 288px; height: 288px; }
+  .enemy-card-stage.enemy-monster-stage { width: 254px; height: 254px; }
+  .enemies-arena[data-enemy-count="3"] .enemy-card-stage.enemy-monster-stage { width: 226px; height: 226px; }
+  .enemies-arena.is-single-enemy .enemy-card-stage.enemy-monster-stage { width: 270px; height: 270px; }
+  .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 268px; height: 268px; }
+  .enemies-arena.is-single-enemy .enemy-entity.tier-elite .enemy-card-stage.enemy-monster-stage { width: 276px; height: 276px; }
+  .enemy-entity.tier-boss .enemy-card-stage.enemy-monster-stage { width: 276px; height: 276px; }
   .enemies-arena[data-enemy-count="3"] .intent-twin-banner { max-width: 220px; padding: 3px 9px; font-size: 11.5px; }
   .intent-val { font-size: 18px; }
-  .enemy-vitals-wrap { width: 176px; margin-top: -5px; }
-  .enemies-arena[data-enemy-count="3"] .enemy-vitals-wrap { width: 170px; }
-  .enemy-entity.tier-boss .enemy-vitals-wrap { width: 196px; }
-  .chatgpt-suit-bar { bottom: 176px; max-width: calc(100vw - 440px); }
-  .chatgpt-suit-bar-inner { padding: 4px 9px 4px 10px; gap: 5px; }
+  .enemy-vitals-wrap { width: 174px; margin-top: -5px; }
+  .enemies-arena[data-enemy-count="3"] .enemy-vitals-wrap { width: 168px; }
+  .enemy-entity.tier-boss .enemy-vitals-wrap { width: 194px; }
+  .chatgpt-suit-bar-inner { padding: 3px 9px 3px 10px; gap: 5px; }
   .chatgpt-bar-label { font-size: 11px; gap: 4px; }
-  .chatgpt-suit-pill { padding: 2px 7px; font-size: 11px; gap: 3px; }
-  .hand .card .s2-desc-box { padding: 1px 6px 6px; }
-  .hand .card .s2-desc { font-size: 9.5px; line-height: 1.18; }
+  .chatgpt-suit-pill { padding: 1.5px 7px; font-size: 11px; gap: 3px; }
+  .hand .card .s2-desc-box { padding: 1px 6px 7px; }
+  .hand .card .s2-desc { font-size: 9.5px; line-height: 1.15; }
 
   .bottom-deck { grid-template-columns: 210px minmax(0, 1fr) 210px; padding: 0 14px 8px; height: 136px; }
   .pile-stack { width: 52px; height: 70px; }
@@ -6567,10 +6614,15 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .hand-slot > .card.in-hand {
     transform: translateX(var(--push-x, 0px)) translateY(calc(var(--fan-y, 0px) * 0.3 + 5px)) rotate(var(--fan-rot, 0deg)) scale(0.68);
   }
-  .hand-slot.is-raised > .card.in-hand:not(.is-special-holo),
+  .hand-slot.is-raised > .card.in-hand:not(.is-special-holo) {
+    transform: translateX(0px) translateY(-6px) rotate(0deg) scale(0.86);
+  }
+  .hand-slot:first-child.is-raised > .card.in-hand:not(.is-special-holo) {
+    transform: translateX(36px) translateY(-6px) rotate(0deg) scale(0.86);
+  }
   .hand-slot.is-aiming > .card.in-hand:not(.is-special-holo),
   .card.in-hand.selected:not(.is-special-holo) {
-    transform: translateX(0px) translateY(-22px) rotate(0deg) scale(1.04);
+    transform: translateX(0px) translateY(-14px) rotate(0deg) scale(0.92);
   }
 }
 @media (max-width: 1399px) and (prefers-reduced-motion: no-preference), (max-height: 760px) and (prefers-reduced-motion: no-preference) {
@@ -6581,7 +6633,10 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .hand-slot.is-aiming > .card.in-hand.is-special-holo,
   .card.in-hand.is-special-holo.selected,
   .card.in-hand.is-special-holo.is-tilting {
-    transform: perspective(760px) translateX(0px) translateY(-22px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) rotate(0deg) scale(1.04);
+    transform: perspective(760px) translateX(0px) translateY(-6px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) rotate(0deg) scale(0.86);
+  }
+  .hand-slot:first-child.is-raised > .card.in-hand.is-special-holo {
+    transform: perspective(760px) translateX(36px) translateY(-6px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) rotate(0deg) scale(0.86);
   }
 }
 @media (max-width: 980px) {
@@ -6605,7 +6660,7 @@ img.img-fade-pending {
   .map-node.avail .node-icon-shell, .map-line.avail-path, .map-line.preview-path,
   .map-fool-badge, .map-start-plinth, .end-turn-wrap.is-no-moves:not(:disabled) .end-turn-frame,
   .card.upgraded .up-forge-filigree::after,
-  .relic-chip.flash, .shrine-main-card.flash, .comp-cell.flash, .spirit-actor.flash .spirit-actor-img, .banner.forbid.is-pulsing { animation: none; }
+  .relic-chip.flash, .shrine-main-card.flash, .comp-cell.flash, .spirit-actor, .spirit-actor.flash .spirit-actor-img, .banner.forbid.is-pulsing { animation: none; }
   .map-fool-badge { transform: none; }
   .char-panel:hover .char-art-img,
   .pickable:hover,

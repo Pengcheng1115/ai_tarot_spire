@@ -2191,7 +2191,10 @@ function renderCombat(): Child {
 
   const shrineCol = h('aside', { class: 'shrine-col party-crest', 'aria-label': '星魂编队与伴星' }, mainShrine, compCells);
 
-  const spiritsStage = h('div', { class: 'arena-spirits-stage' },
+  const spiritsStage = h('div', {
+    class: 'arena-spirits-stage',
+    'data-spirit-count': String(1 + m.r.companions.length),
+  },
     m.r.companions.map((comp, idx) => {
       const ch = db.charById.get(comp.id)!;
       return h('div', {
@@ -2199,13 +2202,12 @@ function renderCombat(): Child {
         'data-player-actor': `comp-${idx}`,
         title: `伴星 · ${ch.name}（${ch.arcana}）\n${comp.resonance ? ch.resonance_upgrade.text : ch.companion_passive.text}`,
       },
-        h('div', { class: 'spirit-aura-ring', 'aria-hidden': 'true' }),
         h('img', {
           class: 'spirit-actor-img',
           src: resolveCharCutoutArt(ch.id),
           alt: `${ch.name} 伴星透明立绘`,
-          width: 80,
-          height: 106,
+          width: 448,
+          height: 600,
           decoding: 'async',
           draggable: 'false',
         }),
@@ -2216,13 +2218,12 @@ function renderCombat(): Child {
       'data-player-actor': 'main',
       title: `主命星魂 · ${main.name}（${main.arcana}）\n${main.main_passive.name ?? ''}：${main.main_passive.text}`,
     },
-      h('div', { class: 'spirit-aura-ring', 'aria-hidden': 'true' }),
       h('img', {
         class: 'spirit-actor-img',
         src: resolveCharCutoutArt(main.id),
         alt: `${main.name} 主命星魂透明立绘`,
-        width: 112,
-        height: 148,
+        width: 448,
+        height: 600,
         decoding: 'async',
         draggable: 'false',
       }),
@@ -2301,10 +2302,17 @@ function renderCombat(): Child {
     ));
   }
 
+  const chatgptBar = renderChatgptSuitBar(c);
   const combatMid = h('div', { class: 'combat-mid' },
     shrineCol,
     h('section', { class: 'center-stage', 'aria-label': '开放星坛对阵舞台' },
-      h('div', { class: 'stage-top-bar' }, celestialBar, h('div', { class: 'banners' }, banners)),
+      h('div', { class: 'stage-top-bar' },
+        h('div', { class: 'stage-alerts-row' },
+          celestialBar,
+          banners.length ? h('div', { class: 'banners' }, banners) : null,
+        ),
+        chatgptBar,
+      ),
       h('div', { class: 'arena-duel-floor' },
         h('div', { class: 'arena-player-zone' }, foolHud),
         h('div', {
@@ -2430,10 +2438,9 @@ function renderCombat(): Child {
         h('kbd', { class: 'hotkey-cap', 'aria-hidden': 'true' }, 'E'),
       )));
 
-  const chatgptBar = renderChatgptSuitBar(c);
   const bottomDeck = h('footer', { class: 'bottom-deck', 'aria-label': '牌桌操控区' },
     h('div', { class: 'deck-left-hub' }, drawPileBtn, energyOrb),
-    h('section', { class: 'hand-runway', 'aria-label': '手牌区' }, chatgptBar, hand),
+    h('section', { class: 'hand-runway', 'aria-label': '手牌区' }, hand),
     h('div', { class: 'deck-right-hub' }, rightPiles, chainCompass, endTurnBtn),
   );
 
@@ -2602,7 +2609,7 @@ function enemyView(c: Combat, en: EnemyState): HTMLElement {
 }
 
 function renderChatgptSuitBar(c: Combat): HTMLElement | null {
-  if (!isChatgptFirstCardActive(c)) return null;
+  if (S.targeting || !isChatgptFirstCardActive(c)) return null;
   const forbid = c.s.forbid;
   if (S.chatgptSuitPick !== 'auto' && S.chatgptSuitPick === forbid) {
     S.chatgptSuitPick = 'auto';
@@ -3582,7 +3589,7 @@ function renderAltar(): Child {
       h('h2', {}, 'V 教皇 · 星坛'),
       h('p', { class: 'dim' }, `星坛上陈列着 ${main.name} 的角色牌（你还没有的）。${m.allowCharRare() ? '' : '稀有角色牌第 2 幕 Boss 后才会出现。'}`),
       tradeBanner,
-      items.length ? h('div', { class: 'rw-cards altar-cards' }, items.map((it) => h('div', { class: `shop-item${it.sold ? ' sold' : ''}` }, cardView(it.id, { price: it.price }),
+      items.length ? h('div', { class: 'rw-cards altar-cards' }, items.map((it) => h('div', { class: `shop-item${it.sold ? ' sold' : ''}` }, cardView(it.id),
         h('button', {
           type: 'button',
           class: 'btn sm', disabled: it.sold || m.r.gold < it.price, onclick: () => {
@@ -3691,8 +3698,9 @@ function renderEnding(): Child {
     h('h2', {}, title),
     nodeArcanaFrame(k === 'true' ? MAJOR_ARCANA_ART_PATHS.major_00_fool : MAJOR_ARCANA_ART_PATHS.major_21_world, '大阿卡纳结局插画'),
     h('p', { class: 'ev-text' }, text),
-    h('div', { class: 'rw-note' }, `主命：${main.name}；伴星：${m.r.companions.map((c) => db.charById.get(c.id)!.name).join('、') || '无'}；逆位等级 ${m.r.ascension}`),
-    h('div', { class: 'rw-note' }, `牌组 ${m.r.deck.length} 张；铭章 ${m.r.relics.length} 个；击败 Boss ${m.r.bossesBeaten} 个；获得传说牌：${m.r.legendsDropped.map((id) => db.card(id).name).join('、') || '无'}`),
+    h('div', { class: 'rw-note' }, `主命：${main.name} ｜ 伴星：${m.r.companions.map((c) => db.charById.get(c.id)!.name).join('、') || '无'} ｜ 逆位等级 ${m.r.ascension}`),
+    h('div', { class: 'rw-note' }, `牌组 ${m.r.deck.length} 张 ｜ 铭章 ${m.r.relics.length} 个 ｜ 击败 Boss ${m.r.bossesBeaten} 个`),
+    h('div', { class: 'rw-note' }, `获得传说牌：${m.r.legendsDropped.map((id) => db.card(id).name).join('、') || '无'}`),
     k !== 'dead' && m.r.ascension < 10 ? h('div', { class: 'rw-note' }, `已解锁逆位等级 ${m.r.ascension + 1}`) : null,
     h('div', { class: 'row' },
       h('button', { type: 'button', class: 'btn', onclick: () => { sfx.playClick(); showDeck(); } }, '查看最终牌组'),
