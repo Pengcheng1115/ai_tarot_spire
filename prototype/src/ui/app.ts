@@ -2815,10 +2815,11 @@ function renderReward(): Child {
   const t = S.rewardTaken;
   const meta = S.meta!;
   const relicDef = b.relic ? db.relicById.get(b.relic) : null;
-  const sections: Child[] = [];
+  let primarySection: Child | null = null;
+  const sideSections: Child[] = [];
 
   if (b.cardChoices.length) {
-    sections.push(h('section', { class: `reward-stage-section${t.card ? ' is-done' : ''}` },
+    primarySection = h('section', { class: `reward-stage-section is-primary-choices${t.card ? ' is-done' : ''}` },
       h('div', { class: 'reward-sec-head' },
         h('div', { class: 'reward-sec-title' },
           useIcon('icon-cardback', 'tray-ico', 15, 15),
@@ -2858,15 +2859,15 @@ function renderReward(): Child {
                 },
               },
                 isCharCard ? h('span', { class: 'reward-char-tag' }, '专属角色牌') : null,
-                cardView(id, { up }));
+                h('div', { class: 'reward-card-scale-box' }, cardView(id, { up })));
             }))
         : null,
-    ));
+    );
   }
 
   if (b.extraCards.length) {
     const remainingExtras = b.extraCards.filter((id) => !t.extras.has(id));
-    sections.push(h('section', { class: `reward-stage-section is-purify${remainingExtras.length === 0 ? ' is-done' : ''}` },
+    sideSections.push(h('section', { class: `reward-stage-section is-purify${remainingExtras.length === 0 ? ' is-done' : ''}` },
       h('div', { class: 'reward-sec-head' },
         h('div', { class: 'reward-sec-title' },
           useIcon('icon-celestial', 'tray-ico', 15, 15),
@@ -2898,7 +2899,7 @@ function renderReward(): Child {
                   (e.currentTarget as HTMLElement).click();
                 }
               },
-            }, cardView(id))))
+            }, h('div', { class: 'reward-card-scale-box is-extra' }, cardView(id)))))
         : null,
     ));
   }
@@ -2907,7 +2908,7 @@ function renderReward(): Child {
     m.ensureRuneSlots();
     const full = !m.r.runes.includes(null);
     const runeDef = db.runeById.get(b.rune)!;
-    sections.push(h('section', { class: `reward-stage-section is-rune${t.rune ? ' is-done' : ''}` },
+    sideSections.push(h('section', { class: `reward-stage-section is-rune${t.rune ? ' is-done' : ''}` },
       h('div', { class: 'reward-sec-head' },
         h('div', { class: 'reward-sec-title' },
           h('img', { class: 'rune-chip-img', src: resolveRuneArt(b.rune), alt: '', width: 20, height: 20, decoding: 'async', draggable: 'false' }),
@@ -2960,7 +2961,7 @@ function renderReward(): Child {
   }
 
   if (b.relicChoices.length) {
-    sections.push(h('section', { class: `reward-stage-section is-boss-relic${t.bossRelic ? ' is-done' : ''}` },
+    sideSections.push(h('section', { class: `reward-stage-section is-boss-relic${t.bossRelic ? ' is-done' : ''}` },
       h('div', { class: 'reward-sec-head' },
         h('div', { class: 'reward-sec-title' },
           useIcon('icon-celestial', 'tray-ico', 15, 15),
@@ -2999,28 +3000,36 @@ function renderReward(): Child {
     ));
   }
 
+  const hasBothSides = Boolean(primarySection && sideSections.length > 0);
+  const hasAnySection = Boolean(primarySection || sideSections.length > 0);
+  const stageContent = hasBothSides
+    ? [primarySection, h('div', { class: 'reward-side-col' }, sideSections)]
+    : [primarySection, ...sideSections].filter(Boolean);
+
   return [topbar(), h('div', { class: 'reward-triumph-halo', 'aria-hidden': 'true' }), h('div', { class: 'center-panel wide reward-stage-panel' },
-    h('h2', {}, meta.tier === 'boss' ? 'Boss 战利品 · 凯旋' : meta.tier === 'elite' ? '精英战利品 · 凯旋' : '战利品 · 凯旋'),
-    h('div', { class: 'reward-summary-bar' },
-      h('span', { class: 'auto-gold-chip num' },
-        hudIconImg(HUD_ICON_PATHS.stardust, 'hud-ico-img', 16),
-        `已自动收入 +${b.gold} 星尘`),
-      relicDef ? h('button', {
-        type: 'button',
-        class: 'auto-relic-chip',
-        title: `${relicDef.name}\n${relicDef.text}`,
-        onclick: () => {
-          sfx.playClick();
-          const close = modal(`已获得铭章 · ${relicDef.name}`, h('div', { class: 'row' }, relicCard(b.relic!)), [{ label: '关闭', primary: true, onClick: () => close() }]);
+    h('div', { class: 'reward-head-row' },
+      h('h2', {}, meta.tier === 'boss' ? 'Boss 战利品 · 凯旋' : meta.tier === 'elite' ? '精英战利品 · 凯旋' : '战利品 · 凯旋'),
+      h('div', { class: 'reward-summary-bar' },
+        h('span', { class: 'auto-gold-chip num' },
+          hudIconImg(HUD_ICON_PATHS.stardust, 'hud-ico-img', 16),
+          `已自动收入 +${b.gold} 星尘`),
+        relicDef ? h('button', {
+          type: 'button',
+          class: 'auto-relic-chip',
+          title: `${relicDef.name}\n${relicDef.text}`,
+          onclick: () => {
+            sfx.playClick();
+            const close = modal(`已获得铭章 · ${relicDef.name}`, h('div', { class: 'row' }, relicCard(b.relic!)), [{ label: '关闭', primary: true, onClick: () => close() }]);
+          },
         },
-      },
-        h('img', { class: 'relic-chip-img', src: resolveRelicArt(b.relic!), alt: '', width: 20, height: 20, decoding: 'async', draggable: 'false' }),
-        `已收入铭章 · ${relicDef.name}`) : null,
-      h('button', {
-        type: 'button',
-        class: 'btn ghost sm',
-        onclick: () => { sfx.playClick(); showDeck(); },
-      }, hudIconImg(HUD_ICON_PATHS.deck_back, 'hud-ico-img', 14), `查看当前牌组 (${m.r.deck.length})`),
+          h('img', { class: 'relic-chip-img', src: resolveRelicArt(b.relic!), alt: '', width: 20, height: 20, decoding: 'async', draggable: 'false' }),
+          `已收入铭章 · ${relicDef.name}`) : null,
+        h('button', {
+          type: 'button',
+          class: 'btn ghost sm',
+          onclick: () => { sfx.playClick(); showDeck(); },
+        }, hudIconImg(HUD_ICON_PATHS.deck_back, 'hud-ico-img', 14), `查看当前牌组 (${m.r.deck.length})`),
+      ),
     ),
     b.notes.length ? h('div', { class: 'reward-notes' }, b.notes.map((n) => {
       const isChar = n.includes('角色牌');
@@ -3029,7 +3038,9 @@ function renderReward(): Child {
         useIcon(isChar ? 'icon-forge-star' : 'icon-celestial', 'rw-note-ico', 13, 13),
         h('span', {}, n));
     })) : null,
-    sections.length ? h('div', { class: 'reward-stage-sections' }, sections) : h('p', { class: 'dim small' }, '本场没有额外待领战利品。'),
+    hasAnySection
+      ? h('div', { class: `reward-stage-sections${hasBothSides ? ' has-side-sections' : ''}` }, stageContent)
+      : h('p', { class: 'dim small' }, '本场没有额外待领战利品。'),
     h('button', { type: 'button', class: 'btn primary lg reward-continue-btn', onclick: () => { sfx.playClick(); afterReward(); } }, '继续旅程'),
   )];
 }

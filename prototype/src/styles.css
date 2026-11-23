@@ -3508,30 +3508,51 @@ button.oct-wrap {
     radial-gradient(ellipse 62% 54% at 50% 48%, rgba(214, 178, 103, 0.22) 0%, rgba(99, 216, 203, 0.08) 44%, transparent 78%),
     radial-gradient(ellipse 30% 78% at 50% 34%, rgba(242, 213, 144, 0.14) 0%, transparent 72%);
 }
-.reward-stage-panel {
+.center-panel.wide.reward-stage-panel {
   position: relative;
   z-index: 2;
-  max-width: 1240px;
-  width: min(94vw, 1240px);
+  max-width: 1420px;
+  width: min(96vw, 1420px);
   margin: auto;
-  max-height: calc(100vh - 68px);
+  max-height: calc(100vh - 58px);
   overflow-y: auto;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 16px 26px;
+  gap: 8px;
+  padding: 14px 22px;
   background:
     radial-gradient(ellipse 68% 48% at 50% 34%, rgba(64, 50, 20, 0.34) 0%, rgba(14, 21, 19, 0.94) 64%, rgba(9, 13, 13, 0.98) 100%);
   box-shadow: 0 28px 68px rgba(0, 0, 0, 0.8), 0 0 64px rgba(214, 178, 103, 0.16);
 }
+.reward-head-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.reward-head-row h2 {
+  margin: 0;
+  font-size: 22px;
+}
 .reward-stage-sections {
   width: 100%;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  display: flex;
+  flex-direction: column;
   gap: 10px;
 }
-.reward-stage-section:first-child {
-  grid-column: 1 / -1;
+.reward-stage-sections.has-side-sections {
+  display: grid;
+  grid-template-columns: minmax(790px, 1.85fr) minmax(300px, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+.reward-side-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
 }
 .reward-stage-section {
   position: relative;
@@ -3539,21 +3560,56 @@ button.oct-wrap {
     radial-gradient(ellipse 46% 90% at 50% 42%, rgba(242, 213, 144, 0.12) 0%, rgba(28, 34, 26, 0.74) 48%, rgba(11, 17, 16, 0.88) 100%);
   border: 1px solid rgba(214, 178, 103, 0.34);
   border-radius: 12px;
-  padding: 10px 15px 12px;
+  padding: 10px 14px 12px;
   display: flex;
   flex-direction: column;
   gap: 7px;
+  justify-content: center;
 }
 .reward-inline-cards {
-  gap: 20px;
-  padding: 6px 8px;
+  gap: 16px;
+  padding: 4px 4px;
+}
+.reward-stage-section.is-primary-choices .reward-inline-cards {
+  flex-wrap: nowrap;
+  align-items: flex-end;
 }
 .reward-pick-card {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
+}
+.reward-card-scale-box {
+  --rw-scale: 1.64;
+  width: calc(150px * var(--rw-scale));
+  height: calc(214px * var(--rw-scale));
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.reward-card-scale-box.is-extra {
+  --rw-scale: 1.24;
+}
+.reward-card-scale-box > .card {
+  width: 150px;
+  height: 214px;
+  flex-shrink: 0;
+  transform: scale(var(--rw-scale));
+  transform-origin: center center;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+.reward-pick-card:hover .reward-card-scale-box > .card {
+  transform: translateY(-4px) scale(calc(var(--rw-scale) * 1.03));
+}
+@media (max-width: 1799px) {
+  .center-panel.wide.reward-stage-panel { max-width: 1360px; width: min(97vw, 1360px); }
+  .reward-stage-sections.has-side-sections { grid-template-columns: minmax(770px, 1.85fr) minmax(290px, 1fr); }
+  .reward-card-scale-box { --rw-scale: 1.60; }
+  .reward-card-scale-box.is-extra { --rw-scale: 1.18; }
 }
 .reward-char-tag {
   padding: 2px 11px;
@@ -3568,16 +3624,6 @@ button.oct-wrap {
 }
 .reward-pick-card.is-char-reward .card {
   box-shadow: 0 0 26px rgba(242, 213, 144, 0.28);
-}
-@media (min-width: 1440px) {
-  .reward-stage-panel .reward-pick-card > .card {
-    transform: scale(1.06);
-    transform-origin: center center;
-    margin: 8px 10px;
-  }
-  .reward-stage-panel .reward-pick-card:hover > .card {
-    transform: translateY(-4px) scale(1.09);
-  }
 }
 .reward-sec-head {
   display: flex;
@@ -6314,20 +6360,16 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .altar-cards .card .s2-type-bar { height: 13px; margin: -6px 6px 1px; }
   .altar-cards .card .s2-desc { font-size: 9px; line-height: 1.16; }
 
-  .reward-stage-panel { padding: 9px 16px; gap: 6px; max-height: calc(100vh - 56px); }
-  .reward-stage-panel h2 { font-size: 19px; margin-bottom: 0; }
-  .reward-stage-sections { gap: 7px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
-  .reward-stage-section { padding: 7px 11px 9px; gap: 5px; }
-  .reward-inline-cards { gap: 14px; padding: 2px 4px; }
-  .reward-stage-panel .card { width: 124px; height: 176px; }
-  .reward-stage-panel .card .s1-top { height: 20px; padding: 2px 4px 1px; }
-  .reward-stage-panel .card .s2-name-bar { height: 16px; margin: 1px 4px 2px; }
-  .reward-stage-panel .card .s2-name { font-size: 9.5px; }
-  .reward-stage-panel .card .s2-art-frame { height: 74px; margin: 0 4px; }
-  .reward-stage-panel .card .s2-type-bar { height: 13px; margin: -6px 6px 1px; }
-  .reward-stage-panel .card .s2-desc { font-size: 9px; line-height: 1.16; }
-  .reward-stage-panel .info-card { width: 224px; padding: 7px 9px; }
-  .reward-continue-btn { margin-top: 0; padding: 8px 20px; }
+  .center-panel.wide.reward-stage-panel { max-width: 1256px; width: min(98vw, 1256px); padding: 8px 12px; gap: 5px; max-height: calc(100vh - 54px); }
+  .reward-head-row h2 { font-size: 18px; }
+  .reward-stage-sections.has-side-sections { grid-template-columns: 750px minmax(0, 1fr); gap: 10px; }
+  .reward-side-col { gap: 7px; }
+  .reward-stage-section { padding: 7px 10px 8px; gap: 5px; }
+  .reward-inline-cards { gap: 12px; padding: 2px 2px; }
+  .reward-card-scale-box { --rw-scale: 1.56; }
+  .reward-card-scale-box.is-extra { --rw-scale: 1.12; }
+  .reward-stage-panel .info-card { width: 100%; max-width: 380px; padding: 6px 9px; }
+  .reward-continue-btn { margin-top: 0; padding: 7px 20px; }
 
   .select-wrap { padding: 8px 14px; gap: 6px; }
   .select-wrap.is-stage-layout { padding: 8px 18px 10px; gap: 6px; }
