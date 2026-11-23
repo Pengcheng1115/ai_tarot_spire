@@ -27,6 +27,7 @@ import type { Child } from './dom';
 import { buildUpgradeDiffChips, cardView, INTENT_SVG, relicCard, relicChip, runeCard, setCardInspectSuppressed, setPreviewModeInspect, suitBadge, updateCardLiveDesc } from './cards';
 import * as sfx from './sfx';
 import { MAJOR_ARCANA_ART_PATHS, resolveEnemyArt } from '../engine/card_art_registry';
+import { resolveCharAvatarArt } from './media';
 import {
   animateFateFlip,
   bindHandInteractions,
@@ -1092,6 +1093,21 @@ function charPortraitImg(id: string, cls: string, opts: { w: number; h: number; 
   return h('img', props);
 }
 
+function charAvatarImg(id: string, cls: string, opts: { w: number; h: number; priority?: 'high' | 'low' }): HTMLElement {
+  const ch = db.charById.get(id)!;
+  const props: Record<string, any> = {
+    class: cls,
+    src: resolveCharAvatarArt(id),
+    alt: `${ch.name} · ${ch.arcana} 头像`,
+    width: opts.w,
+    height: opts.h,
+    decoding: 'async',
+    draggable: 'false',
+  };
+  if (opts.priority) props.fetchpriority = opts.priority;
+  return h('img', props);
+}
+
 function charCard(id: string, mode: 'main' | 'companion'): HTMLElement {
   const ch = db.charById.get(id)!;
   const main = S.m ? db.charById.get(S.m.r.mainId) : null;
@@ -1367,7 +1383,7 @@ function renderSelectMain(): Child {
       onpointerenter: () => setFocus(id),
       onclick: () => { sfx.playClick(); setFocus(id); },
     },
-      h('div', { class: 'char-tile-thumb' }, charPortraitImg(id, 'char-tile-img', { w: 84, h: 112 })),
+      h('div', { class: 'char-tile-thumb' }, charAvatarImg(id, 'char-tile-img', { w: 66, h: 66 })),
       h('div', { class: 'char-tile-meta' },
         h('div', { class: 'char-tile-name' }, suitBadge(ch.suit, 'sm'), h('span', {}, ch.name)),
         h('div', { class: 'char-tile-arcana' }, `${ch.arcana} · ${SUIT_NAME[ch.suit]}`),
@@ -1745,7 +1761,7 @@ function companionsMini(): Child {
     h('div', { class: `mini-star main suit-${main.suit}` },
       h('div', { class: 'mini-star-head' },
         h('span', { class: 'mini-star-avatar' },
-          h('img', { src: resolveCharCutoutArt(main.id), alt: main.name, width: 32, height: 42, decoding: 'async', draggable: 'false' })),
+          h('img', { src: resolveCharAvatarArt(main.id), alt: main.name, width: 36, height: 36, decoding: 'async', draggable: 'false' })),
         h('div', { class: 'mini-star-titles' },
           h('div', { class: 'mini-star-name' }, suitBadge(main.suit, 'sm'), h('b', {}, `主命 ${main.name}`)),
           h('div', { class: 'small' }, main.main_passive.text),
@@ -1768,7 +1784,7 @@ function companionsMini(): Child {
       return h('div', { class: `mini-star suit-${ch.suit}` },
         h('div', { class: 'mini-star-head' },
           h('span', { class: 'mini-star-avatar' },
-            h('img', { src: resolveCharCutoutArt(ch.id), alt: ch.name, width: 32, height: 42, decoding: 'async', draggable: 'false' })),
+            h('img', { src: resolveCharAvatarArt(ch.id), alt: ch.name, width: 36, height: 36, decoding: 'async', draggable: 'false' })),
           h('div', { class: 'mini-star-titles' },
             h('div', { class: 'mini-star-name' }, suitBadge(ch.suit, 'sm'), h('b', {}, `伴星 ${ch.name}${c.resonance ? '（共鸣）' : ''}`)),
             h('div', { class: 'small' }, c.resonance ? ch.resonance_upgrade.text : `${ch.companion_passive.text}（${SUIT_NAME[ch.suit]}敌人净化需求 -1）`),
@@ -2098,7 +2114,7 @@ function renderCombat(): Child {
   // 2. 左上角紧凑星魂编队徽记（主命 54×72 + 双伴星） + 左侧「0 · 愚者」全身立绘与悬浮星魂
   const mainShrine = octPanel('shrine-main-wrap', '', `shrine-main-card suit-${main.suit}${flashes.has(`main:${main.id}`) ? ' flash' : ''}`,
     h('div', { class: 'shrine-portrait-frame' },
-      charPortraitImg(main.id, 'shrine-portrait-img', { w: 54, h: 72, priority: 'high' })),
+      charAvatarImg(main.id, 'shrine-portrait-img', { w: 64, h: 64, priority: 'high' })),
     h('div', { class: 'destiny-info' },
       h('div', { class: 'destiny-kicker' }, `主命 · ${main.arcana}`),
       h('div', { class: 'destiny-name-row' },
@@ -2129,7 +2145,7 @@ function renderCombat(): Child {
       title: tip,
     },
       h('div', { class: 'comp-cell-top' },
-        h('div', { class: 'comp-avatar' }, charPortraitImg(ch.id, '', { w: 40, h: 40 })),
+        h('div', { class: 'comp-avatar' }, charAvatarImg(ch.id, '', { w: 34, h: 34 })),
         h('div', { class: 'comp-title-col' },
           h('div', { class: 'comp-name' }, suitBadge(ch.suit, 'sm'), ch.name),
           comp.resonance ? h('div', { class: 'comp-reso-tag' }, '同色共鸣') : null,

@@ -2067,8 +2067,8 @@ button.oct-wrap {
   transform: translateY(-3px);
 }
 .char-tile-thumb {
-  width: 62px;
-  height: 80px;
+  width: 66px;
+  height: 66px;
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid color-mix(in oklab, var(--suitc) 54%, rgba(214, 178, 103, 0.3));
@@ -2079,7 +2079,7 @@ button.oct-wrap {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 10%;
+  object-position: center 35%;
   display: block;
 }
 .char-tile-meta {
@@ -2350,14 +2350,21 @@ button.oct-wrap {
   gap: 8px;
 }
 .mini-star-avatar {
-  width: 28px;
-  height: 28px;
+  width: 36px;
+  height: 36px;
   border-radius: 6px;
-  object-fit: cover;
-  object-position: 50% 15%;
+  overflow: hidden;
+  display: block;
   background: rgba(8, 13, 12, 0.9);
-  border: 1px solid rgba(214, 178, 103, 0.32);
+  border: 1px solid rgba(214, 178, 103, 0.36);
   flex-shrink: 0;
+}
+.mini-star-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
 }
 .mini-star.is-empty {
   border-style: dashed;
@@ -2365,7 +2372,7 @@ button.oct-wrap {
   background: rgba(11, 16, 15, 0.56);
   color: var(--ink-muted);
 }
-.mini-star.is-empty .mini-star-avatar {
+.mini-star.is-empty .mini-star-avatar img {
   object-fit: contain;
   object-position: center;
   padding: 3px;
@@ -4095,11 +4102,11 @@ button.reward-tray-row:hover {
 .shrine-main-card.suit-coin { --suitc: var(--coin); }
 
 .shrine-portrait-frame {
-  width: 56px;
-  height: 74px;
+  width: 64px;
+  height: 64px;
   flex: none;
   padding: 2px;
-  border-radius: 7px;
+  border-radius: 8px;
   border: 1.5px solid color-mix(in oklab, var(--suitc) 56%, var(--gold));
   background: #090d0d;
   overflow: hidden;
@@ -4109,8 +4116,8 @@ button.reward-tray-row:hover {
   height: 100%;
   display: block;
   object-fit: cover;
-  object-position: center 8%;
-  border-radius: 5px;
+  object-position: center 35%;
+  border-radius: 6px;
 }
 .destiny-info {
   flex: 1;
@@ -4223,10 +4230,10 @@ button.reward-tray-row:hover {
   min-width: 0;
 }
 .comp-avatar {
-  width: 26px;
-  height: 26px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  padding: 2px;
+  padding: 1.5px;
   border: 1.5px solid color-mix(in oklab, var(--suitc) 72%, var(--gold));
   background: #090c0c;
   flex: none;
@@ -4236,7 +4243,7 @@ button.reward-tray-row:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 10%;
+  object-position: center 35%;
   border-radius: 50%;
   display: block;
 }
@@ -6001,7 +6008,7 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .legend-icon-img { width: 16px; height: 16px; }
   .char-mini { gap: 4px; }
   .mini-star { padding: 4px 7px; font-size: 11px; }
-  .mini-star-avatar { width: 22px; height: 22px; }
+  .mini-star-avatar { width: 30px; height: 30px; }
   .mini-star-titles .small { font-size: 10.5px; line-height: 1.24; }
 
   .screen-altar .center-panel { padding: 8px 16px; gap: 5px; max-height: calc(100vh - 56px); }
@@ -6046,7 +6053,7 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .select-breakout-art { height: clamp(330px, 50vh, 420px); margin-bottom: -10px; }
   .select-portrait-strip { gap: 10px; }
   .select-roster-card { width: 226px; padding: 6px 10px; gap: 9px; }
-  .char-tile-thumb { width: 48px; height: 62px; }
+  .char-tile-thumb { width: 52px; height: 52px; }
   .char-row { gap: 10px; }
   .char-col { width: 280px; gap: 6px; }
   .char-panel { padding: 8px 10px; }
@@ -6091,9 +6098,9 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .combat-mid { padding: 4px 10px 0; }
   .shrine-col.party-crest { left: 10px; width: 214px; gap: 4px; }
   .shrine-main-card { padding: 4px 6px; gap: 5px; }
-  .shrine-portrait-frame { width: 46px; height: 62px; }
+  .shrine-portrait-frame { width: 54px; height: 54px; }
   .comp-cell { padding: 3px 6px; gap: 2px; }
-  .comp-avatar { width: 22px; height: 22px; }
+  .comp-avatar { width: 28px; height: 28px; }
   .stage-top-bar { padding: 0 12px 0 228px; }
   .arena-duel-floor { grid-template-columns: auto minmax(0, 1fr); gap: 6px; padding: 0 6px 26px 10px; }
   .arena-player-zone { margin-left: clamp(220px, 17.4vw, 232px); }

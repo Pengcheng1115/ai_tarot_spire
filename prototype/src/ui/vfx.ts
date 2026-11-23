@@ -1,5 +1,6 @@
 // 战斗动画、SVG 贝塞尔拖拽瞄准与四花色高能 VFX 模块（全合成器 transform/opacity + 减弱动态降级）
 import type { CombatEvent } from '../engine/combat';
+import { resolveCharAvatarArt } from './media';
 import { SUIT_NAME } from '../engine/content';
 import type { Suit } from '../engine/types';
 import * as sfx from './sfx';
@@ -429,7 +430,7 @@ function ensureVfxStyles(): void {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 12%;
+      object-position: center 35%;
       display: block;
     }
     .vfx-cutin-copy {
@@ -1520,7 +1521,7 @@ async function playStarSoulCutIn(ev: Extract<CombatEvent, { kind: 'card_play' }>
   portraitBox.className = 'vfx-cutin-portrait';
   const img = document.createElement('img');
   img.alt = ev.name;
-  img.src = ev.owner ? `./assets/chars/${ev.owner}.png` : `./assets/cards/${ev.id}.webp`;
+  img.src = ev.owner ? resolveCharAvatarArt(ev.owner) : `./assets/cards/${ev.id}.webp`;
   img.addEventListener('error', () => {
     const fallback = `./assets/cards/${ev.id}.webp`;
     if (!img.src.endsWith(fallback.slice(1))) {
