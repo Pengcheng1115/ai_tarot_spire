@@ -27,7 +27,7 @@ import type { Child } from './dom';
 import { buildUpgradeDiffChips, cardView, INTENT_SVG, relicCard, relicChip, runeCard, setCardInspectSuppressed, setPreviewModeInspect, suitBadge, updateCardLiveDesc } from './cards';
 import * as sfx from './sfx';
 import { MAJOR_ARCANA_ART_PATHS, resolveEnemyArt } from '../engine/card_art_registry';
-import { resolveCharAvatarArt } from './media';
+import { NODE_SCENE_BG_PATHS, resolveCharAvatarArt } from './media';
 import {
   animateFateFlip,
   bindHandInteractions,
@@ -241,6 +241,22 @@ function nodeArcanaFrame(artSrc: string, alt: string): HTMLElement {
   return h('div', { class: 'node-arcana-showcase' },
     h('div', { class: 'node-arcana-showcase-inner' },
       h('img', { src: artSrc, alt, width: 480, height: 360, decoding: 'async', draggable: 'false' })));
+}
+
+function nodeSceneBackdrop(sceneKey: keyof typeof NODE_SCENE_BG_PATHS, alt: string): HTMLElement {
+  return h('div', { class: 'node-scene-backdrop', 'aria-hidden': 'true' },
+    h('img', {
+      class: 'node-scene-bg-img',
+      src: NODE_SCENE_BG_PATHS[sceneKey],
+      alt,
+      width: 1920,
+      height: 1080,
+      decoding: 'sync',
+      fetchpriority: 'high',
+      draggable: 'false',
+    }),
+    h('div', { class: 'node-scene-vignette' }),
+  );
 }
 
 function eventArcanaFrame(evId: string, alt: string): HTMLElement {
@@ -3034,35 +3050,38 @@ function renderCampfire(): Child {
   const m = S.m!;
   const pct = m.r.ascension >= 5 ? 25 : 30;
   const done = S.nodeDone;
-  return [topbar(), h('div', { class: 'center-panel' },
-    h('h2', {}, 'IX 隐士 · 篝火'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_09_hermit, 'IX · 隐士 大阿卡纳插画'),
-    h('p', { class: 'dim' }, '隐士的提灯在风里摇晃。你可以休息，也可以冥想。'),
-    done ? [h('p', {}, '火光渐暗，该继续上路了。'), forgedCardsShowcase()] : h('div', { class: 'choice-col' },
-      h('button', {
-        type: 'button',
-        class: 'btn lg', disabled: !m.canRest(), onclick: () => { sfx.playPurify(); m.rest(); S.nodeDone = true; render(); },
-      }, m.canRest() ? `休息：回复 ${pct}% 最大生命（${Math.floor(m.r.maxHp * pct / 100)} 点）` : '休息（愚者之履：篝火不能休息）'),
-      h('button', {
-        type: 'button',
-        class: 'btn lg', onclick: async () => {
-          sfx.playClick();
-          const picked = await deckPick('冥想：升级 1 张牌', (d) => m.canUpgrade(d), 1, true, upgradePreview);
-          if (picked.length) {
-            const dc = m.r.deck.find((d) => d.uid === picked[0]);
-            m.upgradeCard(picked[0]);
-            if (dc) {
-              S.forgedCards = [{ id: dc.id, suit: dc.suit ?? null }];
-              S.forgedAnimatePending = true;
+  return [
+    nodeSceneBackdrop('campfire', 'IX 隐士 · 篝火营地全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel node-scene-panel' },
+      h('h2', {}, 'IX 隐士 · 篝火'),
+      h('p', { class: 'dim' }, '隐士的提灯在风里摇晃。你可以休息，也可以冥想。'),
+      done ? [h('p', {}, '火光渐暗，该继续上路了。'), forgedCardsShowcase()] : h('div', { class: 'choice-col' },
+        h('button', {
+          type: 'button',
+          class: 'btn lg', disabled: !m.canRest(), onclick: () => { sfx.playPurify(); m.rest(); S.nodeDone = true; render(); },
+        }, m.canRest() ? `休息：回复 ${pct}% 最大生命（${Math.floor(m.r.maxHp * pct / 100)} 点）` : '休息（愚者之履：篝火不能休息）'),
+        h('button', {
+          type: 'button',
+          class: 'btn lg', onclick: async () => {
+            sfx.playClick();
+            const picked = await deckPick('冥想：升级 1 张牌', (d) => m.canUpgrade(d), 1, true, upgradePreview);
+            if (picked.length) {
+              const dc = m.r.deck.find((d) => d.uid === picked[0]);
+              m.upgradeCard(picked[0]);
+              if (dc) {
+                S.forgedCards = [{ id: dc.id, suit: dc.suit ?? null }];
+                S.forgedAnimatePending = true;
+              }
+              sfx.playForge();
+              S.nodeDone = true;
+              render();
             }
-            sfx.playForge();
-            S.nodeDone = true;
-            render();
-          }
-        },
-      }, '冥想：升级 1 张牌')),
-    done ? h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playClick(); go('map'); } }, '继续') : null,
-  )];
+          },
+        }, '冥想：升级 1 张牌')),
+      done ? h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playClick(); go('map'); } }, '继续') : null,
+    ),
+  ];
 }
 
 function upgradePreview(d: DeckCard): HTMLElement {
@@ -3342,124 +3361,136 @@ async function handlePending(pending: Pending[], log: string[]) {
 
 function renderTemperance(): Child {
   const m = S.m!;
-  return [topbar(), h('div', { class: 'center-panel' },
-    h('h2', {}, 'XIV 节制 · 删改'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_14_temperance, 'XIV · 节制 大阿卡纳插画'),
-    h('p', { class: 'dim' }, '天使把水从一只杯子倒进另一只。二选一：删除 1 张牌，或把 1 张牌改成另一种花色。'),
-    S.nodeDone ? h('p', {}, '水面重新平静。') : h('div', { class: 'choice-col' },
-      h('button', {
-        type: 'button',
-        class: 'btn lg', onclick: async () => {
-          sfx.playClick();
-          const picked = await deckPick('删除 1 张牌', () => true, 1);
-          if (picked.length) { sfx.playPurify(); m.removeCard(picked[0]); S.nodeDone = true; render(); }
-        },
-      }, '删除 1 张牌'),
-      h('button', {
-        type: 'button',
-        class: 'btn lg', onclick: async () => {
-          sfx.playClick();
-          const picked = await deckPick('选择要改花色的牌', (d) => !['status', 'curse'].includes(db.card(d.id).type), 1);
-          if (!picked.length) return;
-          const d = m.r.deck.find((x) => x.uid === picked[0])!;
-          const cur = d.suit ?? db.card(d.id).suit;
-          const suit = await new Promise<RealSuit | null>((resolve) => {
-            const close = modal('改成哪种花色？', h('div', { class: 'suit-choice' }, SUITS.filter((s) => s !== cur).map((su) =>
-              h('button', { type: 'button', class: `btn suit-btn suit-${su}`, onclick: () => { close(); resolve(su); } }, suitBadge(su), SUIT_NAME[su]))),
-            [{ label: '取消', onClick: () => { close(); resolve(null); } }]);
-          });
-          if (suit) { d.suit = suit; sfx.playForge(); S.nodeDone = true; toast(`「${db.card(d.id).name}」改为${SUIT_NAME[suit]}`); render(); }
-        },
-      }, '把 1 张牌改成另一种花色')),
-    S.nodeDone
-      ? h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playClick(); go('map'); } }, '继续')
-      : h('button', { type: 'button', class: 'btn ghost', onclick: () => { sfx.playClick(); go('map'); } }, '什么都不做'),
-  )];
+  return [
+    nodeSceneBackdrop('temperance', 'XIV 节制 · 双杯炼金廊全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel node-scene-panel' },
+      h('h2', {}, 'XIV 节制 · 删改'),
+      h('p', { class: 'dim' }, '圣水在双杯间流转调和。二选一：删除 1 张牌，或把 1 张牌改成另一种花色。'),
+      S.nodeDone ? h('p', {}, '水面重新平静。') : h('div', { class: 'choice-col' },
+        h('button', {
+          type: 'button',
+          class: 'btn lg', onclick: async () => {
+            sfx.playClick();
+            const picked = await deckPick('删除 1 张牌', () => true, 1);
+            if (picked.length) { sfx.playPurify(); m.removeCard(picked[0]); S.nodeDone = true; render(); }
+          },
+        }, '删除 1 张牌'),
+        h('button', {
+          type: 'button',
+          class: 'btn lg', onclick: async () => {
+            sfx.playClick();
+            const picked = await deckPick('选择要改花色的牌', (d) => !['status', 'curse'].includes(db.card(d.id).type), 1);
+            if (!picked.length) return;
+            const d = m.r.deck.find((x) => x.uid === picked[0])!;
+            const cur = d.suit ?? db.card(d.id).suit;
+            const suit = await new Promise<RealSuit | null>((resolve) => {
+              const close = modal('改成哪种花色？', h('div', { class: 'suit-choice' }, SUITS.filter((s) => s !== cur).map((su) =>
+                h('button', { type: 'button', class: `btn suit-btn suit-${su}`, onclick: () => { close(); resolve(su); } }, suitBadge(su), SUIT_NAME[su]))),
+              [{ label: '取消', onClick: () => { close(); resolve(null); } }]);
+            });
+            if (suit) { d.suit = suit; sfx.playForge(); S.nodeDone = true; toast(`「${db.card(d.id).name}」改为${SUIT_NAME[suit]}`); render(); }
+          },
+        }, '把 1 张牌改成另一种花色')),
+      S.nodeDone
+        ? h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playClick(); go('map'); } }, '继续')
+        : h('button', { type: 'button', class: 'btn ghost', onclick: () => { sfx.playClick(); go('map'); } }, '什么都不做'),
+    ),
+  ];
 }
 
 function renderJudgment(): Child {
   const m = S.m!;
-  return [topbar(), h('div', { class: 'center-panel' },
-    h('h2', {}, 'XX 审判 · 升级'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_20_judgment, 'XX · 审判 大阿卡纳插画'),
-    h('p', { class: 'dim' }, '号角响起，沉睡的牌纹苏醒。选择 2 张牌免费升级。'),
-    S.nodeDone ? [h('p', {}, '号角声远去。'), forgedCardsShowcase()] : h('button', {
-      type: 'button',
-      class: 'btn lg primary', onclick: async () => {
-        sfx.playClick();
-        const picked = await deckPick('选择 2 张牌升级', (d) => m.canUpgrade(d), 2, true, upgradePreview);
-        if (picked.length) {
-          S.forgedCards = [];
-          picked.forEach((u) => {
-            const dc = m.r.deck.find((d) => d.uid === u);
-            m.upgradeCard(u);
-            if (dc) S.forgedCards.push({ id: dc.id, suit: dc.suit ?? null });
-          });
-          S.forgedAnimatePending = S.forgedCards.length > 0;
-          sfx.playForge();
-          S.nodeDone = true;
-          render();
-        }
-      },
-    }, '选择要升级的牌'),
-    h('button', { type: 'button', class: `btn ${S.nodeDone ? 'primary' : 'ghost'}`, onclick: () => { sfx.playClick(); go('map'); } }, S.nodeDone ? '继续' : '离开'),
-  )];
+  return [
+    nodeSceneBackdrop('judgment', 'XX 审判 · 钟楼锻造圣殿全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel node-scene-panel' },
+      h('h2', {}, 'XX 审判 · 升级'),
+      h('p', { class: 'dim' }, '号角响起，沉睡的牌纹苏醒。选择 2 张牌免费升级。'),
+      S.nodeDone ? [h('p', {}, '号角声远去。'), forgedCardsShowcase()] : h('button', {
+        type: 'button',
+        class: 'btn lg primary', onclick: async () => {
+          sfx.playClick();
+          const picked = await deckPick('选择 2 张牌升级', (d) => m.canUpgrade(d), 2, true, upgradePreview);
+          if (picked.length) {
+            S.forgedCards = [];
+            picked.forEach((u) => {
+              const dc = m.r.deck.find((d) => d.uid === u);
+              m.upgradeCard(u);
+              if (dc) S.forgedCards.push({ id: dc.id, suit: dc.suit ?? null });
+            });
+            S.forgedAnimatePending = S.forgedCards.length > 0;
+            sfx.playForge();
+            S.nodeDone = true;
+            render();
+          }
+        },
+      }, '选择要升级的牌'),
+      h('button', { type: 'button', class: `btn ${S.nodeDone ? 'primary' : 'ghost'}`, onclick: () => { sfx.playClick(); go('map'); } }, S.nodeDone ? '继续' : '离开'),
+    ),
+  ];
 }
 
 function renderSun(): Child {
   const sun = S.sun!;
-  return [topbar(), h('div', { class: 'center-panel' },
-    h('h2', {}, 'XIX 太阳 · 宝箱'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_19_sun, 'XIX · 太阳 大阿卡纳插画'),
-    h('p', { class: 'dim' }, '阳光照进铜匣。'),
-    sun.relic ? relicCard(sun.relic) : h('p', {}, '铭章已全部收集'),
-    h('div', { class: 'auto-gold-chip num' },
-      hudIconImg(HUD_ICON_PATHS.stardust, 'hud-ico-img', 16),
-      `+${sun.gold} 星尘已自动入账`),
-    h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playGold(); go('map'); } }, '继续'),
-  )];
+  return [
+    nodeSceneBackdrop('sun', 'XIX 太阳 · 黄金宝库全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel node-scene-panel' },
+      h('h2', {}, 'XIX 太阳 · 宝箱'),
+      h('p', { class: 'dim' }, '阳光照进铜匣。'),
+      sun.relic ? relicCard(sun.relic) : h('p', {}, '铭章已全部收集'),
+      h('div', { class: 'auto-gold-chip num' },
+        hudIconImg(HUD_ICON_PATHS.stardust, 'hud-ico-img', 16),
+        `+${sun.gold} 星尘已自动入账`),
+      h('button', { type: 'button', class: 'btn primary', onclick: () => { sfx.playGold(); go('map'); } }, '继续'),
+    ),
+  ];
 }
 
 function renderHanged(): Child {
   const m = S.m!;
   const hpCost = Math.floor(m.r.hp * 0.15);
-  return [topbar(), h('div', { class: 'center-panel' },
-    h('h2', {}, 'XII 倒吊人 · 献祭'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_12_hanged, 'XII · 倒吊人 大阿卡纳插画'),
-    h('p', { class: 'dim' }, '倒吊的人平静地看着你：换个角度，代价也是一种收获。'),
-    S.nodeDone ? h('p', {}, '绳索轻轻摇晃。') : h('div', { class: 'choice-col' },
-      h('button', {
-        type: 'button',
-        class: 'btn lg left', onclick: async () => {
-          sfx.playClick();
-          const opts: string[] = [];
-          for (let i = 0; i < 3; i++) opts.push(m.randomPublic('rare', opts));
-          m.sync();
-          const picked = await pickMany('选择 1 张稀有公共牌', opts.map((id) => ({ key: id, el: cardView(id) })), 1, 1, { cancelable: true });
-          if (!picked?.length) return;
-          m.r.hp = Math.max(1, m.r.hp - hpCost);
-          m.addCard(picked[0]);
-          sfx.playGold();
-          S.nodeDone = true;
-          render();
-        },
-      }, `失去 ${hpCost} 点生命（当前 15%），换 1 张稀有公共牌`),
-      h('button', {
-        type: 'button',
-        class: 'btn lg left', disabled: m.r.maxHp <= 9, onclick: () => {
-          const id = m.randomRelic([['uncommon', 1]]);
-          m.sync();
-          m.r.maxHp -= 8;
-          m.r.hp = Math.min(m.r.hp, m.r.maxHp);
-          if (id) { m.addRelic(id); toast(`获得铭章「${db.relicById.get(id)!.name}」`); }
-          sfx.playGold();
-          S.nodeDone = true;
-          render();
-        },
-      }, '失去 8 点最大生命，换 1 个罕见铭章'),
+  return [
+    nodeSceneBackdrop('hanged', 'XII 倒吊人 · 倒悬秘祭廊全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel node-scene-panel' },
+      h('h2', {}, 'XII 倒吊人 · 献祭'),
+      h('p', { class: 'dim' }, '倒悬提灯静静摇曳：换个角度，代价也是一种收获。'),
+      S.nodeDone ? h('p', {}, '绳索轻轻摇晃。') : h('div', { class: 'choice-col' },
+        h('button', {
+          type: 'button',
+          class: 'btn lg left', onclick: async () => {
+            sfx.playClick();
+            const opts: string[] = [];
+            for (let i = 0; i < 3; i++) opts.push(m.randomPublic('rare', opts));
+            m.sync();
+            const picked = await pickMany('选择 1 张稀有公共牌', opts.map((id) => ({ key: id, el: cardView(id) })), 1, 1, { cancelable: true });
+            if (!picked?.length) return;
+            m.r.hp = Math.max(1, m.r.hp - hpCost);
+            m.addCard(picked[0]);
+            sfx.playGold();
+            S.nodeDone = true;
+            render();
+          },
+        }, `失去 ${hpCost} 点生命（当前 15%），换 1 张稀有公共牌`),
+        h('button', {
+          type: 'button',
+          class: 'btn lg left', disabled: m.r.maxHp <= 9, onclick: () => {
+            const id = m.randomRelic([['uncommon', 1]]);
+            m.sync();
+            m.r.maxHp -= 8;
+            m.r.hp = Math.min(m.r.hp, m.r.maxHp);
+            if (id) { m.addRelic(id); toast(`获得铭章「${db.relicById.get(id)!.name}」`); }
+            sfx.playGold();
+            S.nodeDone = true;
+            render();
+          },
+        }, '失去 8 点最大生命，换 1 个罕见铭章'),
+      ),
+      h('button', { type: 'button', class: `btn ${S.nodeDone ? 'primary' : 'ghost'}`, onclick: () => { sfx.playClick(); go('map'); } }, S.nodeDone ? '继续' : '离开'),
     ),
-    h('button', { type: 'button', class: `btn ${S.nodeDone ? 'primary' : 'ghost'}`, onclick: () => { sfx.playClick(); go('map'); } }, S.nodeDone ? '继续' : '离开'),
-  )];
+  ];
 }
 
 function renderAltar(): Child {
@@ -3515,29 +3546,32 @@ function renderAltar(): Child {
     : h('div', { class: 'altar-free-used dim small' },
         unsold.length === 0 ? '星坛上的角色牌已全部请出。' : '本次星坛以牌易牌已使用（剩余角色牌仍可用星尘购买）。');
 
-  return [topbar(), h('div', { class: 'center-panel wide' },
-    h('h2', {}, 'V 教皇 · 星坛'),
-    nodeArcanaFrame(MAJOR_ARCANA_ART_PATHS.major_05_hierophant, 'V · 教皇 大阿卡纳插画'),
-    h('p', { class: 'dim' }, `星坛上陈列着 ${main.name} 的角色牌（你还没有的）。${m.allowCharRare() ? '' : '稀有角色牌第 2 幕 Boss 后才会出现。'}`),
-    tradeBanner,
-    items.length ? h('div', { class: 'rw-cards altar-cards' }, items.map((it) => h('div', { class: `shop-item${it.sold ? ' sold' : ''}` }, cardView(it.id, { price: it.price }),
-      h('button', {
-        type: 'button',
-        class: 'btn sm', disabled: it.sold || m.r.gold < it.price, onclick: () => {
-          if (m.r.gold < it.price) {
-            sfx.playError();
-            return toast('星尘不足');
-          }
-          m.r.gold -= it.price;
-          m.addCard(it.id);
-          it.sold = true;
-          sfx.playGold();
-          toast(`购入「${db.card(it.id).name}」`);
-          render();
-        },
-      }, it.sold ? '已请出' : `购买 · ${it.price} 星尘`)))) : h('p', {}, '星坛上空空如也。'),
-    h('button', { type: 'button', class: 'btn primary lg', onclick: () => { sfx.playClick(); go('map'); } }, '离开星坛'),
-  )];
+  return [
+    nodeSceneBackdrop('altar', 'V 教皇 · 星象大殿星坛全屏场景'),
+    topbar(),
+    h('div', { class: 'center-panel wide node-scene-panel' },
+      h('h2', {}, 'V 教皇 · 星坛'),
+      h('p', { class: 'dim' }, `星坛上陈列着 ${main.name} 的角色牌（你还没有的）。${m.allowCharRare() ? '' : '稀有角色牌第 2 幕 Boss 后才会出现。'}`),
+      tradeBanner,
+      items.length ? h('div', { class: 'rw-cards altar-cards' }, items.map((it) => h('div', { class: `shop-item${it.sold ? ' sold' : ''}` }, cardView(it.id, { price: it.price }),
+        h('button', {
+          type: 'button',
+          class: 'btn sm', disabled: it.sold || m.r.gold < it.price, onclick: () => {
+            if (m.r.gold < it.price) {
+              sfx.playError();
+              return toast('星尘不足');
+            }
+            m.r.gold -= it.price;
+            m.addCard(it.id);
+            it.sold = true;
+            sfx.playGold();
+            toast(`购入「${db.card(it.id).name}」`);
+            render();
+          },
+        }, it.sold ? '已请出' : `购买 · ${it.price} 星尘`)))) : h('p', {}, '星坛上空空如也。'),
+      h('button', { type: 'button', class: 'btn primary lg', onclick: () => { sfx.playClick(); go('map'); } }, '离开星坛'),
+    ),
+  ];
 }
 
 function renderCompanion(): Child {

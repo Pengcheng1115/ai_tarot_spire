@@ -3114,9 +3114,34 @@ button.oct-wrap {
 .screen-mystery,
 .screen-altar,
 .screen-ending {
+  position: relative;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+.node-scene-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #070b0b;
+}
+.node-scene-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  filter: brightness(0.92) contrast(1.04) saturate(1.04);
+}
+.node-scene-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 92% 76% at 50% 38%, rgba(7, 11, 11, 0.04) 26%, rgba(5, 9, 9, 0.56) 100%),
+    linear-gradient(180deg, rgba(6, 10, 10, 0.42) 0%, rgba(6, 10, 10, 0.04) 22%, rgba(6, 10, 10, 0.14) 50%, rgba(5, 8, 8, 0.72) 100%);
+  pointer-events: none;
 }
 .center-panel {
   max-width: 780px;
@@ -3140,6 +3165,55 @@ button.oct-wrap {
 .screen-altar > .center-panel,
 .screen-ending > .center-panel {
   margin: auto;
+}
+.center-panel.node-scene-panel {
+  position: relative;
+  z-index: 2;
+  margin: auto auto clamp(16px, 3.2vh, 42px) auto;
+  padding: 16px 26px;
+  gap: 8px;
+  max-width: min(760px, 90vw);
+  background: linear-gradient(175deg, rgba(11, 18, 17, 0.70) 0%, rgba(6, 10, 10, 0.80) 100%);
+  backdrop-filter: blur(8px) saturate(1.1);
+  -webkit-backdrop-filter: blur(8px) saturate(1.1);
+  border-color: rgba(214, 178, 103, 0.42);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+.center-panel.node-scene-panel h2 {
+  margin-bottom: 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+}
+.center-panel.node-scene-panel > p.dim {
+  margin: 0;
+  color: rgba(232, 225, 206, 0.88);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.72);
+}
+.center-panel.node-scene-panel .choice-col {
+  gap: 8px;
+}
+.center-panel.node-scene-panel .choice-btn,
+.center-panel.node-scene-panel .relic-card {
+  background: rgba(12, 19, 18, 0.74);
+  backdrop-filter: blur(4px);
+}
+.screen-campfire .center-panel.node-scene-panel {
+  border-color: rgba(236, 162, 86, 0.46);
+}
+.screen-sun .center-panel.node-scene-panel {
+  border-color: rgba(242, 204, 118, 0.50);
+}
+.screen-temperance .center-panel.node-scene-panel {
+  border-color: rgba(99, 216, 203, 0.44);
+}
+.screen-judgment .center-panel.node-scene-panel {
+  border-color: rgba(164, 212, 208, 0.44);
+}
+.screen-hanged .center-panel.node-scene-panel {
+  border-color: rgba(214, 118, 108, 0.46);
+}
+.screen-altar .center-panel.node-scene-panel {
+  max-width: min(1160px, 94vw);
+  border-color: rgba(146, 176, 226, 0.42);
 }
 .center-panel.wide { max-width: 1180px; }
 .node-arcana-showcase {
@@ -5988,8 +6062,9 @@ button.reward-tray-row:hover {
     50% { filter: brightness(1.22) drop-shadow(0 0 14px rgba(242, 213, 144, 0.78)); }
   }
 }
-.screen-altar .center-panel { margin: auto; padding: 16px 24px; gap: 9px; max-height: calc(100vh - 64px); overflow-y: auto; }
-.screen-altar .node-arcana-showcase { width: 204px; }
+.screen-altar .center-panel { margin: auto auto clamp(12px, 2.2vh, 30px) auto; padding: 14px 24px; gap: 8px; max-height: calc(100vh - 64px); overflow-y: auto; }
+.screen-altar .altar-free-banner,
+.screen-altar .altar-card-slot { background: rgba(11, 18, 17, 0.72); }
 
 /* ---------- 弹窗 ---------- */
 .overlay { position: fixed; inset: 0; background: rgba(5, 7, 7, 0.74); display: flex; align-items: center; justify-content: center; z-index: 100; }
@@ -6222,10 +6297,12 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .mini-star-avatar { width: 30px; height: 30px; }
   .mini-star-titles .small { font-size: 10.5px; line-height: 1.24; }
 
-  .screen-altar .center-panel { padding: 8px 16px; gap: 5px; max-height: calc(100vh - 56px); }
+  .center-panel.node-scene-panel { margin: auto auto 14px auto; padding: 11px 18px; gap: 6px; max-height: calc(100vh - 62px); overflow-y: auto; }
+  .center-panel.node-scene-panel h2 { font-size: 19px; }
+  .center-panel.node-scene-panel p { font-size: 12.5px; }
+  .screen-altar .center-panel { margin: auto; padding: 8px 16px; gap: 5px; max-height: calc(100vh - 56px); }
   .screen-altar .center-panel h2 { margin-bottom: 2px; font-size: 19px; }
   .screen-altar .center-panel p { margin: 2px 0; font-size: 12px; }
-  .screen-altar .node-arcana-showcase { width: 146px; }
   .altar-free-banner { padding: 6px 12px; gap: 4px; }
   .altar-free-head { font-size: 13.5px; }
   .altar-cards { gap: 14px; }
