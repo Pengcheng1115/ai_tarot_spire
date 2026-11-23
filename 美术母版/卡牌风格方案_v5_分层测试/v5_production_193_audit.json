@@ -69,25 +69,6 @@
     },
     {
       "idx": 1,
-      "name": "星币守护",
-      "offsetW": 150,
-      "offsetH": 214,
-      "artFrameH": 98,
-      "descFontPx": 10,
-      "nameOverflow": false,
-      "descOverflow": false,
-      "src": "./assets/cards/basic_coin_guard.webp",
-      "isArcanaPending": false,
-      "naturalSize": [
-        480,
-        360
-      ],
-      "objectPosition": "50% 50%",
-      "isSpecialHolo": false,
-      "holoNodes": 0
-    },
-    {
-      "idx": 2,
       "name": "宝剑斩击",
       "offsetW": 150,
       "offsetH": 214,
@@ -106,7 +87,7 @@
       "holoNodes": 0
     },
     {
-      "idx": 3,
+      "idx": 2,
       "name": "圣杯守护",
       "offsetW": 150,
       "offsetH": 214,
@@ -125,15 +106,34 @@
       "holoNodes": 0
     },
     {
-      "idx": 4,
-      "name": "魔杖弹幕",
+      "idx": 3,
+      "name": "星币守护",
       "offsetW": 150,
       "offsetH": 214,
       "artFrameH": 98,
       "descFontPx": 10,
       "nameOverflow": false,
       "descOverflow": false,
-      "src": "./assets/cards/chatgpt_c02.webp",
+      "src": "./assets/cards/basic_coin_guard.webp",
+      "isArcanaPending": false,
+      "naturalSize": [
+        480,
+        360
+      ],
+      "objectPosition": "50% 50%",
+      "isSpecialHolo": false,
+      "holoNodes": 0
+    },
+    {
+      "idx": 4,
+      "name": "鲸尾拍水",
+      "offsetW": 150,
+      "offsetH": 214,
+      "artFrameH": 98,
+      "descFontPx": 10,
+      "nameOverflow": false,
+      "descOverflow": false,
+      "src": "./assets/cards/deepseek_c01.webp",
       "isArcanaPending": false,
       "naturalSize": [
         480,
