@@ -4633,7 +4633,7 @@ button.reward-tray-row:hover {
   grid-template-columns: auto minmax(0, 1fr);
   align-items: end;
   gap: 12px;
-  padding: 0 24px 36px 24px;
+  padding: 0 24px 50px 24px;
 }
 .arena-player-zone {
   justify-self: start;
