@@ -6537,6 +6537,12 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .codex-char-showcase, .codex-arcana-showcase { grid-template-columns: 1fr; }
   .codex-portrait-frame, .codex-arcana-frame { margin: 0 auto; }
 }
+img.img-fade-ready {
+  transition: opacity 120ms ease-out;
+}
+img.img-fade-pending {
+  opacity: 0 !important;
+}
 @media (prefers-reduced-motion: reduce) {
   .astro-slow-ring, .astro-counter-ring, .energy-orbit-ring,
   .enemy-entity.is-monster:not(.dead) .enemy-monster-img,
@@ -6569,7 +6575,8 @@ dialog.modal.wide { max-width: 1140px; width: 92vw; }
   .discrete-drawer,
   .holo-foil,
   .holo-sheen,
-  .holo-gold-edge { transition: none; }
+  .holo-gold-edge,
+  img.img-fade-ready { transition: none; }
 }
 @media (forced-colors: active) {
   .card,

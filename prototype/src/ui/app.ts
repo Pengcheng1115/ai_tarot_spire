@@ -27,7 +27,15 @@ import type { Child } from './dom';
 import { buildUpgradeDiffChips, cardView, INTENT_SVG, relicCard, relicChip, runeCard, setCardInspectSuppressed, setPreviewModeInspect, suitBadge, updateCardLiveDesc } from './cards';
 import * as sfx from './sfx';
 import { MAJOR_ARCANA_ART_PATHS, resolveEnemyArt } from '../engine/card_art_registry';
-import { NODE_SCENE_BG_PATHS, resolveCharAvatarArt } from './media';
+import {
+  NODE_SCENE_BG_PATHS,
+  enhanceImageFadeIn,
+  preloadActAssets,
+  preloadMapNextLayer,
+  preloadTitleAndSelect,
+  resolveCharAvatarArt,
+  resolveCharPortraitWebp,
+} from './media';
 import {
   animateFateFlip,
   bindHandInteractions,
@@ -342,6 +350,7 @@ export function start() {
   if (devScreen && bootDevScreen(devScreen, params)) {
     return;
   }
+  preloadTitleAndSelect(db);
   render();
 }
 
@@ -668,6 +677,9 @@ function go(screen: string) {
     S.forgedAnimatePending = false;
   }
   S.screen = screen;
+  if (screen === 'select_main') {
+    preloadTitleAndSelect(db);
+  }
   if (screen === 'map' && S.m) {
     S.m.sync();
     localStorage.setItem(LS_SAVE, JSON.stringify(S.m.r));
@@ -831,6 +843,11 @@ function render() {
   const out = (fn[S.screen] ?? renderTitle)();
   const wrap = h('div', { class: `screen screen-${S.screen}` }, out);
   root.appendChild(wrap);
+  enhanceImageFadeIn(wrap);
+  if (S.screen === 'map' && S.m) {
+    const act = S.m.r.act;
+    void preloadMapNextLayer(db, S.m).then(() => preloadActAssets(db, act));
+  }
   if (S.screen === 'combat' && S.combat) {
     mountCombatInteractions(S.combat);
     S.combat.s.flash = [];
@@ -1099,7 +1116,7 @@ function charPortraitImg(id: string, cls: string, opts: { w: number; h: number; 
   const ch = db.charById.get(id)!;
   const props: Record<string, any> = {
     class: cls,
-    src: `./assets/chars/${id}.png`,
+    src: resolveCharPortraitWebp(id),
     alt: `${ch.name} · ${ch.arcana} 星魂立绘`,
     width: opts.w,
     height: opts.h,

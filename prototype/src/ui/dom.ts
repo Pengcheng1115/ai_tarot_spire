@@ -1,4 +1,6 @@
 // 极简 DOM 工具 + 通用弹窗
+import { enhanceImageFadeIn } from './media';
+
 export type Child = Node | string | number | null | undefined | false | Child[];
 
 export function h<K extends keyof HTMLElementTagNameMap>(
@@ -96,6 +98,7 @@ export function modal(
     : null;
   append(dialog, [head, bodyWrap, foot]);
   document.body.appendChild(dialog);
+  enhanceImageFadeIn(dialog);
   dialog.showModal();
   return close;
 }
