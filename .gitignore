@@ -9,6 +9,7 @@ __pycache__/
 # 美术原始生图中间文件与历史清理归档（仅不入 Git，本地文件全部保留）
 美术母版/**/raw/
 美术母版/**/raw_*/
+美术母版/**/rejected/
 美术母版/_archive_build_cleanup/
 
 # 回收与临时目录、日志
