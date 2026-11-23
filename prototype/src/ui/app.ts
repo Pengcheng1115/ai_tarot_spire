@@ -432,7 +432,8 @@ function bootDevScreen(screenParam: string, params: URLSearchParams): boolean {
       m.addRelic('relic_wind_feather');
       m.addRune('rune_star_prism');
       m.addRune('rune_sealing_amber');
-      const enc = db.encounterById.get('enc_act1_cup_two') ?? db.encountersFor(1, 'normal')[0];
+      const reqEnc = params.get('enc');
+      const enc = (reqEnc ? db.encounterById.get(reqEnc) : undefined) ?? db.encounterById.get('enc_act1_cup_two') ?? db.encountersFor(1, 'normal')[0];
       launchCombat(enc.id, 'normal', ['deepseek_c09', 'deepseek_c08', 'deepseek_c01', 'basic_cup_guard', 'basic_sword_strike']);
       return true;
     }
@@ -2184,8 +2185,8 @@ function renderCombat(): Child {
       class: 'fool-actor-img',
       src: PLAYER_FOOL_ART,
       alt: '0 · 愚者 战斗立绘',
-      width: 184,
-      height: 184,
+      width: 416,
+      height: 416,
       decoding: 'async',
       draggable: 'false',
     }),
@@ -2456,7 +2457,7 @@ function enemyView(c: Combat, en: EnemyState): HTMLElement {
   const tierName = { normal: '普通', elite: '精英', boss: 'Boss' }[en.tier];
   const isUpright = en.purifiedPhase;
   const litCount = isUpright ? need : en.progress;
-  const spritePx = en.tier === 'boss' ? 290 : en.tier === 'elite' ? 236 : 196;
+  const spritePx = en.tier === 'boss' ? 432 : en.tier === 'elite' ? 408 : 388;
 
   const intentMainParts: Child[] = [];
   const fullExtra = info.extra.length ? info.extra.join(' · ') : '';
