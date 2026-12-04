@@ -16,3 +16,53 @@ __pycache__/
 _trash/
 _tmp_claude/
 *.log
+
+# ===== 2026-12-04 GitHub 上传统一排除（Claude） =====
+# 密钥与本地环境
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+service_account*.json
+client_secret*.json
+# 引擎缓存、导出包与构建产物
+.godot/
+**/.godot/
+*.pck
+*.exe
+export/
+exports/
+builds/
+dist/
+**/dist/
+node_modules/
+**/node_modules/
+# 运行缓存与临时目录
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+tmp/
+scratch/
+backups/
+deliverables/backup_*/
+_trash/
+# 视频与压缩包
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.m4v
+*.zip
+*.7z
+*.rar
+
+# tarot 专属（用户要求）
+美术母版/
